@@ -1,0 +1,860 @@
+{
+ "lines_eleven_v3|L01-p06-a11|0": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sukkeng anjing.",
+  "error": null,
+  "score": 0.8
+ },
+ "lines_eleven_v3|L01-p06-a11|1": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sukeng enjing.",
+  "error": null,
+  "score": 0.92
+ },
+ "lines_eleven_v3|L01-p06-a11|2": {
+  "expected": "Nami kula Ponco.",
+  "heard": "Nama gua Panjo.",
+  "error": null,
+  "score": 0.72
+ },
+ "lines_eleven_v3|L01-p06-a11|3": {
+  "expected": "Sinten nami panjenengan?",
+  "heard": "Sinten nami panjenengan?",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p06-a11|4": {
+  "expected": "Nami kula Alatas.",
+  "heard": "Nami kulo Alatas.",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p08-a15|0": {
+  "expected": "Sugeng siyang.",
+  "heard": "Sugeng siang.",
+  "error": null,
+  "score": 0.96
+ },
+ "lines_eleven_v3|L01-p08-a15|1": {
+  "expected": "Sugeng siyang.",
+  "heard": "Sukun siang.",
+  "error": null,
+  "score": 0.73
+ },
+ "lines_eleven_v3|L01-p08-a15|2": {
+  "expected": "Nami kula Nani. Sinten nami panjenengan?",
+  "heard": "Nama saya Nani. Nama Anda?",
+  "error": null,
+  "score": 0.53
+ },
+ "lines_eleven_v3|L01-p08-a15|3": {
+  "expected": "Nami kula Jono.",
+  "heard": "Nama saya Kulachana.",
+  "error": null,
+  "score": 0.69
+ },
+ "lines_eleven_v3|L01-p08-a15|4": {
+  "expected": "Kula manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+  "heard": "Kulo manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p08-a15|5": {
+  "expected": "Kula manggen wonten Jakarta.",
+  "heard": "Kulon Manggen wonten Jakarta.",
+  "error": null,
+  "score": 0.98
+ },
+ "scene_directed_eleven_v3|L01-p06-a11|0": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sugen nginjing.",
+  "error": null,
+  "score": 0.88
+ },
+ "scene_directed_eleven_v3|L01-p06-a11|1": {
+  "expected": "Sugeng enjing!",
+  "heard": "Tukangan jing.",
+  "error": null,
+  "score": 0.67
+ },
+ "scene_directed_eleven_v3|L01-p06-a11|2": {
+  "expected": "Nami kula Ponco.",
+  "heard": "Nami kula Panca.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p06-a11|3": {
+  "expected": "Sinten nami panjenengan?",
+  "heard": "Sinten nami panjenengan?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p06-a11|4": {
+  "expected": "Nami kula Alatas.",
+  "heard": "Nama kula Alatas.",
+  "error": null,
+  "score": 0.93
+ },
+ "scene_directed_eleven_v3|L01-p08-a15|0": {
+  "expected": "Sugeng siyang.",
+  "heard": "Sugeng siang.",
+  "error": null,
+  "score": 0.96
+ },
+ "scene_directed_eleven_v3|L01-p08-a15|1": {
+  "expected": "Sugeng siyang.",
+  "heard": "Sukun siang.",
+  "error": null,
+  "score": 0.73
+ },
+ "scene_directed_eleven_v3|L01-p08-a15|2": {
+  "expected": "Nami kula Nani. Sinten nami panjenengan?",
+  "heard": "Nami kula Nani.",
+  "error": null,
+  "score": 0.53
+ },
+ "scene_directed_eleven_v3|L01-p08-a15|3": {
+  "expected": "Nami kula Jono.",
+  "heard": "Sinten nami panjenengan?",
+  "error": null,
+  "score": 0.42
+ },
+ "scene_directed_eleven_v3|L01-p08-a15|4": {
+  "expected": "Kula manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+  "heard": "Nama saya Jono. Saya tinggal di Jakarta. Anda tinggal di mana?",
+  "error": null,
+  "score": 0.45
+ },
+ "scene_directed_eleven_v3|L01-p08-a15|5": {
+  "expected": "Kula manggen wonten Jakarta.",
+  "heard": "Kulo manggen wonten Jakarta.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p06-a11|0": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sugeng enjing.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p06-a11|1": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sugeng enjing.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p06-a11|2": {
+  "expected": "Nami kula Ponco.",
+  "heard": "[chuckling] Namikuro Poncho.",
+  "error": null,
+  "score": 0.67
+ },
+ "scene_directed_eleven_v4|L01-p06-a11|3": {
+  "expected": "Sinten nami panjenengan?",
+  "heard": "Sinten nami panjenengan?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p06-a11|4": {
+  "expected": "Nami kula Alatas.",
+  "heard": "Nama kula Alatas.",
+  "error": null,
+  "score": 0.93
+ },
+ "scene_directed_eleven_v4|L01-p08-a15|0": {
+  "expected": "Sugeng siyang.",
+  "heard": "Sugeng siang.",
+  "error": null,
+  "score": 0.96
+ },
+ "scene_directed_eleven_v4|L01-p08-a15|1": {
+  "expected": "Sugeng siyang.",
+  "heard": "Sugeng siang.",
+  "error": null,
+  "score": 0.96
+ },
+ "scene_directed_eleven_v4|L01-p08-a15|2": {
+  "expected": "Nami kula Nani. Sinten nami panjenengan?",
+  "heard": "Nama saya Nani. Siapa nama Anda?",
+  "error": null,
+  "score": 0.55
+ },
+ "scene_directed_eleven_v4|L01-p08-a15|3": {
+  "expected": "Nami kula Jono.",
+  "heard": "Nami kula Jono.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p08-a15|4": {
+  "expected": "Kula manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+  "heard": "Kula manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p08-a15|5": {
+  "expected": "Kula manggen wonten Jakarta.",
+  "heard": "Kulo manggen wonten Jakarta.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p06-a11|0": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sugen enjing.",
+  "error": null,
+  "score": 0.96
+ },
+ "scene_eleven_v3|L01-p06-a11|1": {
+  "expected": "Sugeng enjing!",
+  "heard": "Suka menjeng.",
+  "error": null,
+  "score": 0.43
+ },
+ "scene_eleven_v3|L01-p06-a11|2": {
+  "expected": "Nami kula Ponco.",
+  "heard": "Nama saya Ponco.",
+  "error": null,
+  "score": 0.69
+ },
+ "scene_eleven_v3|L01-p06-a11|3": {
+  "expected": "Sinten nami panjenengan?",
+  "heard": "Sinten nami panjenengan?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p06-a11|4": {
+  "expected": "Nami kula Alatas.",
+  "heard": "Nama saya Alatas.",
+  "error": null,
+  "score": 0.71
+ },
+ "scene_eleven_v3|L01-p08-a15|0": {
+  "expected": "Sugeng siyang.",
+  "heard": "Sugeng siang.",
+  "error": null,
+  "score": 0.96
+ },
+ "scene_eleven_v3|L01-p08-a15|1": {
+  "expected": "Sugeng siyang.",
+  "heard": "Sukengsih.",
+  "error": null,
+  "score": 0.67
+ },
+ "scene_eleven_v3|L01-p08-a15|2": {
+  "expected": "Nami kula Nani. Sinten nami panjenengan?",
+  "heard": "Nami kula Nani. Sinten nami panjenengan?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p08-a15|3": {
+  "expected": "Nami kula Jono.",
+  "heard": "Namiku Lochono.",
+  "error": null,
+  "score": 0.88
+ },
+ "scene_eleven_v3|L01-p08-a15|4": {
+  "expected": "Kula manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+  "heard": "Kulo manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p08-a15|5": {
+  "expected": "Kula manggen wonten Jakarta.",
+  "heard": "Kulo manggen wonten Jakarta.",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-1|0": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sugeng enjing.",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-1|1": {
+  "expected": "Sugeng enjing.",
+  "heard": "Sukeng enjing.",
+  "error": null,
+  "score": 0.92
+ },
+ "lines_eleven_v3|L01-p03-a04-1|2": {
+  "expected": "Kados pundi kabaripun?",
+  "heard": "Kados pundi kabaripun?",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-1|3": {
+  "expected": "Sae-sae kemawon. Kados pundi panjenengan?",
+  "heard": "Saé-saé kemawon. Kados pundi panjenengan?",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-1|4": {
+  "expected": "Sae-sae kemawon.",
+  "heard": "Saé-saé kemawon.",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-2|0": {
+  "expected": "Sugeng ndalu, Pak Susilo.",
+  "heard": "Sugeng dalu, Pak Susilo.",
+  "error": null,
+  "score": 0.97
+ },
+ "lines_eleven_v3|L01-p03-a04-2|1": {
+  "expected": "Sugeng ndalu, Pak Harto.",
+  "heard": "Sugeng ndalu, Pak Harto.",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-2|2": {
+  "expected": "Kados pundi kabaripun, Pak Susilo?",
+  "heard": "Kados pundi kabaripun Pak Susilo?",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-2|3": {
+  "expected": "Sae-sae kemawon.",
+  "heard": "Saya-saya kemawon.",
+  "error": null,
+  "score": 0.79
+ },
+ "lines_eleven_v3|L01-p03-a04-2|4": {
+  "expected": "Panjenengan kados pundi?",
+  "heard": "Panjenengan kados pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-2|5": {
+  "expected": "Sae-sae kemawon. Sugeng ndalu.",
+  "heard": "Saé-saé kemawon. Sugeng ndalu.",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-2|6": {
+  "expected": "Sugeng ndalu.",
+  "heard": "Sokeng dalu.",
+  "error": null,
+  "score": 0.76
+ },
+ "lines_eleven_v3|L01-p03-a04-3|0": {
+  "expected": "Hé, Pak Susilo!",
+  "heard": "Heh, Pak Susilo.",
+  "error": null,
+  "score": 0.96
+ },
+ "lines_eleven_v3|L01-p03-a04-3|1": {
+  "expected": "Hé, Pak Harto!",
+  "heard": "Eh, Pak Harto.",
+  "error": null,
+  "score": 0.9
+ },
+ "lines_eleven_v3|L01-p03-a04-3|2": {
+  "expected": "Kepriye kabare?",
+  "heard": "Kapriye kabare?",
+  "error": null,
+  "score": 0.92
+ },
+ "lines_eleven_v3|L01-p03-a04-3|3": {
+  "expected": "Apik wae. Kowe kepriye?",
+  "heard": "Apik wae, kowe kepriye?",
+  "error": null,
+  "score": 1.0
+ },
+ "lines_eleven_v3|L01-p03-a04-3|4": {
+  "expected": "Apik!",
+  "heard": "Api.",
+  "error": null,
+  "score": 0.86
+ },
+ "lines_eleven_v3|L01-p03-a04-3|5": {
+  "expected": "Wis ya!",
+  "heard": "Weh, siap.",
+  "error": null,
+  "score": 0.5
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-1|0": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sugen enjing.",
+  "error": null,
+  "score": 0.96
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-1|1": {
+  "expected": "Sugeng enjing.",
+  "heard": "Sugeng enjing.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-1|2": {
+  "expected": "Kados pundi kabaripun?",
+  "heard": "Kados pundi kabaripun?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-1|3": {
+  "expected": "Sae-sae kemawon. Kados pundi panjenengan?",
+  "heard": "Saé-saé kemawon. Kados pundi panjenengan?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-1|4": {
+  "expected": "Sae-sae kemawon.",
+  "heard": "Saé-saé kemawon.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-2|0": {
+  "expected": "Sugeng ndalu, Pak Susilo.",
+  "heard": "Sugeng dalu, Pak Susilo.",
+  "error": null,
+  "score": 0.97
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-2|1": {
+  "expected": "Sugeng ndalu, Pak Harto.",
+  "heard": "Sugeng dalu, Pak Harto.",
+  "error": null,
+  "score": 0.97
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-2|2": {
+  "expected": "Kados pundi kabaripun, Pak Susilo?",
+  "heard": "Kados pundi kabaripun Pak Susilo?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-2|3": {
+  "expected": "Sae-sae kemawon.",
+  "heard": "Saé-saé kemawon.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-2|4": {
+  "expected": "Panjenengan kados pundi?",
+  "heard": "Panjenengan kados pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-2|5": {
+  "expected": "Sae-sae kemawon. Sugeng ndalu.",
+  "heard": "Saé-saé kemawon. Sugeng dalu.",
+  "error": null,
+  "score": 0.98
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-2|6": {
+  "expected": "Sugeng ndalu.",
+  "heard": "Sugeng ndalu.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-3|0": {
+  "expected": "Hé, Pak Susilo!",
+  "heard": "Heh, Pak Susilo.",
+  "error": null,
+  "score": 0.96
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-3|1": {
+  "expected": "Hé, Pak Harto!",
+  "heard": "Heh, Pak Harto.",
+  "error": null,
+  "score": 0.95
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-3|2": {
+  "expected": "Kepriye kabare?",
+  "heard": "Kepriye kabare?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-3|3": {
+  "expected": "Apik wae. Kowe kepriye?",
+  "heard": "Apik wae, kowe kepriye?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-3|4": {
+  "expected": "Apik!",
+  "heard": "Ape.",
+  "error": null,
+  "score": 0.57
+ },
+ "scene_directed_eleven_v3|L01-p03-a04-3|5": {
+  "expected": "Wis ya!",
+  "heard": "[laughing] Wes ya.",
+  "error": null,
+  "score": 0.44
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-1|0": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sugeng enjing.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-1|1": {
+  "expected": "Sugeng enjing.",
+  "heard": "Sugeng ending.",
+  "error": null,
+  "score": 0.92
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-1|2": {
+  "expected": "Kados pundi kabaripun?",
+  "heard": "Ada spons juga dari pun.",
+  "error": null,
+  "score": 0.68
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-1|3": {
+  "expected": "Sae-sae kemawon. Kados pundi panjenengan?",
+  "heard": "Saé-saé kemawon. Kados pundi panjenengan?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-1|4": {
+  "expected": "Sae-sae kemawon.",
+  "heard": "Saé-saéke mawon.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-2|0": {
+  "expected": "Sugeng ndalu, Pak Susilo.",
+  "heard": "Sugeng ndalu, Pak Susilo.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-2|1": {
+  "expected": "Sugeng ndalu, Pak Harto.",
+  "heard": "Sugeng ndalu, Pak Harto.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-2|2": {
+  "expected": "Kados pundi kabaripun, Pak Susilo?",
+  "heard": "Kados pundi kabaripun, Pak Susilo?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-2|3": {
+  "expected": "Sae-sae kemawon.",
+  "heard": "Saé-saéke mawon.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-2|4": {
+  "expected": "Panjenengan kados pundi?",
+  "heard": "Panjenengan kados pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-2|5": {
+  "expected": "Sae-sae kemawon. Sugeng ndalu.",
+  "heard": "Saé-saéke mawon. Sugeng ndalu.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-2|6": {
+  "expected": "Sugeng ndalu.",
+  "heard": "Sukengdalu.",
+  "error": null,
+  "score": 0.86
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-3|0": {
+  "expected": "Hé, Pak Susilo!",
+  "heard": "Hei, Pak Susi lho.",
+  "error": null,
+  "score": 0.92
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-3|1": {
+  "expected": "Hé, Pak Harto!",
+  "heard": "Eh, Pak Harto.",
+  "error": null,
+  "score": 0.9
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-3|2": {
+  "expected": "Kepriye kabare?",
+  "heard": "Kepriye kabare?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-3|3": {
+  "expected": "Apik wae. Kowe kepriye?",
+  "heard": "Apik wae.",
+  "error": null,
+  "score": 0.56
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-3|4": {
+  "expected": "Apik!",
+  "heard": "Oy kapriye?",
+  "error": null,
+  "score": 0.46
+ },
+ "scene_directed_eleven_v4|L01-p03-a04-3|5": {
+  "expected": "Wis ya!",
+  "heard": "Apik. [tertawa] Wes ya.",
+  "error": null,
+  "score": 0.38
+ },
+ "scene_eleven_v3|L01-p03-a04-1|0": {
+  "expected": "Sugeng enjing!",
+  "heard": "Sok ngendeng.",
+  "error": null,
+  "score": 0.61
+ },
+ "scene_eleven_v3|L01-p03-a04-1|1": {
+  "expected": "Sugeng enjing.",
+  "heard": "Sugeng enjing.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p03-a04-1|2": {
+  "expected": "Kados pundi kabaripun?",
+  "heard": "Kados pundi kabaripun?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p03-a04-1|3": {
+  "expected": "Sae-sae kemawon. Kados pundi panjenengan?",
+  "heard": "Saé-saé kemawon. Kados pundi panjenengan?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p03-a04-1|4": {
+  "expected": "Sae-sae kemawon.",
+  "heard": "Saé-saé kemawon.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p03-a04-2|0": {
+  "expected": "Sugeng ndalu, Pak Susilo.",
+  "heard": "Sukung dalu, Pak Susilo.",
+  "error": null,
+  "score": 0.87
+ },
+ "scene_eleven_v3|L01-p03-a04-2|1": {
+  "expected": "Sugeng ndalu, Pak Harto.",
+  "heard": "Sugeng dalu, Pak Harto.",
+  "error": null,
+  "score": 0.97
+ },
+ "scene_eleven_v3|L01-p03-a04-2|2": {
+  "expected": "Kados pundi kabaripun, Pak Susilo?",
+  "heard": "Kados pundi kabaripun Pak Susilo?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p03-a04-2|3": {
+  "expected": "Sae-sae kemawon.",
+  "heard": "Saé-saé kemawon.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p03-a04-2|4": {
+  "expected": "Panjenengan kados pundi?",
+  "heard": "Panjenengan kados pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p03-a04-2|5": {
+  "expected": "Sae-sae kemawon. Sugeng ndalu.",
+  "heard": "Saé-saé kemawon. Sugeng dalu.",
+  "error": null,
+  "score": 0.98
+ },
+ "scene_eleven_v3|L01-p03-a04-2|6": {
+  "expected": "Sugeng ndalu.",
+  "heard": "Sugeng dalu.",
+  "error": null,
+  "score": 0.95
+ },
+ "scene_eleven_v3|L01-p03-a04-3|0": {
+  "expected": "Hé, Pak Susilo!",
+  "heard": "Heh, Pak Susilo.",
+  "error": null,
+  "score": 0.96
+ },
+ "scene_eleven_v3|L01-p03-a04-3|1": {
+  "expected": "Hé, Pak Harto!",
+  "heard": "Heh, Pak Harto.",
+  "error": null,
+  "score": 0.95
+ },
+ "scene_eleven_v3|L01-p03-a04-3|2": {
+  "expected": "Kepriye kabare?",
+  "heard": "Kepriye kabare?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p03-a04-3|3": {
+  "expected": "Apik wae. Kowe kepriye?",
+  "heard": "Apik wae, kowe kepriye?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p03-a04-3|4": {
+  "expected": "Apik!",
+  "heard": "Api.",
+  "error": null,
+  "score": 0.86
+ },
+ "scene_eleven_v3|L01-p03-a04-3|5": {
+  "expected": "Wis ya!",
+  "heard": "Wis ya.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p05-a08-1|0": {
+  "expected": "Kula asli Jakarta.",
+  "heard": "Kulo asli Jakarta.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p05-a08-1|1": {
+  "expected": "Panjenengan asli saking pundi?",
+  "heard": "Panjenengan asli saking pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p05-a08-1|2": {
+  "expected": "Kula asli Jakarta.",
+  "heard": "Kulo asli Jakarta.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p05-a08-1|3": {
+  "expected": "Sri asli Solo.",
+  "heard": "Sri asli Solo.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p05-a08-1|4": {
+  "expected": "Jono asli saking pundi?",
+  "heard": "Jono asli saking pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p05-a08-1|5": {
+  "expected": "Piyambakipun asli Semarang.",
+  "heard": "Piyambae pun asli Semarang.",
+  "error": null,
+  "score": 0.94
+ },
+ "scene_directed_eleven_v3|L01-p05-a08-2|0": {
+  "expected": "Kula asli Jogja.",
+  "heard": "Kula asli Jogja.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v3|L01-p05-a08-2|1": {
+  "expected": "Panjenengan kalian Siti asli saking pundi?",
+  "heard": "Panjenengan kaliyan Siti asli saking pundi?",
+  "error": null,
+  "score": 0.99
+ },
+ "scene_directed_eleven_v3|L01-p05-a08-2|2": {
+  "expected": "Kita asli Surabaya.",
+  "heard": "Kita asli Surabaya.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p05-a08-1|0": {
+  "expected": "Kula asli Jakarta.",
+  "heard": "Kulo asli Jakarta.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p05-a08-1|1": {
+  "expected": "Panjenengan asli saking pundi?",
+  "heard": "Panjenengan asli saking pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p05-a08-1|2": {
+  "expected": "Kula asli Jakarta.",
+  "heard": "Kulo asli Jakarta.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p05-a08-1|3": {
+  "expected": "Sri asli Solo.",
+  "heard": "Sri asli Solo.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p05-a08-1|4": {
+  "expected": "Jono asli saking pundi?",
+  "heard": "Jono asli saking pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p05-a08-1|5": {
+  "expected": "Piyambakipun asli Semarang.",
+  "heard": "Piyambai pun asli Semarang.",
+  "error": null,
+  "score": 0.98
+ },
+ "scene_directed_eleven_v4|L01-p05-a08-2|0": {
+  "expected": "Kula asli Jogja.",
+  "heard": "Kulo asli Jogja.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_directed_eleven_v4|L01-p05-a08-2|1": {
+  "expected": "Panjenengan kalian Siti asli saking pundi?",
+  "heard": "Panjenengan kaliyan Siti asli saking pundi?",
+  "error": null,
+  "score": 0.99
+ },
+ "scene_directed_eleven_v4|L01-p05-a08-2|2": {
+  "expected": "Kita asli Surabaya.",
+  "heard": "Kita asli Surabaya.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p05-a08-1|0": {
+  "expected": "Kula asli Jakarta.",
+  "heard": "Kulo asli Jakarta.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p05-a08-1|1": {
+  "expected": "Panjenengan asli saking pundi?",
+  "heard": "Panjenengan asli saking pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p05-a08-1|2": {
+  "expected": "Kula asli Jakarta.",
+  "heard": "Kulo asli Jakarta.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p05-a08-1|3": {
+  "expected": "Sri asli Solo.",
+  "heard": "Sri asli Solo.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p05-a08-1|4": {
+  "expected": "Jono asli saking pundi?",
+  "heard": "Jono asli saking pundi?",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p05-a08-1|5": {
+  "expected": "Piyambakipun asli Semarang.",
+  "heard": "Piyambai pun asli Semarang?",
+  "error": null,
+  "score": 0.98
+ },
+ "scene_eleven_v3|L01-p05-a08-2|0": {
+  "expected": "Kula asli Jogja.",
+  "heard": "Kulo asli Jogja.",
+  "error": null,
+  "score": 1.0
+ },
+ "scene_eleven_v3|L01-p05-a08-2|1": {
+  "expected": "Panjenengan kalian Siti asli saking pundi?",
+  "heard": "Panjenengan kaliyan Siti asli saking pundi?",
+  "error": null,
+  "score": 0.99
+ },
+ "scene_eleven_v3|L01-p05-a08-2|2": {
+  "expected": "Kita asli Surabaya.",
+  "heard": "Kita asli Surabaya.",
+  "error": null,
+  "score": 1.0
+ }
+}

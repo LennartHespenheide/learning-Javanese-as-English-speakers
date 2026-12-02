@@ -1,0 +1,127 @@
+{
+ "lessons": 20,
+ "pages": 205,
+ "audio_items": 1312,
+ "audio_items_with_english": 959,
+ "gloss_methods": {
+  "row-left": 578,
+  "null": 353,
+  "same-cell": 16,
+  "row-above": 345,
+  "same-cell-after": 18,
+  "para-equals": 2
+ },
+ "item_kinds": {
+  "word": 362,
+  "phrase": 340,
+  "sentence": 475,
+  "cloze": 23,
+  "untranscribed": 88,
+  "number": 24
+ },
+ "vocabulary_entries": 757,
+ "vocabulary_with_audio": 398,
+ "readings": 20,
+ "grammar_notes": 31,
+ "answer_key_sections": 118,
+ "audio_files": 1306,
+ "audio_unreferenced": 18,
+ "audio_total_minutes": 115.4,
+ "flags": {
+  "no_english_gloss": {
+   "count": 353,
+   "examples": [
+    "L01-p05-i010",
+    "L01-p08-i001",
+    "L01-p08-i002",
+    "L01-p08-i003",
+    "L01-p08-i004",
+    "L01-p08-i005",
+    "L01-p08-i006",
+    "L02-p02-i007",
+    "L02-p07-i002",
+    "L02-p07-i004",
+    "L02-p07-i006",
+    "L02-p07-i008",
+    "L02-p07-i010",
+    "L02-p07-i012",
+    "L02-p07-i014"
+   ]
+  },
+  "anchor_is_not_transcript": {
+   "count": 88,
+   "examples": [
+    "L03-p06-i001: A.",
+    "L03-p06-i002: B.",
+    "L03-p06-i003: C.",
+    "L03-p06-i004: D.",
+    "L03-p06-i005: E.",
+    "L03-p06-i006: F.",
+    "L03-p06-i007: G.",
+    "L03-p06-i008: H.",
+    "L03-p06-i009: I.",
+    "L04-p02-i007: A.",
+    "L04-p02-i008: B.",
+    "L04-p02-i009: C.",
+    "L04-p02-i010: D.",
+    "L04-p02-i011: E.",
+    "L04-p07-i001: 1."
+   ]
+  },
+  "reading_english_only": {
+   "count": 10,
+   "examples": [
+    "L04: 1 en paragraphs",
+    "L05: 5 en paragraphs",
+    "L07: 1 en paragraphs",
+    "L08: 1 en paragraphs",
+    "L09: 1 en paragraphs",
+    "L13: 2 en paragraphs",
+    "L14: 5 en paragraphs",
+    "L15: 3 en paragraphs",
+    "L18: 4 en paragraphs",
+    "L20: 8 en paragraphs"
+   ]
+  },
+  "numeric_transcript": {
+   "count": 24,
+   "examples": [
+    "L08-p02-i002: Rp. 15.000",
+    "L08-p02-i004: Rp. 10.000",
+    "L08-p02-i006: Rp. 15.000",
+    "L08-p02-i008: Rp. 10.000",
+    "L08-p02-i010: Rp.15.000",
+    "L08-p02-i012: Rp.26.000",
+    "L08-p02-i014: Rp. 20.000",
+    "L08-p02-i016: Rp.24.000",
+    "L08-p02-i018: Rp. 20.000",
+    "L08-p02-i020: Rp. 6.000",
+    "L08-p02-i022: Rp. 8.000",
+    "L08-p02-i024: Rp. 8.000",
+    "L08-p02-i026: Rp. 5.000",
+    "L08-p02-i028: Rp. 8.000",
+    "L08-p02-i030: Rp. 5.000"
+   ]
+  }
+ },
+ "unreferenced_audio": [
+  "a-11-sf-fam-jv-eol-02-2",
+  "a-11-sf-fam-jv-eol-02-3",
+  "a-11-sf-fam-jv-eol-02-4",
+  "a-11-sf-fam-jv-eol-02-5",
+  "a-11-sf-fam-jv-eol-02-6",
+  "a-03-sf-fam-jv-02-1-1",
+  "a-03-sf-fam-jv-02-2-1",
+  "a-03-sf-fam-jv-02-3-1",
+  "a09-03-10",
+  "a-09-sf-fam-jv-03-10-1",
+  "a-09-sf-fam-jv-08-title-1",
+  "a-09-sf-fam-jv-10-title1",
+  "a01-15-02",
+  "a20-12-00",
+  "a02-07-00",
+  "a-02-sf-fam-jv-eol02-1",
+  "a-02-sf-fam-jv-eol02-2",
+  "a-02-sf-fam-jv-eol02-3"
+ ]
+}

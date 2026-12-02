@@ -1,0 +1,35 @@
+# --- Secrets: API keys live only in local .env files, never in git ---
+.env
+*.env
+.env.*
+!.env.example
+!web/.env.local.example
+
+# --- macOS ---
+.DS_Store
+._*
+
+# --- Python (scripts/) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Node / Next.js (web/; web/.gitignore adds the Next.js defaults) ---
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- Local database with real sign-ins and sessions (SQLite dev DB) ---
+web/.data/
+
+# --- Generated, rebuild instead of committing ---
+# Anki deck: python3 -I scripts/build_anki.py
+exports/
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp

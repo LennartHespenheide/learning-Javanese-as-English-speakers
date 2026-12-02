@@ -1,0 +1,439 @@
+{
+ "_about": "Introduction for the app, based on the topics of the 2007 course introduction (Introduction.htm, Language basics.htm) but rewritten and updated. Figures checked against Wikipedia (Indonesia, Java, Javanese language) in November 2026.",
+ "updated": "2026-11",
+ "sections": [
+  {
+   "id": "indonesia",
+   "title": "Indonesia",
+   "facts": [
+    [
+     "Islands",
+     "17,380 (official count, 2025), about 1 in 10 inhabited"
+    ],
+    [
+     "People",
+     "about 290 million, 4th largest population in the world"
+    ],
+    [
+     "Capital",
+     "Jakarta (Nusantara on Borneo is planned as the future capital)"
+    ],
+    [
+     "Time zones",
+     "WIB (UTC+7, incl. Java), WITA (UTC+8), WIT (UTC+9)"
+    ],
+    [
+     "Motto",
+     "Bhinneka Tunggal Ika, “Unity in Diversity” (Old Javanese)"
+    ]
+   ],
+   "paragraphs": [
+    "Indonesia is the world's largest island country. It stretches more than 5,000 km along the equator between the Indian and the Pacific Ocean, from Sumatra in the west to New Guinea (Papua) in the east. The five main islands are Sumatra, Java, Borneo (Kalimantan), Sulawesi and New Guinea.",
+    "The country lies on the Ring of Fire: it has more than 100 active volcanoes, and earthquakes are common. The volcanic soil is also what makes Java so fertile.",
+    "The climate is tropical, with little change in temperature across the year (mostly 23–33 °C in the lowlands). The year is divided into a dry season, roughly May to September, and a rainy season, roughly November to March."
+   ]
+  },
+  {
+   "id": "java",
+   "title": "Java",
+   "facts": [
+    [
+     "Area",
+     "about 132,600 km², less than 7% of Indonesia"
+    ],
+    [
+     "People",
+     "about 158 million (2025), the most populous island in the world"
+    ],
+    [
+     "Provinces",
+     "Banten, Jakarta, West Java, Central Java, Yogyakarta, East Java"
+    ],
+    [
+     "Highest peak",
+     "Semeru, 3,678 m"
+    ]
+   ],
+   "paragraphs": [
+    "More than half of all Indonesians live on Java. The west of the island is home to the Sundanese, Jakarta has its own Betawi culture, and Central and East Java are the heartland of the Javanese, the largest ethnic group in Indonesia (about 40% of the population).",
+    "The royal courts (kraton) of Yogyakarta and Surakarta (Solo) are the centres of classical Javanese culture. Their way of speaking is the basis of standard Javanese, the variety taught in this course. Yogyakarta is still a Special Region whose governor is the hereditary sultan.",
+    "Java's long Hindu-Buddhist past is visible in the 9th-century temples of Borobudur (Buddhist) and Prambanan (Hindu). Wayang kulit (shadow puppet theatre), batik and gamelan music are all recognised by UNESCO as intangible cultural heritage."
+   ],
+   "images": [
+    {
+     "src": "/images/img-L09-2e889e92bc23.jpg",
+     "alt": "Borobudur temple",
+     "caption": "Borobudur, Central Java, 9th century.",
+     "placeholder": true
+    },
+    {
+     "src": "/images/img-gen-adc379f35134.jpg",
+     "alt": "Wayang kulit shadow puppets against a lit screen",
+     "caption": "Wayang kulit, shadow puppet theatre.",
+     "placeholder": true
+    },
+    {
+     "src": "/images/img-gen-a5504dbbb3ed.jpg",
+     "alt": "Javanese batik cloths with parang and kawung patterns",
+     "caption": "Batik.",
+     "placeholder": true
+    }
+   ]
+  },
+  {
+   "id": "languages",
+   "title": "Languages of Indonesia",
+   "facts": [
+    [
+     "National language",
+     "Indonesian (Bahasa Indonesia)"
+    ],
+    [
+     "Living languages",
+     "more than 700"
+    ],
+    [
+     "Javanese",
+     "about 68 million native speakers, the largest regional language"
+    ],
+    [
+     "Other large ones",
+     "Sundanese, Madurese, Minangkabau, Buginese, Balinese, Banjarese"
+    ]
+   ],
+   "paragraphs": [
+    "Indonesian is a standardised form of Malay. Nationalist youth chose it as the language of unity in the Youth Pledge of 1928, and today it is used in schools, government, business and the media. Almost everyone speaks it, but for most Indonesians it is a second language.",
+    "At home, most people grow up with one of the more than 700 regional languages. Many Javanese switch easily between Javanese with family and neighbours and Indonesian at work or with people from other islands. Indonesian has borrowed many words from Javanese, and modern Javanese in turn uses many Indonesian words.",
+    "Javanese is an Austronesian language, related to Sundanese, Madurese and Balinese. Today it is written in the Latin alphabet; its traditional script, Aksara Jawa (also called hanacaraka), is still taught in schools in Central Java, East Java and Yogyakarta and appears on street signs there.",
+    "Javanese has regional dialects: the refined standard of Solo and Yogyakarta, the “ngapak” dialects of the west (Banyumas, Tegal) and the direct East Javanese of Surabaya and Malang. Its best-known feature is its speech levels: you choose different words depending on who you talk to. The Guide explains them."
+   ]
+  },
+  {
+   "id": "diversity",
+   "title": "A diverse country",
+   "facts": [
+    [
+     "Ethnic groups",
+     "hundreds; largest: Javanese 40%, Sundanese 15.5%"
+    ],
+    [
+     "Religions (2025)",
+     "Islam 87%, Christianity 10%, Hinduism 1.7%, Buddhism 0.7%, others"
+    ],
+    [
+     "State philosophy",
+     "Pancasila, the “five principles”"
+    ]
+   ],
+   "paragraphs": [
+    "Indonesia brings together hundreds of ethnic groups, each with its own language, food and customs: from the Acehnese and Batak of Sumatra and the Dayak of Borneo to the Bugis of Sulawesi and the many peoples of Papua. Chinese, Arab and Indian Indonesians have lived in the trading cities for centuries.",
+    "Most Indonesians are Muslim, which makes Indonesia the country with the largest Muslim population in the world. The state officially recognises six religions: Islam, Protestantism, Catholicism, Hinduism (mainly on Bali), Buddhism and Confucianism. On Java, Islam often blends with older Javanese traditions and ceremonies.",
+    "Food reflects this variety. Rice is the staple almost everywhere on Java; famous Javanese dishes include gudeg from Yogyakarta, rawon from East Java, and tempe, which was invented on Java."
+   ],
+   "images": [
+    {
+     "src": "/images/img-gen-f0dcc18b6176.jpg",
+     "alt": "Istiqlal Mosque in Jakarta",
+     "caption": "Istiqlal Mosque, Jakarta.",
+     "placeholder": true
+    },
+    {
+     "src": "/images/img-L09-53a168b8f210.jpg",
+     "alt": "Facade of a Pentecostal church",
+     "caption": "A church in Java.",
+     "placeholder": true
+    },
+    {
+     "src": "/images/img-gen-a94c3ca83f4c.jpg",
+     "alt": "Balinese temple with a tiered meru tower",
+     "caption": "A Hindu temple on Bali.",
+     "placeholder": true
+    },
+    {
+     "src": "/images/img-gen-37496722cb13.jpg",
+     "alt": "Lake Maninjau with a Minangkabau house",
+     "caption": "Lake Maninjau, West Sumatra.",
+     "placeholder": true
+    },
+    {
+     "src": "/images/img-gen-7e3abc763526.jpg",
+     "alt": "Ikat textile with a human figure",
+     "caption": "Ikat cloth from Sumba.",
+     "placeholder": true
+    },
+    {
+     "src": "/images/img-gen-9152a4b1c6a2.jpg",
+     "alt": "Gado-gado vegetables with peanut sauce",
+     "caption": "Pecel: vegetables with peanut sauce.",
+     "placeholder": true
+    },
+    {
+     "src": "/images/img-gen-262f4319f85d.jpg",
+     "alt": "Sate skewers on a grill",
+     "caption": "Sate.",
+     "placeholder": true
+    }
+   ]
+  },
+  {
+   "id": "etiquette",
+   "title": "Good to know as a learner",
+   "paragraphs": [
+    "Respect for age and status shapes how people speak. Address men as Pak (Mr.) and women as Bu (Mrs.), younger adults as Mas (man) and Mbak (woman). This is also why the course teaches Krama, the polite level: as a guest and a learner, it is always the safe choice.",
+    "Give and receive things with your right hand, and point with your thumb rather than your index finger. Take off your shoes when you enter a home.",
+    "Javanese people value calm and indirect communication. A soft “inggih” (yes) can mean “I hear you” rather than “I agree”. Any effort to speak Javanese, even a simple “matur nuwun” (thank you), is warmly appreciated."
+   ],
+   "images": [
+    {
+     "src": "/images/img-L02-0f8df886cfd7.jpg",
+     "alt": "Illustration of a Javanese couple in traditional dress",
+     "caption": "Javanese dress: beskap and kebaya.",
+     "placeholder": true
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "Javanese Familiarization Course (2007): Introduction and Language basics",
+  "Wikipedia: Indonesia, Java, Javanese language (accessed November 2026)"
+ ],
+ "map": {
+  "src": "/images/map-indonesia-provinces.svg",
+  "alt": "Map of Indonesia's provinces, with the six provinces of Java marked",
+  "credit": "Map: Indon / Wikimedia Commons, CC BY-SA 3.0 (colours changed). Labels after Wikipedia's Template:Indonesia provinces labelled map.",
+  "creditUrl": "https://commons.wikimedia.org/wiki/File:Indonesia_provinces_blank_map.svg",
+  "labels": [
+   {
+    "text": "Aceh",
+    "x": 4.5,
+    "y": 18.54,
+    "java": false
+   },
+   {
+    "text": "North Sumatra",
+    "x": 7.7,
+    "y": 28.35,
+    "java": false
+   },
+   {
+    "text": "West Sumatra",
+    "x": 9.5,
+    "y": 41.44,
+    "java": false
+   },
+   {
+    "text": "Riau",
+    "x": 15.0,
+    "y": 39.25,
+    "java": false
+   },
+   {
+    "text": "Riau Islands",
+    "x": 24.0,
+    "y": 28.35,
+    "java": false
+   },
+   {
+    "text": "Bangka Belitung",
+    "x": 25.0,
+    "y": 46.89,
+    "java": false
+   },
+   {
+    "text": "Jambi",
+    "x": 16.4,
+    "y": 46.67,
+    "java": false
+   },
+   {
+    "text": "South Sumatra",
+    "x": 19.3,
+    "y": 51.9,
+    "java": false
+   },
+   {
+    "text": "Bengkulu",
+    "x": 12.1,
+    "y": 60.41,
+    "java": false
+   },
+   {
+    "text": "Lampung",
+    "x": 19.33,
+    "y": 63.9,
+    "java": false
+   },
+   {
+    "text": "Banten",
+    "x": 20.5,
+    "y": 72.69,
+    "java": true
+   },
+   {
+    "text": "Jakarta",
+    "x": 26.8,
+    "y": 62.81,
+    "java": true,
+    "arrow": "down"
+   },
+   {
+    "text": "West Java",
+    "x": 26.9,
+    "y": 70.44,
+    "java": true
+   },
+   {
+    "text": "Central Java",
+    "x": 31.83,
+    "y": 69.79,
+    "java": true
+   },
+   {
+    "text": "Yogyakarta",
+    "x": 31.5,
+    "y": 77.42,
+    "java": true,
+    "arrow": "up"
+   },
+   {
+    "text": "East Java",
+    "x": 37.2,
+    "y": 74.15,
+    "java": true
+   },
+   {
+    "text": "Bali",
+    "x": 43.5,
+    "y": 78.86,
+    "java": false
+   },
+   {
+    "text": "West Nusa Tenggara",
+    "x": 45.3,
+    "y": 78.51,
+    "java": false
+   },
+   {
+    "text": "East Nusa Tenggara",
+    "x": 54.67,
+    "y": 79.96,
+    "java": false
+   },
+   {
+    "text": "West Kalimantan",
+    "x": 32.2,
+    "y": 37.07,
+    "java": false
+   },
+   {
+    "text": "Central Kalimantan",
+    "x": 37.17,
+    "y": 44.27,
+    "java": false
+   },
+   {
+    "text": "North Kalimantan",
+    "x": 45.53,
+    "y": 21.81,
+    "java": false
+   },
+   {
+    "text": "East Kalimantan",
+    "x": 44.0,
+    "y": 37.07,
+    "java": false
+   },
+   {
+    "text": "South Kalimantan",
+    "x": 41.0,
+    "y": 55.61,
+    "java": false
+   },
+   {
+    "text": "North Sulawesi",
+    "x": 61.67,
+    "y": 30.89,
+    "java": false
+   },
+   {
+    "text": "North Maluku",
+    "x": 66.0,
+    "y": 39.98,
+    "java": false
+   },
+   {
+    "text": "Central Sulawesi",
+    "x": 55.0,
+    "y": 42.53,
+    "java": false
+   },
+   {
+    "text": "Gorontalo",
+    "x": 54.8,
+    "y": 30.31,
+    "java": false,
+    "arrow": "down"
+   },
+   {
+    "text": "West Sulawesi",
+    "x": 47.67,
+    "y": 49.79,
+    "java": false
+   },
+   {
+    "text": "South Sulawesi",
+    "x": 49.0,
+    "y": 58.88,
+    "java": false
+   },
+   {
+    "text": "Southeast Sulawesi",
+    "x": 57.5,
+    "y": 56.26,
+    "java": false
+   },
+   {
+    "text": "Maluku",
+    "x": 73.0,
+    "y": 64.33,
+    "java": false
+   },
+   {
+    "text": "Southwest Papua",
+    "x": 76.0,
+    "y": 42.53,
+    "java": false
+   },
+   {
+    "text": "West Papua",
+    "x": 81.5,
+    "y": 51.25,
+    "java": false
+   },
+   {
+    "text": "Central Papua",
+    "x": 87.5,
+    "y": 56.7,
+    "java": false
+   },
+   {
+    "text": "Papua",
+    "x": 92.0,
+    "y": 50.16,
+    "java": false
+   },
+   {
+    "text": "Highland Papua",
+    "x": 93.5,
+    "y": 56.7,
+    "java": false
+   },
+   {
+    "text": "South Papua",
+    "x": 94.0,
+    "y": 68.26,
+    "java": false
+   }
+  ]
+ }
+}

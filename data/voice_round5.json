@@ -1,0 +1,29 @@
+{
+ "_about": "Round 5: Seket, Ujang only. Native: 'Seck-et' but faster without the dash; orient at Putri's 'Sèkət.' (approved, 4).",
+ "variants": [
+  {
+   "id": "L03-p06-i012",
+   "voice": "ujang",
+   "v": "a",
+   "text": "Secket.",
+   "speed": 1.0,
+   "why": "round-4 D without the dash"
+  },
+  {
+   "id": "L03-p06-i012",
+   "voice": "ujang",
+   "v": "b",
+   "text": "Seckət.",
+   "speed": 1.0,
+   "why": "D's first syllable + Putri's schwa"
+  },
+  {
+   "id": "L03-p06-i012",
+   "voice": "ujang",
+   "v": "c",
+   "text": "(voice changer: Putri's approved 'Sèkət.' re-voiced as Ujang)",
+   "speed": 1.0,
+   "why": "speech-to-speech, eleven_multilingual_sts_v2"
+  }
+ ]
+}

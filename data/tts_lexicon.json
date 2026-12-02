@@ -1,0 +1,378 @@
+{
+ "_about": "Final TTS input per test item and voice after 3 native-rated rounds. 'clip' is the approved audio. Ties go to round 3, which addressed the round-2 comments.",
+ "items": {
+  "L01-p02-i003": {
+   "jv": "Sugeng injing",
+   "en": "Good morning.",
+   "ujang": {
+    "text": "Sugeng injing",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L01-p02-i003.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Sugeng injing",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L01-p02-i003.m4a",
+    "open": false
+   }
+  },
+  "L01-p02-i006": {
+   "jv": "Sugeng ndalu",
+   "en": "Good evening.",
+   "ujang": {
+    "text": "Sugeng ndalu",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L01-p02-i006.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Sugeng ndalu",
+    "round": 2,
+    "score": "4",
+    "clip": "media/tts_pilot/putri_r2_trim/L01-p02-i006.m4a",
+    "open": false
+   }
+  },
+  "L09-p02-i017": {
+   "jv": "sanga",
+   "en": "nine",
+   "ujang": {
+    "text": "songo",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L09-p02-i017.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "songo.",
+    "round": 3,
+    "score": "4",
+    "clip": "media/tts_pilot/putri_r3_trim/L09-p02-i017_a.m4a",
+    "comment": "i’d like more nasal",
+    "open": false
+   }
+  },
+  "L09-p02-i015": {
+   "jv": "wolu",
+   "en": "eight",
+   "ujang": {
+    "text": "wolu",
+    "round": 2,
+    "score": "4",
+    "clip": "media/tts_pilot/ujang_r2_trim/L09-p02-i015.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "wolu",
+    "round": 2,
+    "score": "4",
+    "clip": "media/tts_pilot/putri_r2_trim/L09-p02-i015.m4a",
+    "open": false
+   }
+  },
+  "L03-p02-i006": {
+   "jv": "Setu",
+   "en": "Saturday",
+   "ujang": {
+    "text": "Se-tu.",
+    "round": 3,
+    "score": "4",
+    "clip": "media/tts_pilot/ujang_r3_trim/L03-p02-i006_a.m4a",
+    "comment": "much better",
+    "open": false
+   },
+   "putri": {
+    "text": "Se-tu.",
+    "round": 3,
+    "score": "4",
+    "clip": "media/tts_pilot/putri_r3_trim/L03-p02-i006_a.m4a",
+    "comment": "",
+    "open": false
+   }
+  },
+  "L07-p02-i007": {
+   "jv": "tigan",
+   "en": "Egg",
+   "ujang": {
+    "text": "ti-gan.",
+    "round": 3,
+    "score": "4",
+    "clip": "media/tts_pilot/ujang_r3_trim/L07-p02-i007_b.m4a",
+    "comment": "",
+    "open": false,
+    "tie_break": "round 3 fixes the round-2 comment"
+   },
+   "putri": {
+    "text": "ti-gan.",
+    "round": 3,
+    "score": "4",
+    "clip": "media/tts_pilot/putri_r3_trim/L07-p02-i007_b.m4a",
+    "comment": "",
+    "open": false
+   }
+  },
+  "L07-p02-i004": {
+   "jv": "Kenthang",
+   "en": "Potato",
+   "ujang": {
+    "text": "Kenthang",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L07-p02-i004.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Kenthang",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L07-p02-i004.m4a",
+    "open": false
+   }
+  },
+  "L08-p04-i019": {
+   "jv": "Sendhok",
+   "en": "Spoon",
+   "ujang": {
+    "text": "Sèndhok.",
+    "round": 3,
+    "score": "4",
+    "clip": "media/tts_pilot/ujang_r3_trim/L08-p04-i019_b.m4a",
+    "comment": "thats it",
+    "open": false,
+    "tie_break": "round 3 fixes the round-2 comment"
+   },
+   "putri": {
+    "text": "Sendok",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L08-p04-i019.m4a",
+    "open": false
+   }
+  },
+  "L11-p03-i012": {
+   "jv": "Mendung",
+   "en": "Cloudy",
+   "ujang": {
+    "text": "Mendung",
+    "round": 2,
+    "score": "4",
+    "clip": "media/tts_pilot/ujang_r2_trim/L11-p03-i012.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Mendung",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L11-p03-i012.m4a",
+    "open": false
+   }
+  },
+  "L17-p02-i022": {
+   "jv": "Gulu",
+   "en": "Neck",
+   "ujang": {
+    "text": "Gulu",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L17-p02-i022.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Gulu",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L17-p02-i022.m4a",
+    "open": false
+   }
+  },
+  "L05-p02-i009": {
+   "jv": "Embah kakung",
+   "en": "Grandfather",
+   "ujang": {
+    "text": "Embah kakung",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L05-p02-i009.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Embah kakung",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L05-p02-i009.m4a",
+    "open": false
+   }
+  },
+  "L09-p03-i013": {
+   "jv": "Enem likur",
+   "en": "twenty-six",
+   "ujang": {
+    "text": "Enem, likur.",
+    "round": 3,
+    "score": "4",
+    "clip": "media/tts_pilot/ujang_r3_trim/L09-p03-i013_b.m4a",
+    "comment": "",
+    "open": false
+   },
+   "putri": {
+    "text": "Enem likur",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L09-p03-i013.m4a",
+    "open": false
+   }
+  },
+  "L03-p06-i012": {
+   "jv": "Seket",
+   "en": "50 fifty",
+   "ujang": {
+    "text": "Secket.",
+    "round": 5,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r5_trim/L03-p06-i012_a.m4a",
+    "comment": "this",
+    "open": false
+   },
+   "putri": {
+    "text": "Sèkət.",
+    "round": 4,
+    "score": "4",
+    "clip": "media/tts_pilot/putri_r4_trim/L03-p06-i012_b.m4a",
+    "comment": "this",
+    "open": false
+   }
+  },
+  "L18-p02-i006": {
+   "jv": "parlemen",
+   "en": "Parliament",
+   "ujang": {
+    "text": "parlemen",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L18-p02-i006.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "parlemen",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L18-p02-i006.m4a",
+    "open": false
+   }
+  },
+  "L01-p07-i004": {
+   "jv": "Kulo manggen wonten kitha Jakarta.",
+   "en": "I live in Jakarta.",
+   "ujang": {
+    "text": "Kulo manggen wonten kitho Jakarta.",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L01-p07-i004.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Kulo manggen wonten kitho Jakarta.",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L01-p07-i004.m4a",
+    "open": false
+   }
+  },
+  "L07-p07-i008": {
+   "jv": "Saget dipun bayar ngangge kartu kredit?",
+   "en": "Can I pay with a credit card?",
+   "ujang": {
+    "text": "Saget dipun bayar ngangge kartu kredit?",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L07-p07-i008.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Saget dipun bayar ngangge kartu kredit?",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L07-p07-i008.m4a",
+    "open": false
+   }
+  },
+  "L03-p02-i014": {
+   "jv": "Sakmenika dinten menapa?",
+   "en": "What day is it today?",
+   "ujang": {
+    "text": "Sakmeniko dinten menopo?",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L03-p02-i014.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Sakmeniko dinten menopo?",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L03-p02-i014.m4a",
+    "open": false
+   }
+  },
+  "L20-p06-i003": {
+   "jv": "Panjenengan sakit menapa?",
+   "en": "What happened to you?",
+   "ujang": {
+    "text": "Panjenengan sakit menopo?",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L20-p06-i003.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Panjenengan sakit menopo?",
+    "round": 3,
+    "score": "4",
+    "clip": "media/tts_pilot/putri_r3_trim/L20-p06-i003_a.m4a",
+    "comment": "",
+    "open": false
+   }
+  },
+  "L15-p02-i006": {
+   "jv": "Para murid badhe sinau seni wonten kelas meniko.",
+   "en": "Students will study art in this class.",
+   "ujang": {
+    "text": "Poro murid badhe sinau seni wonten kelas meniko.",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L15-p02-i006.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Poro murid bade sinau seni wonten kelas meniko.",
+    "round": 2,
+    "score": "4",
+    "clip": "media/tts_pilot/putri_r2_trim/L15-p02-i006.m4a",
+    "open": false
+   }
+  },
+  "L19-p07-i002": {
+   "jv": "Atos-atos! Ngatos-atos!",
+   "en": "Be careful!",
+   "ujang": {
+    "text": "Atos-atos! Ngatos-atos!",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/ujang_r2_trim/L19-p07-i002.m4a",
+    "open": false
+   },
+   "putri": {
+    "text": "Atos-atos! Ngatos-atos!",
+    "round": 2,
+    "score": "5",
+    "clip": "media/tts_pilot/putri_r2_trim/L19-p07-i002.m4a",
+    "open": false
+   }
+  }
+ },
+ "status": "All 20 test items approved by native review for both voices (2026-11-27)."
+}

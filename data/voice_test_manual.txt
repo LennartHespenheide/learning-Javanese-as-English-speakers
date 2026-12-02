@@ -1,0 +1,63 @@
+Manual generation in the ElevenLabs web app (Text to Speech), model Eleven v3, language Javanese if offered.
+Generate each line with Ujang and with Putri Maharani, download the MP3 and save it as shown.
+
+Sugeng injing
+    -> media/tts_pilot/ujang/L01-p02-i003.mp3
+    -> media/tts_pilot/putri/L01-p02-i003.mp3
+Sugeng ndalu
+    -> media/tts_pilot/ujang/L01-p02-i006.mp3
+    -> media/tts_pilot/putri/L01-p02-i006.mp3
+sanga
+    -> media/tts_pilot/ujang/L09-p02-i017.mp3
+    -> media/tts_pilot/putri/L09-p02-i017.mp3
+wolu
+    -> media/tts_pilot/ujang/L09-p02-i015.mp3
+    -> media/tts_pilot/putri/L09-p02-i015.mp3
+Setu
+    -> media/tts_pilot/ujang/L03-p02-i006.mp3
+    -> media/tts_pilot/putri/L03-p02-i006.mp3
+tigan
+    -> media/tts_pilot/ujang/L07-p02-i007.mp3
+    -> media/tts_pilot/putri/L07-p02-i007.mp3
+Kenthang
+    -> media/tts_pilot/ujang/L07-p02-i004.mp3
+    -> media/tts_pilot/putri/L07-p02-i004.mp3
+Sendhok
+    -> media/tts_pilot/ujang/L08-p04-i019.mp3
+    -> media/tts_pilot/putri/L08-p04-i019.mp3
+Mendung
+    -> media/tts_pilot/ujang/L11-p03-i012.mp3
+    -> media/tts_pilot/putri/L11-p03-i012.mp3
+Gulu
+    -> media/tts_pilot/ujang/L17-p02-i022.mp3
+    -> media/tts_pilot/putri/L17-p02-i022.mp3
+Embah kakung
+    -> media/tts_pilot/ujang/L05-p02-i009.mp3
+    -> media/tts_pilot/putri/L05-p02-i009.mp3
+Enem likur
+    -> media/tts_pilot/ujang/L09-p03-i013.mp3
+    -> media/tts_pilot/putri/L09-p03-i013.mp3
+Seket
+    -> media/tts_pilot/ujang/L03-p06-i012.mp3
+    -> media/tts_pilot/putri/L03-p06-i012.mp3
+parlemen
+    -> media/tts_pilot/ujang/L18-p02-i006.mp3
+    -> media/tts_pilot/putri/L18-p02-i006.mp3
+Kulo manggen wonten kitha Jakarta.
+    -> media/tts_pilot/ujang/L01-p07-i004.mp3
+    -> media/tts_pilot/putri/L01-p07-i004.mp3
+Saget dipun bayar ngangge kartu kredit?
+    -> media/tts_pilot/ujang/L07-p07-i008.mp3
+    -> media/tts_pilot/putri/L07-p07-i008.mp3
+Sakmenika dinten menapa?
+    -> media/tts_pilot/ujang/L03-p02-i014.mp3
+    -> media/tts_pilot/putri/L03-p02-i014.mp3
+Panjenengan sakit punapa?
+    -> media/tts_pilot/ujang/L20-p06-i003.mp3
+    -> media/tts_pilot/putri/L20-p06-i003.mp3
+Para murid badhe sinau seni wonten kelas meniko.
+    -> media/tts_pilot/ujang/L15-p02-i006.mp3
+    -> media/tts_pilot/putri/L15-p02-i006.mp3
+Atos-atos! Ngatos-atos!
+    -> media/tts_pilot/ujang/L19-p07-i002.mp3
+    -> media/tts_pilot/putri/L19-p07-i002.mp3

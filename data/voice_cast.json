@@ -1,0 +1,82 @@
+{
+ "_about": "Casting for the dialogue voice pilot (scripts/dialogue_pilot.py). 'rules' picks the TTS respelling rules from scripts/tts_rules.py that the native-rated pilot approved for that voice type. Voices with id null still need casting (run: dialogue_pilot.py voices). 'direction' holds optional ElevenLabs audio tags per scene line (index into the app's built scene lines, after drops), used only by the *_directed variants.",
+ "voices": {
+  "ujang": {
+   "id": "KCiLcCPs7bkrLUKGPXsU",
+   "rules": "ujang",
+   "gender": "male",
+   "note": "approved in the 2026-11 pilot"
+  },
+  "putri": {
+   "id": "I7sakys8pBZ1Z5f0UhT9",
+   "rules": "putri",
+   "gender": "female",
+   "note": "approved in the 2026-11 pilot"
+  },
+  "older_man_1": {
+   "id": "kYZ0IefFr4yPpf7CGkHt",
+   "rules": "ujang",
+   "gender": "male",
+   "note": "Pak Imam - Calm (javanese, middle_aged) from the voice library; Pak Harto: 50-65, warm"
+  },
+  "older_man_2": {
+   "id": "tqu2FgJzLu4PdJziSqSq",
+   "rules": "ujang",
+   "gender": "male",
+   "note": "Kurnia - Character (javanese, middle_aged) from the voice library; Pak Susilo: 50-65, distinct from Pak Harto"
+  },
+  "young_man_2": {
+   "id": "CyYm0pDg8bfmn6QckQk4",
+   "rules": "ujang",
+   "gender": "male",
+   "note": "Arga Dahana - Educational (javanese, young) from the voice library; second young male, distinct from Ujang"
+  },
+  "young_woman_2": {
+   "id": "P4vDdU2QH4BSVqmloa3S",
+   "rules": "putri",
+   "gender": "female",
+   "note": "Anita Jawa - Host or Presenter (javanese, young) from the voice library; second young female, distinct from Putri"
+  }
+ },
+ "speakers": {
+  "Pak Harto": "older_man_1",
+  "Pak Susilo": "older_man_2",
+  "Rini": "putri",
+  "Bayu": "ujang",
+  "Dewi": "young_woman_2",
+  "Agus": "young_man_2",
+  "Ponco": "ujang",
+  "Alatas": "young_man_2",
+  "Nani": "putri",
+  "Jono": "ujang"
+ },
+ "direction": {
+  "L01-p06-a11": {
+   "0": "[politely]",
+   "2": "[a bit shy]"
+  },
+  "L01-p08-a15": {
+   "0": "[politely, a little nervous]",
+   "4": "[friendly]"
+  },
+  "L01-p03-a04-1": {
+   "0": "[cheerfully]",
+   "2": "[warmly]"
+  },
+  "L01-p03-a04-2": {
+   "5": "[tired but friendly]"
+  },
+  "L01-p03-a04-3": {
+   "0": "[relaxed, casual]",
+   "2": "[casually]",
+   "5": "[laughing]"
+  },
+  "L01-p05-a08-1": {
+   "0": "[chatty]",
+   "1": "[curious]"
+  },
+  "L01-p05-a08-2": {
+   "0": "[friendly]"
+  }
+ }
+}
