@@ -1,0 +1,11 @@
+{
+ "_about": "Manual corrections layered over extracted data. Source: native-speaker review.",
+ "items": {
+  "L20-p06-i003": {
+   "jv": "Panjenengan sakit menapa?",
+   "was": "Panjenengan sakit punapa?",
+   "reason": "Original recording says 'menapa' (pronounced menåpå); course text had 'punapa'.",
+   "date": "2026-11-27"
+  }
+ }
+}

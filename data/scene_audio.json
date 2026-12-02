@@ -1,0 +1,13 @@
+{
+ "_about": "Generated scene audio chosen for the app (ElevenLabs, see scripts/dialogue_pilot.py). Per scene: the pilot variant whose line clips the app plays; 'lines' takes single lines from another variant (index into the built scene lines). Source: media/dialogue_pilot/<variant>/<scene>/lines/NN.m4a. Picked from the native-rated contact sheet (dialogue_pilot_ratings_l1-2.csv, 2026-11-27). Scenes not listed keep the original 2007 recordings.",
+ "scenes": {
+  "L01-p03-a04-1": {"variant": "scene_directed_eleven_v3", "why": "B rated 4; A had wrong stress in enjing"},
+  "L01-p03-a04-2": {"variant": "scene_eleven_v3", "why": "A rated 5"},
+  "L01-p03-a04-3": {"variant": "scene_directed_eleven_v3", "why": "B rated 5"},
+  "L01-p05-a08-1": {"variant": "scene_directed_eleven_v3", "why": "B rated 4"},
+  "L01-p05-a08-2": {"variant": "scene_eleven_v3", "why": "A rated 4"},
+  "L01-p06-a11": {"variant": "scene_directed_eleven_v4", "why": "C rated 4"},
+  "L01-p08-a15": {"variant": "scene_directed_eleven_v4", "lines": {"0": "scene_eleven_v3", "1": "scene_eleven_v3"},
+                  "why": "C rated 4 for the emotion; lines 1-2 from A, where siyang is said right"}
+ }
+}

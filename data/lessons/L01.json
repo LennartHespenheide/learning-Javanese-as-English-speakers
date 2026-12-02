@@ -1,0 +1,302 @@
+{
+ "_about": "Curated learner-facing content for Lesson 1 (see STYLE_GUIDE.md). Overrides the extracted 2007 text in scripts/build_app.py. Scene text lives in data/dialogue_scenes.json. Spelling is normalised course-wide by data/spelling.json before these overrides apply.",
+ "status": "draft, awaiting native review",
+ "updated": "2026-11-27",
+ "title": "Greetings and Introductions",
+ "titleJv": "Salam lan tepangan",
+ "intro": "Javanese changes with the person you're talking to. This course teaches Krama, the polite style you use with people you don't know well, with anyone older than you, and whenever you want to be courteous. Here you'll greet people, ask how they are, and say who you are and where you're from.",
+ "goals": [
+  "Greet someone politely at any time of day",
+  "Ask how someone is, and answer",
+  "Say your name and ask someone else's",
+  "Say where you're from and where you live",
+  "Talk about yourself, the person in front of you, and others",
+  "Notice when close friends switch to everyday Ngoko"
+ ],
+ "tips": [
+  {
+   "title": "Greetings go by the clock",
+   "body": "Javanese greetings change through the day. Roughly: *enjing* until about 10 or 11, *siyang* from late morning to mid-afternoon, *sonten* until dusk and *ndalu* after dark. Times vary a little from speaker to speaker. *Sugeng ndalu* also means \"good night\" when you leave.",
+   "examples": [
+    "L01-p02-i003",
+    "L01-p02-i004",
+    "L01-p02-i005",
+    "L01-p02-i006"
+   ]
+  },
+  {
+   "title": "No word for \"am\", \"is\" or \"are\"",
+   "body": "You just put the two halves next to each other. *Kula tiyang Indonesia*, literally \"I person Indonesia\", is a complete, polite sentence.",
+   "examples": [
+    "L01-p04-i001",
+    "L01-p04-i009"
+   ]
+  },
+  {
+   "title": "One word for he and she",
+   "body": "*Piyambakipun* means both \"he\" and \"she\"; the situation tells you who's meant. It's a mouthful, but it's the everyday polite word.",
+   "examples": [
+    "L01-p04-i004",
+    "L01-p04-i006"
+   ]
+  },
+  {
+   "title": "\"My\" comes after the word",
+   "body": "To say \"my name\", put *kula* after *nami*: *nami kula*. It works the same for everyone: *nami piyambakipun* is \"his name\" or \"her name\". To ask, say *Sinten nami panjenengan?* For someone you especially want to honour, *nami* becomes *asma*; more on that later.",
+   "examples": [
+    "L01-p07-i001",
+    "L01-p07-i002"
+   ]
+  },
+  {
+   "title": "Where you're from, where you live",
+   "body": "*Asli* means \"originally from\": *Kula asli Jakarta*. To ask: *Panjenengan asli saking pundi?*, \"Where are you from?\" For where you live now, use *manggen wonten*, \"live in\".",
+   "examples": [
+    "L01-p05-i002",
+    "L01-p07-i004"
+   ]
+  },
+  {
+   "title": "Pak, Bu, Mas, Mbak",
+   "body": "Javanese rarely uses a bare name. *Pak* (sir) and *Bu* (madam) go before the names of older or respected people, as in *Pak Harto*. For younger adults you'll hear *Mas* for men and *Mbak* for women."
+  },
+  {
+   "title": "Krama and Ngoko",
+   "body": "In the scene \"Old friends\", Pak Harto and Pak Susilo use Ngoko, the everyday style between close friends: *Kepriye kabare?* instead of *Kados pundi kabaripun?* Just listen for now. As a newcomer, Krama is the safe choice with almost anyone.",
+   "examples": [
+    "L01-p02-i007",
+    "L01-p03-i018"
+   ],
+   "link": {
+    "href": "/guide#levels",
+    "label": "More on polite and everyday Javanese"
+   }
+  },
+  {
+   "title": "You'll see \"a\" and hear \"o\"",
+   "body": "In *kula* and *punika*, the final *a* sounds like the *o* in \"more\". That's why you'll often see them written *kulo* and *puniko*. It mostly happens in the last syllable: *tiyang*, *asli* and *Jakarta* keep a plain *a*.",
+   "link": {
+    "href": "/guide#pronunciation",
+    "label": "Pronunciation guide"
+   }
+  }
+ ],
+ "items": {
+  "L01-p02-i001": {
+   "en": "hello"
+  },
+  "L01-p02-i002": {
+   "en": "hey (casual)"
+  },
+  "L01-p02-i003": {
+   "en": "Good morning."
+  },
+  "L01-p02-i004": {
+   "en": "Good afternoon (late morning to mid-afternoon)."
+  },
+  "L01-p02-i005": {
+   "en": "Good afternoon (late afternoon until dusk)."
+  },
+  "L01-p02-i006": {
+   "en": "Good evening; also good night (when leaving)."
+  },
+  "L01-p02-i008": {
+   "en": "I, me"
+  },
+  "L01-p02-i009": {
+   "en": "you (polite)"
+  },
+  "L01-p02-i010": {
+   "en": "he, she"
+  },
+  "L01-p02-i013": {
+   "en": "you (more than one person)"
+  },
+  "L01-p04-i001": {
+   "en": "I'm Indonesian."
+  },
+  "L01-p04-i002": {
+   "en": "I'm from Indonesia."
+  },
+  "L01-p04-i003": {
+   "en": "He's (or she's) Indonesian."
+  },
+  "L01-p04-i004": {
+   "en": "He's from Indonesia."
+  },
+  "L01-p04-i005": {
+   "en": "She's Indonesian."
+  },
+  "L01-p03-i007": {
+   "hide": true
+  },
+  "L01-p04-i006": {
+   "jv": "Piyambakipun asli Jakarta.",
+   "en": "She's from Jakarta."
+  },
+  "L01-p04-i007": {
+   "en": "We're Indonesian."
+  },
+  "L01-p04-i008": {
+   "en": "We're from Jakarta."
+  },
+  "L01-p04-i009": {
+   "en": "You're Indonesian."
+  },
+  "L01-p04-i010": {
+   "en": "You're from Jakarta."
+  },
+  "L01-p04-i011": {
+   "en": "These people are Indonesian."
+  },
+  "L01-p04-i012": {
+   "en": "These people are from Jakarta."
+  },
+  "L01-p05-i010": {
+   "en": "Tomo is from Madiun."
+  },
+  "L01-p05-i011": {
+   "en": "Where are Jono and Siti from?"
+  },
+  "L01-p05-i012": {
+   "en": "Jono and Siti are from Solo."
+  },
+  "L01-p07-i003": {
+   "jv": "Nami piyambakipun Ani."
+  },
+  "L01-p07-i008": {
+   "en": "These people live in Semarang."
+  },
+  "L01-p02-i012": {
+   "en": "we (usually including the person you're talking to)"
+  }
+ },
+ "vocabulary": {
+  "L01-v001": {
+   "hide": true
+  },
+  "L01-v002": {
+   "hide": true
+  },
+  "L01-v007": {
+   "en": "goodbye (said by the one leaving)"
+  },
+  "L01-v009": {
+   "en": "fine (you'll also hear sae-sae kemawon)"
+  },
+  "L01-v010": {
+   "en": "thank you"
+  },
+  "L01-v011": {
+   "en": "you're welcome"
+  },
+  "L01-v019": {
+   "jv": "tiyang-tiyang punika",
+   "en": "these people, those people"
+  },
+  "L01-v020": {
+   "jv": "manggen wonten",
+   "en": "to live (in)"
+  },
+  "L01-v021": {
+   "jv": "mboten",
+   "en": "no, not"
+  },
+  "L01-v022": {
+   "jv": "inggih",
+   "en": "yes"
+  },
+  "L01-v023": {
+   "hide": true
+  },
+  "L01-v024": {
+   "jv": "asli (saking)",
+   "en": "(originally) from"
+  },
+  "L01-v025": {
+   "hide": true
+  },
+  "L01-v026": {
+   "hide": true
+  },
+  "L01-v027": {
+   "hide": true
+  },
+  "L01-v028": {
+   "jv": "gadhahan kula",
+   "en": "mine"
+  },
+  "L01-v029": {
+   "jv": "gadhahan panjenengan",
+   "en": "yours"
+  },
+  "L01-v030": {
+   "jv": "gadhahanipun piyambakipun",
+   "en": "his, hers"
+  },
+  "L01-v032": {
+   "jv": "gadhahan kita sedaya",
+   "en": "ours"
+  },
+  "L01-v034": {
+   "jv": "gadhahan tiyang-tiyang punika",
+   "en": "theirs"
+  }
+ },
+ "review": [
+  "Lesson title in Javanese: is 'Salam lan tepangan' natural for 'Greetings and introductions'?",
+  "Greeting times: enjing until ~10–11, siang around midday, sonten late afternoon, ndalu after dark. Right for Central Java?",
+  "'tiyang-tiyang punika' for 'they': is 'piyambakipun sedaya' more natural?",
+  "'gadhahan kula / gadhahan panjenengan' for mine/yours: natural, or should the lesson only teach 'nami kula'-style possession?",
+  "Neighbours scene: is 'Wis ya!' best translated as 'Right, see you!'?",
+  "Is 'Hé' the right spelling for the casual greeting the recording has (source wrote 'Hey/Eee')?",
+  "Siang or siyang in Krama? (The app now writes siyang everywhere.)",
+  "Kita asli Surabaya (Agus speaking about himself and Siti, not the listener): natural, or would a speaker say kula sedaya? App glosses kita as 'we (usually including the person you're talking to)'.",
+  "Audio a-01-sf-fam-jv-4-5a: confirm it contains both 'Sae-sae kemawon.' and 'Kados pundi panjenengan?' (merged into one scene line).",
+  "Tip: written a sounds like o mainly in the last syllable (kula, punika), while tiyang, asli, Jakarta keep a. Correct as a beginner rule?",
+  "Would new students of the same age at a welcome evening use Krama with each other, or Ngoko/Indonesian?",
+  "gadhahanipun piyambakipun vs gadhahan piyambakipun: which is natural?",
+  "Is Halo natural in a Krama greeting?",
+  "Manggen: any accent (manggèn) in standard spelling?",
+  "Pak/Bu/Mas/Mbak tip: accurate as stated?",
+  "Asma for honoured people's names (tip mentions it without example): fine?",
+  "Culture notes (all six) are new: please check the facts and the Javanese in them (Mangga when passing, Nyuwun sewu, the -o/-i name pattern, the wedding customs)."
+ ],
+ "culture": [
+  {
+   "after": "L01-p03-a04-1",
+   "title": "The sun keeps the same hours",
+   "body": "Java lies about 7 degrees south of the equator, so day and night are close to 12 hours each, all year. The sun rises around half past five and sets around six, in January as in July. That's why greetings go by the clock and not by the season: *Sugeng enjing* covers the same hours all year round. Days start early, before the heat. Markets are busiest at dawn."
+  },
+  {
+   "after": "L01-p03-a04-2",
+   "title": "Walking past",
+   "body": "In the evening many people sit in front of their house. Walking past without a word feels cold, so people greet each other in passing: a short *Mangga*, roughly \"excuse me, I'm passing\", with a small nod. If you have to walk in front of people who are sitting, say *Nyuwun sewu* (\"excuse me\") and lower your shoulders a little as you pass."
+  },
+  {
+   "after": "L01-p03-a04-3",
+   "title": "One name is enough",
+   "body": "Many Javanese have just one name, like Pak Harto or Pak Susilo: there is no family name to look up. *Pak* and *Bu* go in front of that one name. You'll notice a pattern too: many men's names end in -o (Harto, Susilo, Jono), many women's names in -i (Sri, Rini, Dewi)."
+  },
+  {
+   "after": "L01-p05-a08-2",
+   "title": "Where you're really from",
+   "body": "*Asli* means \"originally from\", and it matters. Someone who has lived in Jakarta for thirty years will still tell you they're *asli* Solo. Once a year, after the fasting month of Ramadan, millions of people travel back to their home towns for Lebaran. This is called *mudik*, and for a week Jakarta is strangely quiet."
+  },
+  {
+   "after": "L01-p06-a11",
+   "title": "A Javanese wedding reception",
+   "body": "A reception can have hundreds of guests, sometimes more than a thousand. Guests come and go: they queue up to shake hands with the couple and both sets of parents, eat, and leave. The usual gift is money in an envelope, dropped into a box at the entrance. There is often live music, sometimes a gamelan.",
+   "image": {
+    "src": "/images/img-gen-0a7c49630464.jpg",
+    "alt": "A gamelan ensemble with gongs and metal xylophones",
+    "placeholder": true
+   }
+  },
+  {
+   "after": "L01-p08-a15",
+   "title": "Bandung speaks Sundanese",
+   "body": "Bandung is in West Java, the home of the Sundanese, who have their own language. At a course with people from all over Indonesia, colleagues usually talk in Indonesian. When two Javanese find each other far from home, switching to Javanese is an instant bond, and Krama keeps it polite while they're still strangers."
+  }
+ ]
+}

@@ -1,0 +1,471 @@
+{
+ "lesson": 1,
+ "scenes": [
+  {
+   "scene": "L01-p03-a04-1",
+   "title": "Neighbours: good morning",
+   "setting": "Pak Harto steps out of his house in the morning and sees his neighbour Pak Susilo.",
+   "chars": 107,
+   "lines": [
+    {
+     "i": 0,
+     "speaker": "Pak Harto",
+     "voice": "older_man_1",
+     "voice_id": "kYZ0IefFr4yPpf7CGkHt",
+     "jv": "Sugeng enjing!",
+     "en": "Good morning!",
+     "original_audio": "media/audio/a01-04-01.mp3",
+     "tts": "Sugeng enjing!",
+     "tag": "[cheerfully]"
+    },
+    {
+     "i": 1,
+     "speaker": "Pak Susilo",
+     "voice": "older_man_2",
+     "voice_id": "tqu2FgJzLu4PdJziSqSq",
+     "jv": "Sugeng enjing.",
+     "en": "Good morning.",
+     "original_audio": "media/audio/a01-04-02.mp3",
+     "tts": "Sugeng enjing.",
+     "tag": ""
+    },
+    {
+     "i": 2,
+     "speaker": "Pak Harto",
+     "voice": "older_man_1",
+     "voice_id": "kYZ0IefFr4yPpf7CGkHt",
+     "jv": "Kados pundi kabaripun?",
+     "en": "How are you?",
+     "original_audio": "media/audio/a01-04-05.mp3",
+     "tts": "Kados pundi kabaripun?",
+     "tag": "[warmly]"
+    },
+    {
+     "i": 3,
+     "speaker": "Pak Susilo",
+     "voice": "older_man_2",
+     "voice_id": "tqu2FgJzLu4PdJziSqSq",
+     "jv": "Sae-sae kemawon. Kados pundi panjenengan?",
+     "en": "Fine, thanks. And you?",
+     "original_audio": "media/audio/a-01-sf-fam-jv-4-5a.mp3",
+     "tts": "Sae-sae kemawon. Kados pundi panjenengan?",
+     "tag": ""
+    },
+    {
+     "i": 4,
+     "speaker": "Pak Harto",
+     "voice": "older_man_1",
+     "voice_id": "kYZ0IefFr4yPpf7CGkHt",
+     "jv": "Sae-sae kemawon.",
+     "en": "Fine, thanks.",
+     "original_audio": "media/audio/a01-04-06.mp3",
+     "tts": "Sae-sae kemawon.",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "scene": "L01-p03-a04-2",
+   "title": "Neighbours: good evening",
+   "setting": "Another day. It's dark when Pak Susilo walks past Pak Harto's house on his way home.",
+   "chars": 166,
+   "lines": [
+    {
+     "i": 0,
+     "speaker": "Pak Harto",
+     "voice": "older_man_1",
+     "voice_id": "kYZ0IefFr4yPpf7CGkHt",
+     "jv": "Sugeng ndalu, Pak Susilo.",
+     "en": "Good evening, Pak Susilo.",
+     "original_audio": "media/audio/a01-04-07.mp3",
+     "tts": "Sugeng ndalu, Pak Susilo.",
+     "tag": ""
+    },
+    {
+     "i": 1,
+     "speaker": "Pak Susilo",
+     "voice": "older_man_2",
+     "voice_id": "tqu2FgJzLu4PdJziSqSq",
+     "jv": "Sugeng ndalu, Pak Harto.",
+     "en": "Good evening, Pak Harto.",
+     "original_audio": "media/audio/a01-04-08.mp3",
+     "tts": "Sugeng ndalu, Pak Harto.",
+     "tag": ""
+    },
+    {
+     "i": 2,
+     "speaker": "Pak Harto",
+     "voice": "older_man_1",
+     "voice_id": "kYZ0IefFr4yPpf7CGkHt",
+     "jv": "Kados pundi kabaripun, Pak Susilo?",
+     "en": "How are you, Pak Susilo?",
+     "original_audio": "media/audio/a01-04-09.mp3",
+     "tts": "Kados pundi kabaripun, Pak Susilo?",
+     "tag": ""
+    },
+    {
+     "i": 3,
+     "speaker": "Pak Susilo",
+     "voice": "older_man_2",
+     "voice_id": "tqu2FgJzLu4PdJziSqSq",
+     "jv": "Sae-sae kemawon.",
+     "en": "Fine, thanks.",
+     "original_audio": "media/audio/a01-04-10.mp3",
+     "tts": "Sae-sae kemawon.",
+     "tag": ""
+    },
+    {
+     "i": 4,
+     "speaker": "Pak Susilo",
+     "voice": "older_man_2",
+     "voice_id": "tqu2FgJzLu4PdJziSqSq",
+     "jv": "Panjenengan kados pundi?",
+     "en": "And you?",
+     "original_audio": "media/audio/a01-04-11.mp3",
+     "tts": "Panjenengan kados pundi?",
+     "tag": ""
+    },
+    {
+     "i": 5,
+     "speaker": "Pak Harto",
+     "voice": "older_man_1",
+     "voice_id": "kYZ0IefFr4yPpf7CGkHt",
+     "jv": "Sae-sae kemawon. Sugeng ndalu.",
+     "en": "Fine, thanks. Good night.",
+     "original_audio": "media/audio/a01-04-12.mp3",
+     "tts": "Sae-sae kemawon. Sugeng ndalu.",
+     "tag": "[tired but friendly]"
+    },
+    {
+     "i": 6,
+     "speaker": "Pak Susilo",
+     "voice": "older_man_2",
+     "voice_id": "tqu2FgJzLu4PdJziSqSq",
+     "jv": "Sugeng ndalu.",
+     "en": "Good night.",
+     "original_audio": "media/audio/a01-04-13.mp3",
+     "tts": "Sugeng ndalu.",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "scene": "L01-p03-a04-3",
+   "title": "Old friends",
+   "setting": "Pak Harto and Pak Susilo have known each other for years. Between close friends the same chat sounds different: they use Ngoko, everyday Javanese.",
+   "chars": 79,
+   "lines": [
+    {
+     "i": 0,
+     "speaker": "Pak Harto",
+     "voice": "older_man_1",
+     "voice_id": "kYZ0IefFr4yPpf7CGkHt",
+     "jv": "Hé, Pak Susilo!",
+     "en": "Hey, Pak Susilo!",
+     "original_audio": "media/audio/a01-04-14.mp3",
+     "tts": "Hé, Pak Susilo!",
+     "tag": "[relaxed, casual]"
+    },
+    {
+     "i": 1,
+     "speaker": "Pak Susilo",
+     "voice": "older_man_2",
+     "voice_id": "tqu2FgJzLu4PdJziSqSq",
+     "jv": "Hé, Pak Harto!",
+     "en": "Hey, Pak Harto!",
+     "original_audio": "media/audio/a01-04-15.mp3",
+     "tts": "Hé, Pak Harto!",
+     "tag": ""
+    },
+    {
+     "i": 2,
+     "speaker": "Pak Harto",
+     "voice": "older_man_1",
+     "voice_id": "kYZ0IefFr4yPpf7CGkHt",
+     "jv": "Kepriye kabare?",
+     "en": "How's it going?",
+     "original_audio": "media/audio/a01-04-16.mp3",
+     "tts": "Kepriye kabare?",
+     "tag": "[casually]"
+    },
+    {
+     "i": 3,
+     "speaker": "Pak Susilo",
+     "voice": "older_man_2",
+     "voice_id": "tqu2FgJzLu4PdJziSqSq",
+     "jv": "Apik wae. Kowe kepriye?",
+     "en": "Fine. You?",
+     "original_audio": "media/audio/a01-04-17.mp3",
+     "tts": "Apik wae. Kowe kepriye?",
+     "tag": ""
+    },
+    {
+     "i": 4,
+     "speaker": "Pak Harto",
+     "voice": "older_man_1",
+     "voice_id": "kYZ0IefFr4yPpf7CGkHt",
+     "jv": "Apik!",
+     "en": "Good!",
+     "original_audio": "media/audio/a01-04-18.mp3",
+     "tts": "Apik!",
+     "tag": ""
+    },
+    {
+     "i": 5,
+     "speaker": "Pak Susilo",
+     "voice": "older_man_2",
+     "voice_id": "tqu2FgJzLu4PdJziSqSq",
+     "jv": "Wis ya!",
+     "en": "Right, see you!",
+     "original_audio": "media/audio/a01-04-19.mp3",
+     "tts": "Wis ya!",
+     "tag": "[laughing]"
+    }
+   ]
+  },
+  {
+   "scene": "L01-p05-a08",
+   "title": "Where are you from?",
+   "setting": "A welcome evening for new students in Yogyakarta. Rini chats with Bayu; nearby, Dewi meets Agus and his friend Siti.",
+   "chars": 207,
+   "lines": [
+    {
+     "i": 0,
+     "speaker": "Rini",
+     "voice": "putri",
+     "voice_id": "I7sakys8pBZ1Z5f0UhT9",
+     "jv": "Kula asli Jakarta.",
+     "en": "I'm from Jakarta.",
+     "original_audio": "media/audio/a-01-sf-fam-jv-8-1-1.mp3",
+     "tts": "Kulo asli Jakarta.",
+     "tag": "[chatty]"
+    },
+    {
+     "i": 1,
+     "speaker": "Rini",
+     "voice": "putri",
+     "voice_id": "I7sakys8pBZ1Z5f0UhT9",
+     "jv": "Panjenengan asli saking pundi?",
+     "en": "Where are you from?",
+     "original_audio": "media/audio/a-01-sf-fam-jv-8-1-2.mp3",
+     "tts": "Panjenengan asli saking pundi?",
+     "tag": "[curious]"
+    },
+    {
+     "i": 2,
+     "speaker": "Bayu",
+     "voice": "ujang",
+     "voice_id": "KCiLcCPs7bkrLUKGPXsU",
+     "jv": "Kula asli Jakarta.",
+     "en": "I'm from Jakarta.",
+     "original_audio": "media/audio/a-01-sf-fam-jv-8-1-3.mp3",
+     "tts": "Kulo asli Jakarta.",
+     "tag": ""
+    },
+    {
+     "i": 3,
+     "speaker": "Rini",
+     "voice": "putri",
+     "voice_id": "I7sakys8pBZ1Z5f0UhT9",
+     "jv": "Sri asli Solo.",
+     "en": "Sri is from Solo.",
+     "original_audio": "media/audio/a-01-sf-fam-jv-8-2-1.mp3",
+     "tts": "Sri asli Solo.",
+     "tag": ""
+    },
+    {
+     "i": 4,
+     "speaker": "Rini",
+     "voice": "putri",
+     "voice_id": "I7sakys8pBZ1Z5f0UhT9",
+     "jv": "Jono asli saking pundi?",
+     "en": "Where's Jono from?",
+     "original_audio": "media/audio/a-01-sf-fam-jv-8-2-2.mp3",
+     "tts": "Jono asli saking pundi?",
+     "tag": ""
+    },
+    {
+     "i": 5,
+     "speaker": "Bayu",
+     "voice": "ujang",
+     "voice_id": "KCiLcCPs7bkrLUKGPXsU",
+     "jv": "Piyambakipun asli Semarang.",
+     "en": "He's from Semarang.",
+     "original_audio": "media/audio/a-01-sf-fam-jv-8-2-3.mp3",
+     "tts": "Piyambakipun asli Semarang.",
+     "tag": ""
+    },
+    {
+     "i": 6,
+     "speaker": "Dewi",
+     "voice": "young_woman_2",
+     "voice_id": "P4vDdU2QH4BSVqmloa3S",
+     "jv": "Kula asli Jogja.",
+     "en": "I'm from Jogja.",
+     "original_audio": "media/audio/a-01-sf-fam-jv-8-3-1.mp3",
+     "tts": "Kulo asli Jogjo.",
+     "tag": "[friendly]"
+    },
+    {
+     "i": 7,
+     "speaker": "Dewi",
+     "voice": "young_woman_2",
+     "voice_id": "P4vDdU2QH4BSVqmloa3S",
+     "jv": "Panjenengan kalian Siti asli saking pundi?",
+     "en": "Where are you and Siti from?",
+     "original_audio": "media/audio/a-01-sf-fam-jv-8-3-2.mp3",
+     "tts": "Panjenengan kalian Siti asli saking pundi?",
+     "tag": ""
+    },
+    {
+     "i": 8,
+     "speaker": "Agus",
+     "voice": "young_man_2",
+     "voice_id": "CyYm0pDg8bfmn6QckQk4",
+     "jv": "Kita asli Surabaya.",
+     "en": "We're from Surabaya.",
+     "original_audio": "media/audio/a-01-sf-fam-jv-8-3-3.mp3",
+     "tts": "Kito asli Suroboyo.",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "scene": "L01-p06-a11",
+   "title": "Introducing yourself",
+   "setting": "A wedding reception on a Sunday morning. Ponco turns to the guest sitting next to him.",
+   "chars": 85,
+   "lines": [
+    {
+     "i": 0,
+     "speaker": "Ponco",
+     "voice": "ujang",
+     "voice_id": "KCiLcCPs7bkrLUKGPXsU",
+     "jv": "Sugeng enjing!",
+     "en": "Good morning!",
+     "original_audio": "media/audio/a01-11-02.mp3",
+     "tts": "Sugeng enjing!",
+     "tag": "[politely]"
+    },
+    {
+     "i": 1,
+     "speaker": "Alatas",
+     "voice": "young_man_2",
+     "voice_id": "CyYm0pDg8bfmn6QckQk4",
+     "jv": "Sugeng enjing!",
+     "en": "Good morning!",
+     "original_audio": "media/audio/a01-11-03.mp3",
+     "tts": "Sugeng enjing!",
+     "tag": ""
+    },
+    {
+     "i": 2,
+     "speaker": "Ponco",
+     "voice": "ujang",
+     "voice_id": "KCiLcCPs7bkrLUKGPXsU",
+     "jv": "Nami kula Ponco.",
+     "en": "My name is Ponco.",
+     "original_audio": "media/audio/a01-11-04.mp3",
+     "tts": "Nami kulo Ponco.",
+     "tag": "[a bit shy]"
+    },
+    {
+     "i": 3,
+     "speaker": "Ponco",
+     "voice": "ujang",
+     "voice_id": "KCiLcCPs7bkrLUKGPXsU",
+     "jv": "Sinten nami panjenengan?",
+     "en": "What's your name?",
+     "original_audio": "media/audio/a01-11-05.mp3",
+     "tts": "Sinten nami panjenengan?",
+     "tag": ""
+    },
+    {
+     "i": 4,
+     "speaker": "Alatas",
+     "voice": "young_man_2",
+     "voice_id": "CyYm0pDg8bfmn6QckQk4",
+     "jv": "Nami kula Alatas.",
+     "en": "My name is Alatas.",
+     "original_audio": "media/audio/a01-11-06.mp3",
+     "tts": "Nami kulo Alatas.",
+     "tag": ""
+    }
+   ]
+  },
+  {
+   "scene": "L01-p08-a15",
+   "title": "A new colleague",
+   "setting": "A training course in Bandung. At lunch on the first day, Nani sits down next to Jono.",
+   "chars": 173,
+   "lines": [
+    {
+     "i": 0,
+     "speaker": "Nani",
+     "voice": "putri",
+     "voice_id": "I7sakys8pBZ1Z5f0UhT9",
+     "jv": "Sugeng siyang.",
+     "en": "Good afternoon.",
+     "original_audio": "media/audio/a01-15-01.mp3",
+     "tts": "Sugeng siyang.",
+     "tag": "[politely, a little nervous]"
+    },
+    {
+     "i": 1,
+     "speaker": "Jono",
+     "voice": "ujang",
+     "voice_id": "KCiLcCPs7bkrLUKGPXsU",
+     "jv": "Sugeng siyang.",
+     "en": "Good afternoon.",
+     "original_audio": "media/audio/a01-15-03.mp3",
+     "tts": "Sugeng siyang.",
+     "tag": ""
+    },
+    {
+     "i": 2,
+     "speaker": "Nani",
+     "voice": "putri",
+     "voice_id": "I7sakys8pBZ1Z5f0UhT9",
+     "jv": "Nami kula Nani. Sinten nami panjenengan?",
+     "en": "My name is Nani. What's your name?",
+     "original_audio": "media/audio/a01-15-04.mp3",
+     "tts": "Nami kulo Nani. Sinten nami panjenengan?",
+     "tag": ""
+    },
+    {
+     "i": 3,
+     "speaker": "Jono",
+     "voice": "ujang",
+     "voice_id": "KCiLcCPs7bkrLUKGPXsU",
+     "jv": "Nami kula Jono.",
+     "en": "My name is Jono.",
+     "original_audio": "media/audio/a01-15-05.mp3",
+     "tts": "Nami kulo Jono.",
+     "tag": ""
+    },
+    {
+     "i": 4,
+     "speaker": "Nani",
+     "voice": "putri",
+     "voice_id": "I7sakys8pBZ1Z5f0UhT9",
+     "jv": "Kula manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+     "en": "I live in Jakarta. Where do you live?",
+     "original_audio": "media/audio/a01-15-06.mp3",
+     "tts": "Kulo manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+     "tag": "[friendly]"
+    },
+    {
+     "i": 5,
+     "speaker": "Jono",
+     "voice": "ujang",
+     "voice_id": "KCiLcCPs7bkrLUKGPXsU",
+     "jv": "Kula manggen wonten Jakarta.",
+     "en": "I live in Jakarta.",
+     "original_audio": "media/audio/a01-15-07.mp3",
+     "tts": "Kulo manggen wonten Jakarta.",
+     "tag": ""
+    }
+   ]
+  }
+ ]
+}

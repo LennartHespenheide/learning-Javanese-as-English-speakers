@@ -1,0 +1,31 @@
+{
+ "_about": "Round 3: two variants per weak item from round 2 (score <= 3 or a 'slower' comment). Spellings follow standard Javanese Latin orthography (è = open e, ê = schwa as in dictionaries) and the IPA in data/ipa_lexicon.csv. speed = ElevenLabs voice_settings.speed (1.0 = default).",
+ "variants": [
+  {"id": "L03-p02-i006", "voice": "ujang", "v": "a", "text": "Se-tu.", "speed": 0.9, "why": "pause se-tu"},
+  {"id": "L03-p02-i006", "voice": "ujang", "v": "b", "text": "Sê... tu.", "speed": 0.9, "why": "schwa + explicit pause"},
+  {"id": "L03-p02-i006", "voice": "putri", "v": "a", "text": "Se-tu.", "speed": 0.9, "why": "pause se-tu"},
+  {"id": "L03-p02-i006", "voice": "putri", "v": "b", "text": "Sê... tu.", "speed": 0.9, "why": "schwa + explicit pause"},
+
+  {"id": "L07-p02-i007", "voice": "ujang", "v": "a", "text": "tigan.", "speed": 0.8, "why": "slower"},
+  {"id": "L07-p02-i007", "voice": "ujang", "v": "b", "text": "ti-gan.", "speed": 0.85, "why": "slower, syllables"},
+  {"id": "L07-p02-i007", "voice": "putri", "v": "a", "text": "tigan.", "speed": 0.8, "why": "slower"},
+  {"id": "L07-p02-i007", "voice": "putri", "v": "b", "text": "ti-gan.", "speed": 0.85, "why": "slower, syllables"},
+
+  {"id": "L09-p02-i017", "voice": "putri", "v": "a", "text": "songo.", "speed": 0.9, "why": "same respelling as Ujang (rated 5), slower"},
+  {"id": "L09-p02-i017", "voice": "putri", "v": "b", "text": "sòngò", "speed": 0.9, "why": "open-o accent"},
+
+  {"id": "L08-p04-i019", "voice": "ujang", "v": "a", "text": "Sendok.", "speed": 1.0, "why": "Putri rated 5 with this spelling"},
+  {"id": "L08-p04-i019", "voice": "ujang", "v": "b", "text": "Sèndhok.", "speed": 1.0, "why": "standard accent spelling"},
+
+  {"id": "L09-p03-i013", "voice": "ujang", "v": "a", "text": "Ênêm likur.", "speed": 0.9, "why": "schwa marked, said 'enemy rikur'"},
+  {"id": "L09-p03-i013", "voice": "ujang", "v": "b", "text": "Enem, likur.", "speed": 0.9, "why": "pause between words"},
+
+  {"id": "L03-p06-i012", "voice": "ujang", "v": "a", "text": "Sèket.", "speed": 1.0, "why": "native: better sèket"},
+  {"id": "L03-p06-i012", "voice": "ujang", "v": "b", "text": "Sèkêt.", "speed": 1.0, "why": "sèket with schwa marked (IPA /sɛ.kət/)"},
+  {"id": "L03-p06-i012", "voice": "putri", "v": "a", "text": "Sèket.", "speed": 1.0, "why": "native: better sèket"},
+  {"id": "L03-p06-i012", "voice": "putri", "v": "b", "text": "Sèkêt.", "speed": 1.0, "why": "sèket with schwa marked (IPA /sɛ.kət/)"},
+
+  {"id": "L20-p06-i003", "voice": "putri", "v": "a", "text": "Panjenengan sakit menopo?", "speed": 0.85, "why": "slower"},
+  {"id": "L20-p06-i003", "voice": "putri", "v": "b", "text": "Panjenengan, sakit menopo?", "speed": 0.8, "why": "slower with phrase break"}
+ ]
+}

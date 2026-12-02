@@ -1,0 +1,2318 @@
+[
+ {
+  "id": "L01-p03-a04",
+  "lesson": 1,
+  "page": "L01-p03",
+  "activity": 4,
+  "instruction": "Listen to the following dialogues and repeat after the speaker.",
+  "speakers": [
+   "Pak Harto",
+   "Pak Susilo"
+  ],
+  "lines": [
+   {
+    "speaker": "Pak Harto",
+    "jv": "Sugeng injing!",
+    "en": "In the morning",
+    "audio": "a01-04-01",
+    "itemId": "L01-p03-i001"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Sugeng injing.",
+    "en": "Good morning.",
+    "audio": "a01-04-02",
+    "itemId": "L01-p03-i002"
+   },
+   {
+    "speaker": "Pak Harto",
+    "jv": "Sugeng siang!",
+    "en": "During the day",
+    "audio": "a01-04-03",
+    "itemId": "L01-p03-i003"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Sugeng siang",
+    "en": "Good afternoon.",
+    "audio": "a01-04-04",
+    "itemId": "L01-p03-i004"
+   },
+   {
+    "speaker": "Pak Harto",
+    "jv": "Kados pundi kabaripun?",
+    "en": "How are you?",
+    "audio": "a01-04-05",
+    "itemId": "L01-p03-i005"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Sae-sae kemawon.",
+    "en": "Fine, thank you. And you?",
+    "audio": "a-01-sf-fam-jv-4-5a",
+    "itemId": "L01-p03-i006"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Kados punji panjenengan?",
+    "en": "Fine, thank you. And you?",
+    "audio": "a-01-sf-fam-jv-4-5a",
+    "itemId": "L01-p03-i006"
+   },
+   {
+    "speaker": "Pak Harto",
+    "jv": "Sae-sae kemawon.",
+    "en": "Very well.",
+    "audio": "a01-04-06",
+    "itemId": "L01-p03-i008"
+   },
+   {
+    "speaker": "Pak Harto",
+    "jv": "Sugeng ndalu, Pak Susilo",
+    "en": "In the evening",
+    "audio": "a01-04-07",
+    "itemId": "L01-p03-i009"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Sugeng ndalu, Pak Harto",
+    "en": "Good evening, Mr. Harto",
+    "audio": "a01-04-08",
+    "itemId": "L01-p03-i010"
+   },
+   {
+    "speaker": "Pak Harto",
+    "jv": "Kados pundi kabaripun, Pak Susilo?",
+    "en": "How are you Mr. Susilo?",
+    "audio": "a01-04-09",
+    "itemId": "L01-p03-i011"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Sae-sae kemawon.",
+    "en": "Fine, thank you. And you?",
+    "audio": "a01-04-10",
+    "itemId": "L01-p03-i012"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Panjenengan kados pundi?",
+    "en": "Fine, thank you. And you?",
+    "audio": "a01-04-11",
+    "itemId": "L01-p03-i013"
+   },
+   {
+    "speaker": "Pak Harto",
+    "jv": "Sae-sae kemawon. Sugeng ndalu",
+    "en": "Fine. Good night.",
+    "audio": "a01-04-12",
+    "itemId": "L01-p03-i014"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Sugeng ndalu.",
+    "en": "Good night.",
+    "audio": "a01-04-13",
+    "itemId": "L01-p03-i015"
+   },
+   {
+    "speaker": "Pak Harto",
+    "jv": "Hey/Eee Pak Susilo.",
+    "en": "Informal",
+    "audio": "a01-04-14",
+    "itemId": "L01-p03-i016"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Hey/Eee Pak Harto",
+    "en": "Hi Mr. Harto.",
+    "audio": "a01-04-15",
+    "itemId": "L01-p03-i017"
+   },
+   {
+    "speaker": "Pak Harto",
+    "jv": "Kepriye kabare?",
+    "en": "How are you?",
+    "audio": "a01-04-16",
+    "itemId": "L01-p03-i018"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Apik wae. Kowe kepriye?",
+    "en": "Good. And you?",
+    "audio": "a01-04-17",
+    "itemId": "L01-p03-i019"
+   },
+   {
+    "speaker": "Pak Harto",
+    "jv": "Apik!",
+    "en": "Good!",
+    "audio": "a01-04-18",
+    "itemId": "L01-p03-i020"
+   },
+   {
+    "speaker": "Pak Susilo",
+    "jv": "Wis ya!",
+    "en": "Bye!",
+    "audio": "a01-04-19",
+    "itemId": "L01-p03-i021"
+   }
+  ]
+ },
+ {
+  "id": "L01-p05-a08",
+  "lesson": 1,
+  "page": "L01-p05",
+  "activity": 8,
+  "instruction": "Listen to the following dialogues in Javanese. Repeat after the speaker. Follow along in your workbook.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Kulo asli Jakarta.",
+    "en": "I am from Jakarta.",
+    "audio": "a-01-sf-fam-jv-8-1-1",
+    "itemId": "L01-p05-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan asli saking pundi?",
+    "en": "Where are you from?",
+    "audio": "a-01-sf-fam-jv-8-1-2",
+    "itemId": "L01-p05-i002"
+   },
+   {
+    "speaker": "B",
+    "jv": "Kula asli Jakarta.",
+    "en": "I am from Jakarta.",
+    "audio": "a-01-sf-fam-jv-8-1-3",
+    "itemId": "L01-p05-i003"
+   },
+   {
+    "speaker": "A",
+    "jv": "Sri asli Solo.",
+    "en": "Sri is from Solo.",
+    "audio": "a-01-sf-fam-jv-8-2-1",
+    "itemId": "L01-p05-i004"
+   },
+   {
+    "speaker": null,
+    "jv": "Jono asli saking pundi?",
+    "en": "Where is Jono from?",
+    "audio": "a-01-sf-fam-jv-8-2-2",
+    "itemId": "L01-p05-i005"
+   },
+   {
+    "speaker": "B",
+    "jv": "Piyambaipun asli Semarang.",
+    "en": "He is from Semarang.",
+    "audio": "a-01-sf-fam-jv-8-2-3",
+    "itemId": "L01-p05-i006"
+   },
+   {
+    "speaker": "A",
+    "jv": "Kulo asli Djokja.",
+    "en": "I am from Djokja.",
+    "audio": "a-01-sf-fam-jv-8-3-1",
+    "itemId": "L01-p05-i007"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan kalian Siti asli saking pundi?",
+    "en": "Where are you and Siti from?",
+    "audio": "a-01-sf-fam-jv-8-3-2",
+    "itemId": "L01-p05-i008"
+   },
+   {
+    "speaker": "B",
+    "jv": "Kita asli Surabaya.",
+    "en": "We are from Surabaya.",
+    "audio": "a-01-sf-fam-jv-8-3-3",
+    "itemId": "L01-p05-i009"
+   },
+   {
+    "speaker": "A",
+    "jv": "Tomo asli Mediun.",
+    "en": null,
+    "audio": "a-01-sf-fam-jv-8-4-1",
+    "itemId": "L01-p05-i010"
+   },
+   {
+    "speaker": null,
+    "jv": "Djono kalian Siti asli saking pundi?",
+    "en": "Where are Djono and Siti from?",
+    "audio": "a-01-sf-fam-jv-8-4-2",
+    "itemId": "L01-p05-i011"
+   },
+   {
+    "speaker": "B",
+    "jv": "Djono kalian Siti asli Solo.",
+    "en": "They are from Solo.",
+    "audio": "a-01-sf-fam-jv-8-4-3",
+    "itemId": "L01-p05-i012"
+   }
+  ]
+ },
+ {
+  "id": "L01-p06-a11",
+  "lesson": 1,
+  "page": "L01-p06",
+  "activity": 11,
+  "instruction": "Listen to the following dialogue and repeat after the speaker.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Sugeng injing!",
+    "en": "Good morning!",
+    "audio": "a01-11-02",
+    "itemId": "L01-p06-i001"
+   },
+   {
+    "speaker": "B",
+    "jv": "Sugeng injing!",
+    "en": "Good morning!",
+    "audio": "a01-11-03",
+    "itemId": "L01-p06-i002"
+   },
+   {
+    "speaker": "A",
+    "jv": "Nami kulo Ponco.",
+    "en": "My name is Ponco. What is your name?",
+    "audio": "a01-11-04",
+    "itemId": "L01-p06-i003"
+   },
+   {
+    "speaker": "A",
+    "jv": "Sinten nami panjenengan?",
+    "en": "My name is Ponco. What is your name?",
+    "audio": "a01-11-05",
+    "itemId": "L01-p06-i004"
+   },
+   {
+    "speaker": "B",
+    "jv": "Nami kulo Alatas.",
+    "en": "My name is Alatas.",
+    "audio": "a01-11-06",
+    "itemId": "L01-p06-i005"
+   }
+  ]
+ },
+ {
+  "id": "L01-p08-a15",
+  "lesson": 1,
+  "page": "L01-p08",
+  "activity": 15,
+  "instruction": "Listen to the following dialogue and repeat after the speaker. Follow along in your workbook. Make up a similar dialogue. Work in pairs or in small groups.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Sugeng siang.",
+    "en": null,
+    "audio": "a01-15-01",
+    "itemId": "L01-p08-i001"
+   },
+   {
+    "speaker": "B",
+    "jv": "Sugeng siang.",
+    "en": null,
+    "audio": "a01-15-03",
+    "itemId": "L01-p08-i002"
+   },
+   {
+    "speaker": "A",
+    "jv": "Nami kulo Nani. Sinten nami panjenengan?",
+    "en": null,
+    "audio": "a01-15-04",
+    "itemId": "L01-p08-i003"
+   },
+   {
+    "speaker": "B",
+    "jv": "Nami kulo Djono.",
+    "en": null,
+    "audio": "a01-15-05",
+    "itemId": "L01-p08-i004"
+   },
+   {
+    "speaker": "A",
+    "jv": "Kulo manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+    "en": null,
+    "audio": "a01-15-06",
+    "itemId": "L01-p08-i005"
+   },
+   {
+    "speaker": "B",
+    "jv": ". Kulo manggen wonten Jakarta.",
+    "en": null,
+    "audio": "a01-15-07",
+    "itemId": "L01-p08-i006"
+   }
+  ]
+ },
+ {
+  "id": "L02-p03-a04",
+  "lesson": 2,
+  "page": "L02-p03",
+  "activity": 4,
+  "instruction": "Listen to the following dialogues and repeat after the speaker. Follow along in your workbook. Then, break into pairs or small groups and make up similar dialogues.",
+  "speakers": [
+   "A"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Kulo manggen wonten ing griya ageng. Panjenengan manggen wonten pundi?",
+    "en": "I live in a big house. Where do you live?",
+    "audio": "a02-04-01",
+    "itemId": "L02-p03-i001"
+   },
+   {
+    "speaker": "A",
+    "jv": "Kulo manggen wonten ing kam militer.",
+    "en": "I live in a tent in a military camp.",
+    "audio": "a02-04-02",
+    "itemId": "L02-p03-i002"
+   },
+   {
+    "speaker": "A",
+    "jv": "Djono manggen wonten ing hotel. Sri manggen wonten pundi?",
+    "en": "Bob (Djono) lives in the hotel. Where does Ann (Sri) live?",
+    "audio": "a02-04-03",
+    "itemId": "L02-p03-i003"
+   },
+   {
+    "speaker": "A",
+    "jv": "Sri manggen wonten ing gedong apartemen.",
+    "en": "Ann (Sri) lives in an apartment building.",
+    "audio": "a02-04-04",
+    "itemId": "L02-p03-i004"
+   },
+   {
+    "speaker": "A",
+    "jv": "Kita manggen wonten ing asrama militer. Djono kalian Prapto menggen wonten pundi?",
+    "en": "We live in the barracks. Where do Bob (Djono) and Ann (Prapto) live?",
+    "audio": "a02-04-05",
+    "itemId": "L02-p03-i005"
+   },
+   {
+    "speaker": "A",
+    "jv": "Tiang-tiang punika manggen wonten ing kam militer.",
+    "en": "They live in the military camp.",
+    "audio": "a02-04-06",
+    "itemId": "L02-p03-i006"
+   }
+  ]
+ },
+ {
+  "id": "L03-p02-a02",
+  "lesson": 3,
+  "page": "L03-p02",
+  "activity": 2,
+  "instruction": "Listen to the following dialogues and repeat after the speaker. Follow along in the workbook. Work in pairs or in small groups and role-play the dialogues using the names of the other days of the week.",
+  "speakers": [],
+  "lines": [
+   {
+    "speaker": null,
+    "jv": "Ngaat",
+    "en": null,
+    "audio": "a-03-sf-fam-jv-02-a",
+    "itemId": "L03-p02-i008"
+   },
+   {
+    "speaker": null,
+    "jv": "Selasa",
+    "en": null,
+    "audio": "a-03-sf-fam-jv-02-a-1",
+    "itemId": "L03-p02-i009"
+   },
+   {
+    "speaker": null,
+    "jv": "Kemis",
+    "en": null,
+    "audio": "a-03-sf-fam-jv-02-a-2",
+    "itemId": "L03-p02-i010"
+   },
+   {
+    "speaker": null,
+    "jv": "Setu",
+    "en": null,
+    "audio": "a-03-sf-fam-jv-02-a-3",
+    "itemId": "L03-p02-i011"
+   },
+   {
+    "speaker": null,
+    "jv": "Rebo",
+    "en": null,
+    "audio": "a-03-sf-fam-jv-02-a-4",
+    "itemId": "L03-p02-i012"
+   },
+   {
+    "speaker": null,
+    "jv": "Jemuah",
+    "en": null,
+    "audio": "a-03-sf-fam-jv-02-a-5",
+    "itemId": "L03-p02-i013"
+   },
+   {
+    "speaker": null,
+    "jv": "Sakmenika dinten menapa?",
+    "en": "What day is it today?",
+    "audio": "a03-02-01",
+    "itemId": "L03-p02-i014"
+   },
+   {
+    "speaker": null,
+    "jv": "Sakmenika dinten Senen.",
+    "en": "What day is it today?",
+    "audio": "a03-02-01",
+    "itemId": "L03-p02-i014"
+   },
+   {
+    "speaker": null,
+    "jv": "Sakmenika dinten Senen?",
+    "en": "Is today Monday?",
+    "audio": "a03-02-02",
+    "itemId": "L03-p02-i016"
+   },
+   {
+    "speaker": null,
+    "jv": "Inggih, sakmenika dinten Senen",
+    "en": "Is today Monday?",
+    "audio": "a03-02-02",
+    "itemId": "L03-p02-i016"
+   },
+   {
+    "speaker": null,
+    "jv": "Dinten menika Senen?",
+    "en": "Is today Monday?",
+    "audio": "a03-02-03",
+    "itemId": "L03-p02-i018"
+   },
+   {
+    "speaker": null,
+    "jv": "Sanes, dinten menika Selasa",
+    "en": "Is today Monday?",
+    "audio": "a03-02-03",
+    "itemId": "L03-p02-i018"
+   }
+  ]
+ },
+ {
+  "id": "L04-p08-a14",
+  "lesson": 4,
+  "page": "L04-p08",
+  "activity": 14,
+  "instruction": "Listen to the following dialogue and repeat after the speaker. Make up similar dialogues using the words and word combinations given below. Work in pairs or in small groups.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Wingi, panjenengan menapa? = Wingi panjengan wonten pundi?",
+    "en": null,
+    "audio": "a04-14-01",
+    "itemId": "L04-p08-i001"
+   },
+   {
+    "speaker": "B",
+    "jv": "Wingi, kula nonton televisi.",
+    "en": null,
+    "audio": "a04-14-02",
+    "itemId": "L04-p08-i002"
+   },
+   {
+    "speaker": "A",
+    "jv": "Pinten dangunipun panjenengan ningali televisi?",
+    "en": null,
+    "audio": "a04-14-03",
+    "itemId": "L04-p08-i003"
+   },
+   {
+    "speaker": "B",
+    "jv": "Setunggal jam",
+    "en": null,
+    "audio": "a04-14-04",
+    "itemId": "L04-p08-i004"
+   }
+  ]
+ },
+ {
+  "id": "L05-p02-a02",
+  "lesson": 5,
+  "page": "L05-p02",
+  "activity": 2,
+  "instruction": "Listen to the following dialogues and repeat them after the speaker. Role-play the dialogues using the pictures above.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Niki sinten?",
+    "en": "Who is this?",
+    "audio": "a05-02-01",
+    "itemId": "L05-p02-i013"
+   },
+   {
+    "speaker": "B",
+    "jv": "Niki ibu kula.",
+    "en": "This is my mother.",
+    "audio": "a-05-sf-fam-jv-02-1-1",
+    "itemId": "L05-p02-i014"
+   },
+   {
+    "speaker": "A",
+    "jv": "Niku (=menika) sinten?",
+    "en": "Who is that?",
+    "audio": "a05-02-02",
+    "itemId": "L05-p02-i015"
+   },
+   {
+    "speaker": "B",
+    "jv": "Menika mbakyu kula? = Menika sederek estri kula.",
+    "en": "That is my sister.",
+    "audio": "a-05-sf-fam-jv-02-2-1",
+    "itemId": "L05-p02-i016"
+   },
+   {
+    "speaker": "A",
+    "jv": "Sinten tiang-tiang niki?",
+    "en": "Who are these people?",
+    "audio": "a05-02-03",
+    "itemId": "L05-p02-i017"
+   },
+   {
+    "speaker": "B",
+    "jv": "Tiang-tiang niki tiang sepuh kula.",
+    "en": "They are my parents.",
+    "audio": "a-05-sf-fam-jv-02-3-1",
+    "itemId": "L05-p02-i018"
+   },
+   {
+    "speaker": "A",
+    "jv": "Tiang-tiang niki sinten?",
+    "en": "Who are they?",
+    "audio": "a05-02-04",
+    "itemId": "L05-p02-i019"
+   },
+   {
+    "speaker": "B",
+    "jv": "Tiang-tiang niki eyang kakung lan eyang putri kula.",
+    "en": "They are my grandparents.",
+    "audio": "a-05-sf-fam-jv-02-4-1",
+    "itemId": "L05-p02-i020"
+   }
+  ]
+ },
+ {
+  "id": "L05-p06-a10",
+  "lesson": 5,
+  "page": "L05-p06",
+  "activity": 10,
+  "instruction": "Listen to several short dialogues as people answer questions about their family members. Circle the correct answer for each question. Check your work with the Answer Key.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Sinten piyambaikpun?",
+    "en": null,
+    "audio": "a05-10-01",
+    "itemId": "L05-p06-i001"
+   },
+   {
+    "speaker": "B",
+    "jv": "Piyambakipun ibu kula/ mbakyu kula/ eyang putri kula.",
+    "en": null,
+    "audio": "a-05-sf-fam-jv-10-1-1",
+    "itemId": "L05-p06-i002"
+   },
+   {
+    "speaker": "A",
+    "jv": "Piyambakipun sampun kawin?",
+    "en": null,
+    "audio": "a05-10-02",
+    "itemId": "L05-p06-i003"
+   },
+   {
+    "speaker": "B",
+    "jv": "Dereng, piyambakipun dereng kawin / dokter/ umuripun selangkung tahun.",
+    "en": null,
+    "audio": "a-05-sf-fam-jv-10-2-1",
+    "itemId": "L05-p06-i004"
+   },
+   {
+    "speaker": "A",
+    "jv": "Sinten piyambakipun?",
+    "en": null,
+    "audio": "a05-10-03",
+    "itemId": "L05-p06-i005"
+   },
+   {
+    "speaker": "B",
+    "jv": "Piyambakipun semah kula /bojo kula/ bapak kula.",
+    "en": null,
+    "audio": "a-05-sf-fam-jv-10-3-1",
+    "itemId": "L05-p06-i006"
+   },
+   {
+    "speaker": "A",
+    "jv": "Piyambakipun sampun kawin?",
+    "en": null,
+    "audio": "a05-10-04",
+    "itemId": "L05-p06-i007"
+   },
+   {
+    "speaker": "B",
+    "jv": "Inggih, piyambakipun sampun kawin / dereng, dereng kawin/ tentara.",
+    "en": null,
+    "audio": "a-05-sf-fam-jv-10-4-1",
+    "itemId": "L05-p06-i008"
+   },
+   {
+    "speaker": "A",
+    "jv": "Sinten tiang-tiang menika?",
+    "en": null,
+    "audio": "a05-10-05",
+    "itemId": "L05-p06-i009"
+   },
+   {
+    "speaker": "B",
+    "jv": "Tiang-tiang menika tiang sepuh kula/ anak-anak kula/ eyang kakung lang eyang putri kula.",
+    "en": null,
+    "audio": "a-05-sf-fam-jv-10-5-1",
+    "itemId": "L05-p06-i010"
+   },
+   {
+    "speaker": "A",
+    "jv": "Tiang-tiang menika manggen wonten pundi?",
+    "en": null,
+    "audio": "a05-10-06",
+    "itemId": "L05-p06-i011"
+   },
+   {
+    "speaker": "B",
+    "jv": "Menika manggen wonten asrama militer/ wonten kemah/ wonten apartemen.",
+    "en": null,
+    "audio": "a-05-sf-fam-jv-10-6-1",
+    "itemId": "L05-p06-i012"
+   },
+   {
+    "speaker": "A",
+    "jv": "Panjenengan gadah sederek jaler?",
+    "en": null,
+    "audio": "a05-10-07",
+    "itemId": "L05-p06-i013"
+   },
+   {
+    "speaker": "B",
+    "jv": "Inggih, kula gadah sederek jaler kalih / sederek estri kalih/ anak jaler kalih.",
+    "en": null,
+    "audio": "a-05-sf-fam-jv-10-7-1",
+    "itemId": "L05-p06-i014"
+   },
+   {
+    "speaker": "A",
+    "jv": "Sinten menika?",
+    "en": null,
+    "audio": "a05-10-08",
+    "itemId": "L05-p06-i015"
+   },
+   {
+    "speaker": "B",
+    "jv": "Menika semah kula/ ibu kula/ bojo kula.",
+    "en": null,
+    "audio": "a-05-sf-fam-jv-10-8-1",
+    "itemId": "L05-p06-i016"
+   },
+   {
+    "speaker": "A",
+    "jv": "Piyambakipun gadah anak?",
+    "en": null,
+    "audio": "a05-10-09",
+    "itemId": "L05-p06-i017"
+   },
+   {
+    "speaker": "B",
+    "jv": "Inggih, piyambakipun gadah sederek jaler kalih /sederek estri kalih/ anak jaler kalih.",
+    "en": null,
+    "audio": "a-05-sf-fam-jv-10-9-1",
+    "itemId": "L05-p06-i018"
+   }
+  ]
+ },
+ {
+  "id": "L06-p06-a10",
+  "lesson": 6,
+  "page": "L06-p06",
+  "activity": 10,
+  "instruction": "Listen and repeat after the speaker. Follow along in your workbook. Then translate the dialogues into English. Check your work with the Answer Key.",
+  "speakers": [],
+  "lines": [
+   {
+    "speaker": null,
+    "jv": "Wonten pundi telaga? Wonten sebelahipun alas.",
+    "en": null,
+    "audio": "a06-10-01",
+    "itemId": "L06-p06-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Pasar wonten pundi? Pasar wonten antawis kantor pulisi lan gereja.",
+    "en": null,
+    "audio": "a06-10-02",
+    "itemId": "L06-p06-i002"
+   },
+   {
+    "speaker": null,
+    "jv": "Wonten pundi kantor pos? Kantor pos wonten celak griya sakit.",
+    "en": null,
+    "audio": "a06-10-03",
+    "itemId": "L06-p06-i003"
+   },
+   {
+    "speaker": null,
+    "jv": "Wonten pundi setasiun sepur? Setasiun sepur wonten ngajengipun taman.",
+    "en": null,
+    "audio": "a06-10-04",
+    "itemId": "L06-p06-i004"
+   },
+   {
+    "speaker": null,
+    "jv": "Wonten pundi kafe? Kafe wonten ngajeng hotel.",
+    "en": null,
+    "audio": "a06-10-05",
+    "itemId": "L06-p06-i005"
+   }
+  ]
+ },
+ {
+  "id": "L07-p05-a08",
+  "lesson": 7,
+  "page": "L07-p05",
+  "activity": 8,
+  "instruction": "Listen to the following dialogue and repeat after the speaker.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Nyuwun pangampunten. Kula bade tumbas keju. Pinten reginipun?",
+    "en": "Excuse me. I am going to buy cheese. How much is it?",
+    "audio": "a07-08-01",
+    "itemId": "L07-p05-i001"
+   },
+   {
+    "speaker": "B",
+    "jv": "Setunggal pon keju, kawan ndasa sanga ewu tigang atus seket gangsal rupiah",
+    "en": "A pound of cheese is $5.40.",
+    "audio": "a07-08-02",
+    "itemId": "L07-p05-i002"
+   },
+   {
+    "speaker": "A",
+    "jv": "Matur nuwun.",
+    "en": "Thank you.",
+    "audio": "a07-08-03",
+    "itemId": "L07-p05-i003"
+   },
+   {
+    "speaker": "B",
+    "jv": "Sami-sami.",
+    "en": "You are welcome.",
+    "audio": "a07-08-04",
+    "itemId": "L07-p05-i004"
+   }
+  ]
+ },
+ {
+  "id": "L07-p08-a13",
+  "lesson": 7,
+  "page": "L07-p08",
+  "activity": 13,
+  "instruction": "Listen to and read along with the dialogue and then answer the follow-up questions. Check your work with the Answer Key.",
+  "speakers": [
+   "Tono",
+   "Tini"
+  ],
+  "lines": [
+   {
+    "speaker": "Tono",
+    "jv": "Hey, Tini!",
+    "en": null,
+    "audio": "a07-13-01",
+    "itemId": "L07-p08-i001"
+   },
+   {
+    "speaker": "Tini",
+    "jv": "Hey, Tono!",
+    "en": null,
+    "audio": "a07-13-02",
+    "itemId": "L07-p08-i002"
+   },
+   {
+    "speaker": "Tono",
+    "jv": "Bade kesah dateng pundi?",
+    "en": null,
+    "audio": "a07-13-03",
+    "itemId": "L07-p08-i003"
+   },
+   {
+    "speaker": "Tini",
+    "jv": "Kula bade kesah dateng toko pangan.",
+    "en": null,
+    "audio": "a07-13-04",
+    "itemId": "L07-p08-i004"
+   },
+   {
+    "speaker": "Tono",
+    "jv": "Panjenengan bade tumbas punapa?",
+    "en": null,
+    "audio": "a07-13-05",
+    "itemId": "L07-p08-i005"
+   },
+   {
+    "speaker": "Tini",
+    "jv": "Kula bade tumbas roti, kalih botol toya, lan setunggal kilo/pon buah per. Panjenengan bade kesah dateng pundi?",
+    "en": null,
+    "audio": "a07-13-06",
+    "itemId": "L07-p08-i006"
+   },
+   {
+    "speaker": "Tono",
+    "jv": "Kula bade kesah dateng toko serba ada.",
+    "en": null,
+    "audio": "a07-13-07",
+    "itemId": "L07-p08-i007"
+   },
+   {
+    "speaker": "Tini",
+    "jv": "Panjenengan bade tumbas punapa?",
+    "en": null,
+    "audio": "a07-13-08",
+    "itemId": "L07-p08-i008"
+   },
+   {
+    "speaker": "Tono",
+    "jv": "Kula bade tumbas oleh-oleh kangge kakek kula. Kula bade tumbas buku lan jam.",
+    "en": null,
+    "audio": "a07-13-09",
+    "itemId": "L07-p08-i009"
+   },
+   {
+    "speaker": "Tini",
+    "jv": "Kula bade tumbas oleh-oleh wonten toko oleh-oleh.",
+    "en": null,
+    "audio": "a07-13-10",
+    "itemId": "L07-p08-i010"
+   }
+  ]
+ },
+ {
+  "id": "L08-p02-a03",
+  "lesson": 8,
+  "page": "L08-p02",
+  "activity": 3,
+  "instruction": "A) Listen to, and read along with, the following dialogue between a waiter and a patron.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Pak/Bu.",
+    "en": null,
+    "audio": "a08-03-01",
+    "itemId": "L08-p02-i049"
+   },
+   {
+    "speaker": "B",
+    "jv": "Ngersakaken punapa?",
+    "en": "Excuse me, waiter. (In this context, in Javanese you don’t have to say “Excuse me.”)",
+    "audio": "a08-03-02",
+    "itemId": "L08-p02-i050"
+   },
+   {
+    "speaker": "A",
+    "jv": "Kopi, setunggal (cangkir).",
+    "en": "Yes, please. (What will you have?)",
+    "audio": "a08-03-03",
+    "itemId": "L08-p02-i051"
+   },
+   {
+    "speaker": "B",
+    "jv": "Nyuwun pangampunten, pak. Mboten wonten kopi; menawi teh wonten.",
+    "en": "I want a cup of coffee.",
+    "audio": "a08-03-04",
+    "itemId": "L08-p02-i052"
+   }
+  ]
+ },
+ {
+  "id": "L08-p03-a04",
+  "lesson": 8,
+  "page": "L08-p03",
+  "activity": 4,
+  "instruction": "Listen to the following dialogue that takes place at a restaurant. Follow along in your workbook. Pay attention to the new words. Role-play the dialogue. You can substitute some words with any food from the “Small World Restaurant” menu.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Hey, pak. Ngresaaken dahar punapa?",
+    "en": "Hello, sir. What do you want to eat?",
+    "audio": "a08-04-01",
+    "itemId": "L08-p03-i001"
+   },
+   {
+    "speaker": "B",
+    "jv": "Saenipun neda punapa, nggih?",
+    "en": "What do you want to recommend?",
+    "audio": "a08-04-02",
+    "itemId": "L08-p03-i002"
+   },
+   {
+    "speaker": "A",
+    "jv": "Kula nate neda ayam goreng kalian sekol. Eca sanget.",
+    "en": "We have wonderful fried chicken and pasta. They are delicious.",
+    "audio": "a08-04-03",
+    "itemId": "L08-p03-i003"
+   },
+   {
+    "speaker": "B",
+    "jv": "Kula nyuwun ayam goreng kalian sekol.",
+    "en": "Very well. Fried chicken and pasta, please.",
+    "audio": "a08-04-04",
+    "itemId": "L08-p03-i004"
+   },
+   {
+    "speaker": "A",
+    "jv": "Panjenengan bade ngunjuk punapa?",
+    "en": "What do you want to drink?",
+    "audio": "a08-04-05",
+    "itemId": "L08-p03-i005"
+   },
+   {
+    "speaker": "B",
+    "jv": "(Secangkir) teh kalian gendis lan jeruk.",
+    "en": "A cup of tea with sugar and lemon.",
+    "audio": "a08-04-06",
+    "itemId": "L08-p03-i006"
+   },
+   {
+    "speaker": "A",
+    "jv": "Nresaaken buah?",
+    "en": "Any dessert?",
+    "audio": "a08-04-07",
+    "itemId": "L08-p03-i007"
+   },
+   {
+    "speaker": "B",
+    "jv": "Inggih, kula kepengin nyobi kue keju.",
+    "en": "Yes, I want a piece of cheesecake.",
+    "audio": "a08-04-08",
+    "itemId": "L08-p03-i008"
+   },
+   {
+    "speaker": "A",
+    "jv": "Punika bonipun, pak.",
+    "en": "Here is your bill, sir.",
+    "audio": "a08-04-09",
+    "itemId": "L08-p03-i009"
+   },
+   {
+    "speaker": "B",
+    "jv": "Saget dibayar mawi kartu kredit?",
+    "en": "Can I pay with a credit card?",
+    "audio": "a08-04-10",
+    "itemId": "L08-p03-i010"
+   },
+   {
+    "speaker": "A",
+    "jv": "Inggih. Saget dibayar mawi kartu kredit.",
+    "en": "Yes, you can.",
+    "audio": "a08-04-11",
+    "itemId": "L08-p03-i011"
+   }
+  ]
+ },
+ {
+  "id": "L08-p04-a06",
+  "lesson": 8,
+  "page": "L08-p04",
+  "activity": 6,
+  "instruction": "Listen and read along with the dialogue. Fill in the blanks with the missing word in Javanese, and then translate the entire sentence into English. Check your answers with the Answer Key.",
+  "speakers": [],
+  "lines": [
+   {
+    "speaker": null,
+    "jv": "Dinten Ngaat/Minggu kepengker panjenengan dahar wonten pundi?",
+    "en": null,
+    "audio": "a08-06-01",
+    "itemId": "L08-p04-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula neda wonten ______________",
+    "en": null,
+    "audio": "a08-06-02",
+    "itemId": "L08-p04-i002"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan dahar piyambakkan?",
+    "en": null,
+    "audio": "a08-06-03",
+    "itemId": "L08-p04-i003"
+   },
+   {
+    "speaker": null,
+    "jv": "Mboten, kula kalian________________kula.",
+    "en": null,
+    "audio": "a08-06-04",
+    "itemId": "L08-p04-i004"
+   },
+   {
+    "speaker": null,
+    "jv": "Piyambakipun dahar punapa?",
+    "en": null,
+    "audio": "a08-06-05",
+    "itemId": "L08-p04-i005"
+   },
+   {
+    "speaker": null,
+    "jv": "Piyambakipun dahar pasta kalian__________________",
+    "en": null,
+    "audio": "a08-06-06",
+    "itemId": "L08-p04-i006"
+   },
+   {
+    "speaker": null,
+    "jv": "Piyambakkiun_________________punapa?",
+    "en": null,
+    "audio": "a08-06-07",
+    "itemId": "L08-p04-i007"
+   },
+   {
+    "speaker": null,
+    "jv": "Piyambakkipun ngunjuk_____________________",
+    "en": null,
+    "audio": "a08-06-08",
+    "itemId": "L08-p04-i008"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan__________________punapa?",
+    "en": null,
+    "audio": "a08-06-09",
+    "itemId": "L08-p04-i009"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula neda___________________kalian kenthang goreng.",
+    "en": null,
+    "audio": "a08-06-10",
+    "itemId": "L08-p04-i010"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan ngunjuk punapa?",
+    "en": null,
+    "audio": "a08-06-11",
+    "itemId": "L08-p04-i011"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula ngombe_________________________",
+    "en": null,
+    "audio": "a08-06-12",
+    "itemId": "L08-p04-i012"
+   }
+  ]
+ },
+ {
+  "id": "L09-p09-a15",
+  "lesson": 9,
+  "page": "L09-p09",
+  "activity": 15,
+  "instruction": "Listen to the following conversation between two people. Repeat after the speakers. Follow along in the workbook. Answer the questions that follow. Check your work with the Answer Key.",
+  "speakers": [
+   "A",
+   "B"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Hey, Suharto. Wonten pesta ulang tahun tanggal enem Mei.",
+    "en": null,
+    "audio": "a09-15-01",
+    "itemId": "L09-p09-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula kepengin ngundhang panjenengan, supados pinanggih keluarga kula.",
+    "en": null,
+    "audio": "a-09-sf-fam-jv-15-1-1",
+    "itemId": "L09-p09-i002"
+   },
+   {
+    "speaker": "B",
+    "jv": "Matur nuwun, Bambang. Pukul pinten?",
+    "en": null,
+    "audio": "a09-15-02",
+    "itemId": "L09-p09-i003"
+   },
+   {
+    "speaker": "A",
+    "jv": "Gangsal utawi gangsal tigang ndasa menit.",
+    "en": null,
+    "audio": "a09-15-03",
+    "itemId": "L09-p09-i004"
+   },
+   {
+    "speaker": "B",
+    "jv": "Pundi alamat panjenengan?",
+    "en": null,
+    "audio": "a09-15-04",
+    "itemId": "L09-p09-i005"
+   },
+   {
+    "speaker": "A",
+    "jv": "Wonten Jalan Merdeka 10.",
+    "en": null,
+    "audio": "a09-15-05",
+    "itemId": "L09-p09-i006"
+   },
+   {
+    "speaker": "B",
+    "jv": "Langkung pundi yen bade dateng griya panjenengan?",
+    "en": null,
+    "audio": "a09-15-06",
+    "itemId": "L09-p09-i007"
+   },
+   {
+    "speaker": "A",
+    "jv": "Langkung margi ageng ngaler ngantos Jl. Mawar, lajeng menggok kiwa.",
+    "en": null,
+    "audio": "a09-15-07",
+    "itemId": "L09-p09-i008"
+   },
+   {
+    "speaker": null,
+    "jv": "Terus kemawon wonten Jl. Mawar, kalih blok, lajeng menggok tengen.",
+    "en": null,
+    "audio": "a-09-sf-fam-jv-15-7-1",
+    "itemId": "L09-p09-i009"
+   },
+   {
+    "speaker": null,
+    "jv": "Griya kula griya nomer tiga wonten sisih tengen.",
+    "en": null,
+    "audio": "a-09-sf-fam-jv-15-7-2",
+    "itemId": "L09-p09-i010"
+   },
+   {
+    "speaker": "B",
+    "jv": "Kula perlu mbeta punapa?",
+    "en": null,
+    "audio": "a09-15-08",
+    "itemId": "L09-p09-i011"
+   },
+   {
+    "speaker": "A",
+    "jv": "Mboten usah mbeta punapa-punapa.",
+    "en": null,
+    "audio": "a09-15-09",
+    "itemId": "L09-p09-i012"
+   },
+   {
+    "speaker": "B",
+    "jv": "Matur nuwun dipun undhang dateng pista panjenengan.",
+    "en": null,
+    "audio": "a09-15-10",
+    "itemId": "L09-p09-i013"
+   }
+  ]
+ },
+ {
+  "id": "L12-p05-a08",
+  "lesson": 12,
+  "page": "L12-p05",
+  "activity": 8,
+  "instruction": "Listen to the descriptions of different people’s appearances while reading the following dialogues. Answer the questions under the box. Check your answers with the Answer Key.",
+  "speakers": [],
+  "lines": [
+   {
+    "speaker": null,
+    "jv": "Werni rambutinpun Siti punopo?",
+    "en": null,
+    "audio": "a12-08-01",
+    "itemId": "L12-p05-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Rambutipun soklat",
+    "en": null,
+    "audio": "a12-08-01",
+    "itemId": "L12-p05-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Rambutipun Siti dawa punopo cendhak?",
+    "en": null,
+    "audio": "a-12-sf-fam-jv-08-1-1",
+    "itemId": "L12-p05-i003"
+   },
+   {
+    "speaker": null,
+    "jv": "Cendhak.",
+    "en": null,
+    "audio": "a-12-sf-fam-jv-08-1-1",
+    "itemId": "L12-p05-i003"
+   },
+   {
+    "speaker": null,
+    "jv": "Rambutipun Siti brintik punopo lempeng?",
+    "en": null,
+    "audio": "a-12-sf-fam-jv-08-1-2",
+    "itemId": "L12-p05-i005"
+   },
+   {
+    "speaker": null,
+    "jv": "Lempeng",
+    "en": null,
+    "audio": "a-12-sf-fam-jv-08-1-2",
+    "itemId": "L12-p05-i005"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo Joko ngangem kacatingal?",
+    "en": null,
+    "audio": "a12-08-02",
+    "itemId": "L12-p05-i007"
+   },
+   {
+    "speaker": null,
+    "jv": "Mboten, piyambakipun mboten ngagem kacatingal.",
+    "en": null,
+    "audio": "a12-08-02",
+    "itemId": "L12-p05-i007"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo werni mripatipun Joko?",
+    "en": null,
+    "audio": "a-12-sf-fam-jv-08-2-1",
+    "itemId": "L12-p05-i009"
+   },
+   {
+    "speaker": null,
+    "jv": "Mripatipun biru.",
+    "en": null,
+    "audio": "a-12-sf-fam-jv-08-2-1",
+    "itemId": "L12-p05-i009"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo Bambang inggil?",
+    "en": null,
+    "audio": "a12-08-03",
+    "itemId": "L12-p05-i011"
+   },
+   {
+    "speaker": null,
+    "jv": "Piyambakipun sedengan inggilipun.",
+    "en": null,
+    "audio": "a12-08-03",
+    "itemId": "L12-p05-i011"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo piyambakipun lema?",
+    "en": null,
+    "audio": "a-12-sf-fam-jv-08-3-1",
+    "itemId": "L12-p05-i013"
+   },
+   {
+    "speaker": null,
+    "jv": "Mboten, piyambakipun kera.",
+    "en": null,
+    "audio": "a-12-sf-fam-jv-08-3-1",
+    "itemId": "L12-p05-i013"
+   }
+  ]
+ },
+ {
+  "id": "L14-p02-a01",
+  "lesson": 14,
+  "page": "L14-p02",
+  "activity": 1,
+  "instruction": "Listen to the following dialogue about buying a ticket at a train station, and read along in the workbook.",
+  "speakers": [
+   "Soldier",
+   "Ticket Seller"
+  ],
+  "lines": [
+   {
+    "speaker": "Soldier",
+    "jv": "Nyuwun sewu, bu.",
+    "en": "Excuse me, ma’am.",
+    "audio": "a14-01-01",
+    "itemId": "L14-p02-i001"
+   },
+   {
+    "speaker": "Ticket Seller",
+    "jv": "Punopo ingkang kula saget bantu?",
+    "en": "Can I help you?",
+    "audio": "a14-01-02",
+    "itemId": "L14-p02-i002"
+   },
+   {
+    "speaker": "Soldier",
+    "jv": "Kula badhe tumbas karcis dateng Jakarta.",
+    "en": "I need to buy a ticket to Jakarta.",
+    "audio": "a14-01-03",
+    "itemId": "L14-p02-i003"
+   },
+   {
+    "speaker": "Ticket Seller",
+    "jv": "Badhe bidal dinten punopo?",
+    "en": "Departing on what day?",
+    "audio": "a14-01-04",
+    "itemId": "L14-p02-i004"
+   },
+   {
+    "speaker": "Soldier",
+    "jv": "Dinten meniko.",
+    "en": "Today.",
+    "audio": "a14-01-05",
+    "itemId": "L14-p02-i005"
+   },
+   {
+    "speaker": "Ticket Seller",
+    "jv": "Setunggal mergi menopo bidal lan wangsul?",
+    "en": "One-way or roundtrip?",
+    "audio": "a14-01-06",
+    "itemId": "L14-p02-i006"
+   },
+   {
+    "speaker": "Soldier",
+    "jv": "Bidal lan wangsul.",
+    "en": "Roundtrip.",
+    "audio": "a14-01-07",
+    "itemId": "L14-p02-i007"
+   },
+   {
+    "speaker": "Ticket Seller",
+    "jv": "Kelas setunggal menopo kelas kalih?",
+    "en": "First class or second class?",
+    "audio": "a14-01-08",
+    "itemId": "L14-p02-i008"
+   },
+   {
+    "speaker": "Soldier",
+    "jv": "Kelas kalih.",
+    "en": "Second class, please.",
+    "audio": "a14-01-09",
+    "itemId": "L14-p02-i009"
+   },
+   {
+    "speaker": "Ticket Seller",
+    "jv": "Kunduripun dinten punopo?",
+    "en": "Returning on what day?",
+    "audio": "a14-01-10",
+    "itemId": "L14-p02-i010"
+   },
+   {
+    "speaker": "Soldier",
+    "jv": "Jemuah.",
+    "en": "Friday",
+    "audio": "a14-01-11",
+    "itemId": "L14-p02-i011"
+   },
+   {
+    "speaker": "Ticket Seller",
+    "jv": "Enjang, siang menopo sonten?",
+    "en": "Morning, afternoon, or evening?",
+    "audio": "a14-01-12",
+    "itemId": "L14-p02-i012"
+   },
+   {
+    "speaker": "Soldier",
+    "jv": "Siang.",
+    "en": "Afternoon",
+    "audio": "a14-01-13",
+    "itemId": "L14-p02-i013"
+   },
+   {
+    "speaker": "Ticket Seller",
+    "jv": "Kalihdasa dolar. Sepur sak lajengipun bidal setunggal jam malih saking peron nomer 5.",
+    "en": "Twenty-two dollars, please. The next train leaves in one hour from platform number 5.",
+    "audio": "a14-01-14",
+    "itemId": "L14-p02-i014"
+   },
+   {
+    "speaker": "Soldier",
+    "jv": "Matur nuwun. Pinten nomer sepuripun?",
+    "en": "Thank you. What is the train number?",
+    "audio": "a14-01-15",
+    "itemId": "L14-p02-i015"
+   },
+   {
+    "speaker": "Ticket Seller",
+    "jv": "76 (pitungdasa enem)",
+    "en": "76",
+    "audio": "a14-01-16",
+    "itemId": "L14-p02-i016"
+   },
+   {
+    "speaker": "Soldier",
+    "jv": "Punopo meniko sepur ekspres?",
+    "en": "Is this an express train?",
+    "audio": "a14-01-17",
+    "itemId": "L14-p02-i017"
+   },
+   {
+    "speaker": "Ticket Seller",
+    "jv": "Inggih, meniko sepur ekspres.",
+    "en": "Yes, it is an express train.",
+    "audio": "a14-01-18",
+    "itemId": "L14-p02-i018"
+   }
+  ]
+ },
+ {
+  "id": "L14-p08-a13",
+  "lesson": 14,
+  "page": "L14-p08",
+  "activity": 13,
+  "instruction": "Listen to and read the following dialogue at a border crossing, and then answer the questions below. Try to guess the meaning of unknown words from the context. Check your work with the Answer Key.",
+  "speakers": [],
+  "lines": [
+   {
+    "speaker": null,
+    "jv": "Kulo nyuwun paspor lan rebuwes panjenengan.",
+    "en": null,
+    "audio": "a14-13-01",
+    "itemId": "L14-p08-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Inggih.",
+    "en": null,
+    "audio": "a14-13-02",
+    "itemId": "L14-p08-i002"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan warga negeri Amerika Serikat?",
+    "en": null,
+    "audio": "a14-13-03",
+    "itemId": "L14-p08-i003"
+   },
+   {
+    "speaker": null,
+    "jv": "Inggih.",
+    "en": null,
+    "audio": "a14-13-04",
+    "itemId": "L14-p08-i004"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo panjenengan gadhah serat-serat kangge montor meniko?",
+    "en": null,
+    "audio": "a14-13-05",
+    "itemId": "L14-p08-i005"
+   },
+   {
+    "speaker": null,
+    "jv": "Inggih, meniko montor sewan.",
+    "en": null,
+    "audio": "a14-13-06",
+    "itemId": "L14-p08-i006"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan badhe tindak pundhi?",
+    "en": null,
+    "audio": "a14-13-07",
+    "itemId": "L14-p08-i007"
+   },
+   {
+    "speaker": null,
+    "jv": "New York.",
+    "en": null,
+    "audio": "a14-13-08",
+    "itemId": "L14-p08-i008"
+   },
+   {
+    "speaker": null,
+    "jv": "Pinten dangu panjenengan badhe wonten mriko?",
+    "en": null,
+    "audio": "a14-13-09",
+    "itemId": "L14-p08-i009"
+   },
+   {
+    "speaker": null,
+    "jv": "Sedasa dinten",
+    "en": null,
+    "audio": "a14-13-10",
+    "itemId": "L14-p08-i010"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan badhe punopo wonten mriko?",
+    "en": null,
+    "audio": "a14-13-11",
+    "itemId": "L14-p08-i011"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula badhe tilik keluarga kula.",
+    "en": null,
+    "audio": "a14-13-12",
+    "itemId": "L14-p08-i012"
+   },
+   {
+    "speaker": null,
+    "jv": "Nyuwun tulung dipunbikak bagasi montoripun. Kita kedhah merikso.",
+    "en": null,
+    "audio": "a14-13-13",
+    "itemId": "L14-p08-i013"
+   },
+   {
+    "speaker": null,
+    "jv": "Inggih.",
+    "en": null,
+    "audio": "a14-13-14",
+    "itemId": "L14-p08-i014"
+   },
+   {
+    "speaker": null,
+    "jv": "Matur nuwun. Panjenengan saget teras.",
+    "en": null,
+    "audio": "a14-13-15",
+    "itemId": "L14-p08-i015"
+   }
+  ]
+ },
+ {
+  "id": "L15-p03-a04",
+  "lesson": 15,
+  "page": "L15-p03",
+  "activity": 4,
+  "instruction": "Listen to the dialogue while you read along in the workbook. Underline the new vocabulary.",
+  "speakers": [],
+  "lines": [
+   {
+    "speaker": null,
+    "jv": "Sinten nami panjenengan?",
+    "en": "My name is Sam",
+    "audio": "a15-04-01",
+    "itemId": "L15-p03-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Nami kula Ponco.",
+    "en": "My name is Sam",
+    "audio": "a-15-sf-fam-jv-04-1-1",
+    "itemId": "L15-p03-i002"
+   },
+   {
+    "speaker": null,
+    "jv": "Pinten umur panjenganan?",
+    "en": "I am 16 years old.",
+    "audio": "a15-04-02",
+    "itemId": "L15-p03-i003"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula 16 taun (= tahun).",
+    "en": "I am 16 years old.",
+    "audio": "a-15-sf-fam-jv-04-2-1",
+    "itemId": "L15-p03-i004"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenganan wonten kelas pinten?",
+    "en": "I am in 10th grade.",
+    "audio": "a15-04-03",
+    "itemId": "L15-p03-i005"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula wonten kelas 10.",
+    "en": "I am in 10th grade.",
+    "audio": "a-15-sf-fam-jv-04-3-1",
+    "itemId": "L15-p03-i006"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenganan sinau wucalan punopa?",
+    "en": "Math, biology, music, literature, and history.",
+    "audio": "a15-04-04",
+    "itemId": "L15-p03-i007"
+   },
+   {
+    "speaker": null,
+    "jv": "Matematika, biologi, sastra lan sejarah.",
+    "en": "Math, biology, music, literature, and history.",
+    "audio": "a-15-sf-fam-jv-04-4-1",
+    "itemId": "L15-p03-i008"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo wucalan ingkang panjenengan remeni? = Punapa wucalan ingkang panjenengan remeni?",
+    "en": "My favorite subject is biology.",
+    "audio": "a15-04-05",
+    "itemId": "L15-p03-i009"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula remen wucalan biologi.",
+    "en": "My favorite subject is biology.",
+    "audio": "a-15-sf-fam-jv-04-5-1",
+    "itemId": "L15-p03-i010"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo panjenengan siswa ingkang sae? = Punapa panjenengan murid ingkang pinter?",
+    "en": "Yes, I‘m a good student.",
+    "audio": "a15-04-06",
+    "itemId": "L15-p03-i011"
+   },
+   {
+    "speaker": null,
+    "jv": "Inggih, kula siswa ingkang sae. = Inggih, kula murid pinter.",
+    "en": "Yes, I‘m a good student.",
+    "audio": "a-15-sf-fam-jv-04-6-1",
+    "itemId": "L15-p03-i012"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan badhe punopo bibar sekolah?",
+    "en": "I will go to college; I want to be a doctor.",
+    "audio": "a15-04-07",
+    "itemId": "L15-p03-i013"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula badhe nerusaken dateng universitas; kula kepingin dados dokter.",
+    "en": "I will go to college; I want to be a doctor.",
+    "audio": "a-15-sf-fam-jv-04-7-1",
+    "itemId": "L15-p03-i014"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan remenipun bade punopa bibar (sak bibaripun) sekolah?",
+    "en": "After school I like to listen to music.",
+    "audio": "a15-04-08",
+    "itemId": "L15-p03-i015"
+   },
+   {
+    "speaker": null,
+    "jv": "Bibar (sak bibaripun) sekolah kula remen ngrungokaken musik.",
+    "en": "After school I like to listen to music.",
+    "audio": "a-15-sf-fam-jv-04-8-1",
+    "itemId": "L15-p03-i016"
+   }
+  ]
+ },
+ {
+  "id": "L15-p04-a07",
+  "lesson": 15,
+  "page": "L15-p04",
+  "activity": 7,
+  "instruction": "Familiarize yourself with the new vocabulary. Listen to the speaker as you go over the dialogue.",
+  "speakers": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "lines": [
+   {
+    "speaker": "A",
+    "jv": "Rungokke rekaman iki lan tulisen. (= Rungokna rekaman iki lan tulisen.)",
+    "en": "Listen to the recording and take notes.",
+    "audio": "a15-07-01",
+    "itemId": "L15-p04-i001"
+   },
+   {
+    "speaker": "B",
+    "jv": "Delehen pensil-pensilmu. (=Delehna pensil-pensilmu.)",
+    "en": "Put your pencils down.",
+    "audio": "a15-07-02",
+    "itemId": "L15-p04-i002"
+   },
+   {
+    "speaker": "C",
+    "jv": "Tulisen jawabanmu ning papan-tulis. (= Tulisen jawabanmu neng papan-tulis.)",
+    "en": "Write your answer on the blackboard.",
+    "audio": "a15-07-03",
+    "itemId": "L15-p04-i003"
+   },
+   {
+    "speaker": "D",
+    "jv": "Bukak buku teksmu. (Bukaken buku wulanganmu.)",
+    "en": "Open your textbooks.",
+    "audio": "a15-07-04",
+    "itemId": "L15-p04-i004"
+   },
+   {
+    "speaker": "E",
+    "jv": "Angkaten tanganmu (ngacung) nek kowe ono pitakonan.(=Ngacunga nek kowe ana pitakonan.)",
+    "en": "Raise your hand if you have a question.",
+    "audio": "a15-07-05",
+    "itemId": "L15-p04-i005"
+   },
+   {
+    "speaker": "F",
+    "jv": "Tulisen penggawean omahmu. (= Tulisen garapanmu.)",
+    "en": "Write down your homework, please.",
+    "audio": "a15-07-06",
+    "itemId": "L15-p04-i006"
+   }
+  ]
+ },
+ {
+  "id": "L16-p03-a03",
+  "lesson": 16,
+  "page": "L16-p03",
+  "activity": 3,
+  "instruction": "Listen to the dialogues as you read them.",
+  "speakers": [
+   "B",
+   "C"
+  ],
+  "lines": [
+   {
+    "speaker": null,
+    "jv": "Tiang-tiang puniko badhe ndamel punopo bibar sekolah?",
+    "en": "They will swim after school.",
+    "audio": "a16-03-01",
+    "itemId": "L16-p03-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Tiang-tiang puniko badhe renang bibar sekolah.",
+    "en": "They will swim after school.",
+    "audio": "a-16-sf-fam-jv-03-1-1",
+    "itemId": "L16-p03-i002"
+   },
+   {
+    "speaker": "B",
+    "jv": "Tiang-tiang puniko badhe nari bibar sekolah.",
+    "en": "They will dance after school.",
+    "audio": "a-16-sf-fam-jv-03-1-2",
+    "itemId": "L16-p03-i003"
+   },
+   {
+    "speaker": "C",
+    "jv": "Tiang-tiang puniko badhe nyanyi bibar sekolah.",
+    "en": "They will sing after school.",
+    "audio": "a-16-sf-fam-jv-03-1-3",
+    "itemId": "L16-p03-i004"
+   },
+   {
+    "speaker": "C",
+    "jv": "Piyambakipun main olahraga punopo?",
+    "en": "He plays soccer and basketball.",
+    "audio": "a16-03-02",
+    "itemId": "L16-p03-i005"
+   },
+   {
+    "speaker": "C",
+    "jv": "Piyambakipun main sepakbola lan bola keranjang.",
+    "en": "He plays soccer and basketball.",
+    "audio": "a-16-sf-fam-jv-03-2-1",
+    "itemId": "L16-p03-i006"
+   },
+   {
+    "speaker": "B",
+    "jv": "Piyambakipun main sepakbola lan bola poli.",
+    "en": "He plays soccer and volleyball.",
+    "audio": "a-16-sf-fam-jv-03-2-2",
+    "itemId": "L16-p03-i007"
+   },
+   {
+    "speaker": "C",
+    "jv": "Piyambakipun main sepakbola lan tenis.",
+    "en": "He plays soccer and tennis.",
+    "audio": "a-16-sf-fam-jv-03-2-3",
+    "itemId": "L16-p03-i008"
+   },
+   {
+    "speaker": "C",
+    "jv": "Piyambakipun ndamel punopo dinten meniko?",
+    "en": "She sings songs.",
+    "audio": "a16-03-03",
+    "itemId": "L16-p03-i009"
+   },
+   {
+    "speaker": "C",
+    "jv": "Piyambakipun nyanyi lagu-lagu.",
+    "en": "She sings songs.",
+    "audio": "a-16-sf-fam-jv-03-3-1",
+    "itemId": "L16-p03-i010"
+   },
+   {
+    "speaker": "B",
+    "jv": "Piyambakipun nglukis.",
+    "en": "She paints pictures.",
+    "audio": "a-16-sf-fam-jv-03-3-2",
+    "itemId": "L16-p03-i011"
+   },
+   {
+    "speaker": "C",
+    "jv": "Piyambakipun motret.",
+    "en": "She takes pictures.",
+    "audio": "a-16-sf-fam-jv-03-3-3",
+    "itemId": "L16-p03-i012"
+   },
+   {
+    "speaker": "C",
+    "jv": "Punopo panjenengan saget main catur?",
+    "en": "Yes, I play chess.",
+    "audio": "a16-03-04",
+    "itemId": "L16-p03-i013"
+   },
+   {
+    "speaker": "C",
+    "jv": "Inggih, kula saget main catur.",
+    "en": "Yes, I play chess.",
+    "audio": "a-16-sf-fam-jv-03-4-3",
+    "itemId": "L16-p03-i014"
+   },
+   {
+    "speaker": "C",
+    "jv": "Punopo panjenengan saget main gitar?",
+    "en": "No, I play the piano.",
+    "audio": "a-16-sf-fam-jv-03-4-1",
+    "itemId": "L16-p03-i015"
+   },
+   {
+    "speaker": "C",
+    "jv": "Mboten, kula saget main piano.",
+    "en": "No, I play the piano.",
+    "audio": "a-16-sf-fam-jv-03-4-4",
+    "itemId": "L16-p03-i016"
+   },
+   {
+    "speaker": "C",
+    "jv": "Punopo panjenengan saget main piano?",
+    "en": "Yes, I play the piano.",
+    "audio": "a-16-sf-fam-jv-03-4-2",
+    "itemId": "L16-p03-i017"
+   },
+   {
+    "speaker": "C",
+    "jv": "Inggih, kula saget main piano.",
+    "en": "Yes, I play the piano.",
+    "audio": "a-16-sf-fam-jv-03-4-5",
+    "itemId": "L16-p03-i018"
+   },
+   {
+    "speaker": "C",
+    "jv": "Karemenan panjenengan punopo?",
+    "en": "I like to run and take pictures.",
+    "audio": "a16-03-05",
+    "itemId": "L16-p03-i019"
+   },
+   {
+    "speaker": "C",
+    "jv": "Kula remen mlajeng lan motret.",
+    "en": "I like to run and take pictures.",
+    "audio": "a-16-sf-fam-jv-03-5-1",
+    "itemId": "L16-p03-i020"
+   },
+   {
+    "speaker": "B",
+    "jv": "Kula remen maca lan renang.",
+    "en": "I like to read and swim.",
+    "audio": "a-16-sf-fam-jv-03-5-2",
+    "itemId": "L16-p03-i021"
+   },
+   {
+    "speaker": "C",
+    "jv": "Kula remen mlapah lan main sepakbola.",
+    "en": "I like to walk and play soccer",
+    "audio": "a-16-sf-fam-jv-03-5-3",
+    "itemId": "L16-p03-i022"
+   }
+  ]
+ },
+ {
+  "id": "L18-p05-a08",
+  "lesson": 18,
+  "page": "L18-p05",
+  "activity": 8,
+  "instruction": "Listen to and read the dialogues about nationality. Note the ways to determine one’s nationality.",
+  "speakers": [],
+  "lines": [
+   {
+    "speaker": null,
+    "jv": "Punopo panjenengan saking (=asli) Siria?",
+    "en": "No, I’m from Egypt. I’m an Egyptian.",
+    "audio": "a18-08-01",
+    "itemId": "L18-p05-i001"
+   },
+   {
+    "speaker": null,
+    "jv": "Sanes, kula saking (=asli)g Mesir, Kula tiyang Mesir.",
+    "en": "No, I’m from Egypt. I’m an Egyptian.",
+    "audio": "a-18-sf-fam-jv-08-1-1",
+    "itemId": "L18-p05-i002"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo panjenengan tiyang Amerika?",
+    "en": "No, I’m Canadian.",
+    "audio": "a18-08-02",
+    "itemId": "L18-p05-i003"
+   },
+   {
+    "speaker": null,
+    "jv": "Sanes, kula tiyang Kanada.",
+    "en": "No, I’m Canadian.",
+    "audio": "a-18-sf-fam-jv-08-2-1",
+    "itemId": "L18-p05-i004"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenenang tiyang punopo?",
+    "en": "I’m Vietnamese.",
+    "audio": "a18-08-03",
+    "itemId": "L18-p05-i005"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula tiyang Vietnam.",
+    "en": "I’m Vietnamese.",
+    "audio": "a-18-sf-fam-jv-08-3-1",
+    "itemId": "L18-p05-i006"
+   },
+   {
+    "speaker": null,
+    "jv": "Panjenengan saking (=asli) pundi?",
+    "en": "I’m from India. I’m Indian.",
+    "audio": "a18-08-04",
+    "itemId": "L18-p05-i007"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula saking (=asli) India, Kula tiyang India.",
+    "en": "I’m from India. I’m Indian.",
+    "audio": "a-18-sf-fam-jv-08-4-1",
+    "itemId": "L18-p05-i008"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo panjenengan tiyang Indonesia?",
+    "en": "Yes, I’m Indonesian. I live in Jakarta.",
+    "audio": "a18-08-05",
+    "itemId": "L18-p05-i009"
+   },
+   {
+    "speaker": null,
+    "jv": "Inggih, kula tiyang Indonesia. Kula manggen wonten Jakarta.",
+    "en": "Yes, I’m Indonesian. I live in Jakarta.",
+    "audio": "a-18-sf-fam-jv-08-5-1",
+    "itemId": "L18-p05-i010"
+   },
+   {
+    "speaker": null,
+    "jv": "Punopo panjenengan saking (=asli) Afghanistan?",
+    "en": "I live in Afghanistan, but I am Pakistani.",
+    "audio": "a18-08-06",
+    "itemId": "L18-p05-i011"
+   },
+   {
+    "speaker": null,
+    "jv": "Kula manggen wonten Afghanistan, nanging kula tiyang Pakistan.",
+    "en": "I live in Afghanistan, but I am Pakistani.",
+    "audio": "a-18-sf-fam-jv-08-6-1",
+    "itemId": "L18-p05-i012"
+   }
+  ]
+ },
+ {
+  "id": "L20-p03-a04",
+  "lesson": 20,
+  "page": "L20-p03",
+  "activity": 4,
+  "instruction": "Listen to and read the dialogue between the doctor and the nurse in the emergency room of a military hospital. Note the use of new vocabulary.",
+  "speakers": [
+   "Doctor",
+   "Nurse"
+  ],
+  "lines": [
+   {
+    "speaker": "Doctor",
+    "jv": "Kados pundi raosipun Sersan Joko?",
+    "en": "How does Sergeant Joko feel?",
+    "audio": "a20-04-01",
+    "itemId": "L20-p03-i001"
+   },
+   {
+    "speaker": "Nurse",
+    "jv": "Piyambakipun raosipun sakit, dokter Surya.",
+    "en": "He feels bad, Doctor Surya.",
+    "audio": "a20-04-02",
+    "itemId": "L20-p03-i002"
+   },
+   {
+    "speaker": "Doctor",
+    "jv": "Piyambakipun wonten punapa?",
+    "en": "What is the matter with him?",
+    "audio": "a20-04-03",
+    "itemId": "L20-p03-i003"
+   },
+   {
+    "speaker": "Nurse",
+    "jv": "Suku piyambakipun sakit.",
+    "en": "His leg hurts.",
+    "audio": "a20-04-04",
+    "itemId": "L20-p03-i004"
+   },
+   {
+    "speaker": "Doctor",
+    "jv": "Punapa sakit?",
+    "en": "Is it injured?",
+    "audio": "a20-04-05",
+    "itemId": "L20-p03-i005"
+   },
+   {
+    "speaker": "Nurse",
+    "jv": "Inggih, piyambakipun sakit amargi ketembak. Piyambakipun.",
+    "en": "Yes. He has a gunshot wound. He is bleeding.",
+    "audio": "a20-04-06",
+    "itemId": "L20-p03-i006"
+   },
+   {
+    "speaker": "Doctor",
+    "jv": "Punapa piyambakipun benter-asrep (demam)?",
+    "en": "Does he have a fever?",
+    "audio": "a20-04-07",
+    "itemId": "L20-p03-i007"
+   },
+   {
+    "speaker": "Nurse",
+    "jv": "Inggih.",
+    "en": "Yes, he does.",
+    "audio": "a20-04-08",
+    "itemId": "L20-p03-i008"
+   },
+   {
+    "speaker": "Doctor",
+    "jv": "Punapa piyambakipun ngunjuk obat?",
+    "en": "Is he taking any medications?",
+    "audio": "a20-04-09",
+    "itemId": "L20-p03-i009"
+   },
+   {
+    "speaker": "Nurse",
+    "jv": "Inggih, antibiotik lan obat kangge ngilangaken sakit.",
+    "en": "Yes, antibiotics and painkillers.",
+    "audio": "a20-04-10",
+    "itemId": "L20-p03-i010"
+   }
+  ]
+ },
+ {
+  "id": "L20-p06-a10",
+  "lesson": 20,
+  "page": "L20-p06",
+  "activity": 10,
+  "instruction": "Listen to and read the dialogue between the doctor and a patient in a military hospital emergency room.",
+  "speakers": [
+   "Dokter",
+   "Mayor"
+  ],
+  "lines": [
+   {
+    "speaker": "Dokter",
+    "jv": "Halo, Mayor Trisna.",
+    "en": "Hello, Major Trisna.",
+    "audio": "a20-10-01",
+    "itemId": "L20-p06-i001"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Sugeng injing, dokter Agung.",
+    "en": "Good morning, Doctor Agung.",
+    "audio": "a20-10-02",
+    "itemId": "L20-p06-i002"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Panjenengan sakit menapa?",
+    "en": "What happened to you?",
+    "audio": "a20-10-03",
+    "itemId": "L20-p06-i003"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Mboten mangertos. Kula raosipun mboten sae (= sekeca). Dada kula sakit, sirah kula sakit lan mumet.",
+    "en": "I don’t know. I didn’t feel well. I had chest pain, headache, and dizziness.",
+    "audio": "a20-10-04",
+    "itemId": "L20-p06-i004"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Sampun pinten dangu panjenengan wonten gejala-gejalanipun?",
+    "en": "How long did you have your symptoms?",
+    "audio": "a20-10-05",
+    "itemId": "L20-p06-i005"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Kinten-kinten kalih dinten.",
+    "en": "For about two days.",
+    "audio": "a20-10-06",
+    "itemId": "L20-p06-i006"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Punapa panjenengan ngunjuk obat?",
+    "en": "Did you take any medications?",
+    "audio": "a20-10-07",
+    "itemId": "L20-p06-i007"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Inggih, kula ngambe obat kangge ngilangaken sakit.",
+    "en": "Yes, I took painkillers.",
+    "audio": "a20-10-08",
+    "itemId": "L20-p06-i008"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Pinten dangunipun?",
+    "en": "For how long?",
+    "audio": "a20-10-09",
+    "itemId": "L20-p06-i009"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Kinten-kinten kalih dinten … Kula wonten punapa, dokter?",
+    "en": "For about two days… What happened to me, doctor?",
+    "audio": "a20-10-10",
+    "itemId": "L20-p06-i010"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Wanci panjenengan mlebet ER, panjenengan mboten saget ambekan. Kita kedah ndamel CPR. Panjenengan gadhahtekanan darah ingkang mboten normal. Puniko 230 sak inggilipun 180. Panjenengan kenging serangan jantung. Wonten gejala-gejala punapa sak menika?",
+    "en": "Well, when you got in the ER, you couldn’t breathe. We had to do CPR. You had abnormal blood pressure. It was 230 over 180. You had a heart attack. What symptoms do you have now?",
+    "audio": "a20-10-11",
+    "itemId": "L20-p06-i011"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Kula raosipun lemes.",
+    "en": "I feel weakness.",
+    "audio": "a20-10-12",
+    "itemId": "L20-p06-i012"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Punopo panjenengan alergi kaliyan obat-obatan?",
+    "en": "Are you allergic to any medications?",
+    "audio": "a20-10-13",
+    "itemId": "L20-p06-i013"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Inggih, kula alergi pinisilin.",
+    "en": "Yes, I’m allergic to penicillin.",
+    "audio": "a20-10-14",
+    "itemId": "L20-p06-i014"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Punopo panjenengan gadhah penyakit ginjel, ati, paru-paru utawi otak? Penyakit gendis? Penyakit kanker?",
+    "en": "Do you have any kidney, liver, lung, or brain diseases? Diabetes? Cancer?",
+    "audio": "a20-10-15",
+    "itemId": "L20-p06-i015"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Mboten.",
+    "en": "No, I don’t.",
+    "audio": "a20-10-16",
+    "itemId": "L20-p06-i016"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Punapa panjenengan ngrokok?",
+    "en": "Do you smoke?",
+    "audio": "a20-10-17",
+    "itemId": "L20-p06-i017"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Mboten.",
+    "en": "No, I don’t.",
+    "audio": "a20-10-18",
+    "itemId": "L20-p06-i018"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Punapa wonten anggota keluarga panjenengan ingkang sakit jantung utawi kenging serangan jantung?",
+    "en": "Have any members of your family had heart diseases or had a heart attack?",
+    "audio": "a20-10-19",
+    "itemId": "L20-p06-i019"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "I nggih, bapak kula sedha tigang tahun kepengker sebab kenging serangan jantung.",
+    "en": "Yes, my father died three years ago from heart disease.",
+    "audio": "a20-10-20",
+    "itemId": "L20-p06-i020"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Kula kinten panjenengan kedhah mondok wonten griya sakit lan instirahat … dinten.",
+    "en": "Well, I think you must stay in the hospital and rest for a few days.",
+    "audio": "a20-10-21",
+    "itemId": "L20-p06-i021"
+   },
+   {
+    "speaker": "Mayor",
+    "jv": "Nanging kula kedhah wangsul dateng satuan kula.",
+    "en": "But I need to get back to my unit!",
+    "audio": "a20-10-22",
+    "itemId": "L20-p06-i022"
+   },
+   {
+    "speaker": "Dokter",
+    "jv": "Mboten, panjenengan kedhah mondok wonten griya sakit lan ngunjuk aspirin.",
+    "en": "No, you have to stay in the hospital, rest, and take aspirin.",
+    "audio": "a20-10-23",
+    "itemId": "L20-p06-i023"
+   }
+  ]
+ }
+]

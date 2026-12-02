@@ -1,0 +1,226 @@
+{
+ "purpose": "Pilot: can ElevenLabs produce acceptable Krama Javanese? Generate each item with 2-3 voices; a native speaker rates against the original.",
+ "items": [
+  {
+   "id": "L01-p02-i003",
+   "jv": "Sugeng injing",
+   "tts_text": "Sugeng injing",
+   "en": "Good morning.",
+   "kind": "phrase",
+   "original_audio": "media/audio/a01-01-03.mp3",
+   "test_focus": "greeting; velar nasal ng",
+   "tts_text_r2_ujang": "Sugeng injing",
+   "tts_text_r2_putri": "Sugeng injing"
+  },
+  {
+   "id": "L01-p02-i006",
+   "jv": "Sugeng ndalu",
+   "tts_text": "Sugeng ndalu",
+   "en": "Good evening.",
+   "kind": "phrase",
+   "original_audio": "media/audio/a01-01-06.mp3",
+   "test_focus": "prenasalised initial nd-",
+   "tts_text_r2_ujang": "Sugeng ndalu",
+   "tts_text_r2_putri": "Sugeng ndalu"
+  },
+  {
+   "id": "L09-p02-i017",
+   "jv": "sanga",
+   "tts_text": "sanga",
+   "en": "nine",
+   "kind": "word",
+   "original_audio": "media/audio/a09-01-09.mp3",
+   "test_focus": "final -a pronounced as open o [sɔŋɔ]",
+   "tts_text_r2_ujang": "songo",
+   "tts_text_r2_putri": "songo"
+  },
+  {
+   "id": "L09-p02-i015",
+   "jv": "wolu",
+   "tts_text": "wolu",
+   "en": "eight",
+   "kind": "word",
+   "original_audio": "media/audio/a09-01-08.mp3",
+   "test_focus": "simple numeral, vowel quality",
+   "tts_text_r2_ujang": "wolu",
+   "tts_text_r2_putri": "wolu"
+  },
+  {
+   "id": "L03-p02-i006",
+   "jv": "Setu",
+   "tts_text": "Setu",
+   "en": "Saturday",
+   "kind": "word",
+   "original_audio": "media/audio/a03-01-06.mp3",
+   "test_focus": "short word, day name",
+   "tts_text_r2_ujang": "Setu",
+   "tts_text_r2_putri": "Setu"
+  },
+  {
+   "id": "L07-p02-i007",
+   "jv": "tigan",
+   "tts_text": "tigan",
+   "en": "Egg",
+   "kind": "word",
+   "original_audio": "media/audio/a07-01-07.mp3",
+   "test_focus": "Krama-only vocabulary (tigan = egg)",
+   "tts_text_r2_ujang": "tigan",
+   "tts_text_r2_putri": "tigan"
+  },
+  {
+   "id": "L07-p02-i004",
+   "jv": "Kenthang",
+   "tts_text": "Kenthang",
+   "en": "Potato",
+   "kind": "word",
+   "original_audio": "media/audio/a07-01-04.mp3",
+   "test_focus": "retroflex th",
+   "tts_text_r2_ujang": "Kenthang",
+   "tts_text_r2_putri": "Kenthang"
+  },
+  {
+   "id": "L08-p04-i019",
+   "jv": "Sendhok",
+   "tts_text": "Sendhok",
+   "en": "Spoon",
+   "kind": "word",
+   "original_audio": "media/audio/a08-07-07.mp3",
+   "test_focus": "retroflex dh",
+   "tts_text_r2_ujang": "Sendhok",
+   "tts_text_r2_putri": "Sendok"
+  },
+  {
+   "id": "L11-p03-i012",
+   "jv": "Mendung",
+   "tts_text": "Mendung",
+   "en": "Cloudy",
+   "kind": "word",
+   "original_audio": "media/audio/a11-04-12.mp3",
+   "test_focus": "word-final -ng",
+   "tts_text_r2_ujang": "Mendung",
+   "tts_text_r2_putri": "Mendung"
+  },
+  {
+   "id": "L17-p02-i022",
+   "jv": "Gulu",
+   "tts_text": "Gulu",
+   "en": "Neck",
+   "kind": "word",
+   "original_audio": "media/audio/a17-01-22.mp3",
+   "test_focus": "short two-syllable word",
+   "tts_text_r2_ujang": "Gulu",
+   "tts_text_r2_putri": "Gulu"
+  },
+  {
+   "id": "L05-p02-i009",
+   "jv": "Embah kakung",
+   "tts_text": "Embah kakung",
+   "en": "Grandfather",
+   "kind": "phrase",
+   "original_audio": "media/audio/a05-01-09.mp3",
+   "test_focus": "word-final -k as glottal stop",
+   "tts_text_r2_ujang": "Embah kakung",
+   "tts_text_r2_putri": "Embah kakung"
+  },
+  {
+   "id": "L09-p03-i013",
+   "jv": "Enem likur",
+   "tts_text": "Enem likur",
+   "en": "twenty-six",
+   "kind": "phrase",
+   "original_audio": "media/audio/a09-05-06.mp3",
+   "test_focus": "Javanese counting system (likur)",
+   "tts_text_r2_ujang": "Enem likur",
+   "tts_text_r2_putri": "Enem likur"
+  },
+  {
+   "id": "L03-p06-i012",
+   "jv": "Seket",
+   "tts_text": "Seket",
+   "en": "50 fifty",
+   "kind": "word",
+   "original_audio": "media/audio/a03-12-03.mp3",
+   "test_focus": "irregular numeral, final -t",
+   "tts_text_r2_ujang": "Sĕkĕt",
+   "tts_text_r2_putri": "Sĕkĕt"
+  },
+  {
+   "id": "L18-p02-i006",
+   "jv": "parlemen",
+   "tts_text": "parlemen",
+   "en": "Parliament",
+   "kind": "word",
+   "original_audio": "media/audio/a18-01-06.mp3",
+   "test_focus": "loanword",
+   "tts_text_r2_ujang": "parlemen",
+   "tts_text_r2_putri": "parlemen"
+  },
+  {
+   "id": "L01-p07-i004",
+   "jv": "Kulo manggen wonten kitha Jakarta.",
+   "tts_text": "Kulo manggen wonten kitha Jakarta.",
+   "en": "I live in Jakarta.",
+   "kind": "sentence",
+   "original_audio": "media/audio/a01-13-02.mp3",
+   "test_focus": "sentence with place name and th",
+   "tts_text_r2_ujang": "Kulo manggen wonten kitho Jakarta.",
+   "tts_text_r2_putri": "Kulo manggen wonten kitho Jakarta."
+  },
+  {
+   "id": "L07-p07-i008",
+   "jv": "Saget dipun bayar ngangge kartu kredit?",
+   "tts_text": "Saget dipun bayar ngangge kartu kredit?",
+   "en": "Can I pay with a credit card?",
+   "kind": "sentence",
+   "original_audio": "media/audio/a07-12-03.mp3",
+   "test_focus": "yes/no question intonation",
+   "tts_text_r2_ujang": "Saget dipun bayar ngangge kartu kredit?",
+   "tts_text_r2_putri": "Saget dipun bayar ngangge kartu kredit?"
+  },
+  {
+   "id": "L03-p02-i014",
+   "jv": "Sakmenika dinten menapa?",
+   "tts_text": "Sakmenika dinten menapa?",
+   "en": "What day is it today?",
+   "kind": "sentence",
+   "original_audio": "media/audio/a03-02-01.mp3",
+   "test_focus": "wh-question intonation",
+   "tts_text_r2_ujang": "Sakmeniko dinten menopo?",
+   "tts_text_r2_putri": "Sakmeniko dinten menopo?"
+  },
+  {
+   "id": "L20-p06-i003",
+   "jv": "Panjenengan sakit menapa?",
+   "tts_text": "Panjenengan sakit menapa?",
+   "en": "What happened to you?",
+   "kind": "sentence",
+   "original_audio": "media/audio/a20-10-03.mp3",
+   "test_focus": "honorific Krama (panjenengan)",
+   "tts_text_r2_ujang": "Panjenengan sakit menopo?",
+   "tts_text_r2_putri": "Panjenengan sakit menopo?"
+  },
+  {
+   "id": "L15-p02-i006",
+   "jv": "Para murid badhe sinau seni wonten kelas meniko.",
+   "tts_text": "Para murid badhe sinau seni wonten kelas meniko.",
+   "en": "Students will study art in this class.",
+   "kind": "sentence",
+   "original_audio": "media/audio/a15-01-06.mp3",
+   "test_focus": "long sentence, retroflex dh, rhythm",
+   "tts_text_r2_ujang": "Poro murid badhe sinau seni wonten kelas meniko.",
+   "tts_text_r2_putri": "Poro murid bade sinau seni wonten kelas meniko."
+  },
+  {
+   "id": "L19-p07-i002",
+   "jv": "Atos-atos! Ngatos-atos!",
+   "tts_text": "Atos-atos! Ngatos-atos!",
+   "en": "Be careful!",
+   "kind": "sentence",
+   "original_audio": "media/audio/a19-11-02.mp3",
+   "test_focus": "exclamation, reduplication, initial ng-",
+   "tts_text_r2_ujang": "Atos-atos! Ngatos-atos!",
+   "tts_text_r2_putri": "Atos-atos! Ngatos-atos!"
+  }
+ ],
+ "round2_note": "Round 2 input: a->o respelling for both voices; dh->d for Putri only; Seket -> Sĕkĕt experiment."
+}

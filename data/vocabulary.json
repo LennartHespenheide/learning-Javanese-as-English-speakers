@@ -1,0 +1,4942 @@
+[
+ {
+  "en": "Hello",
+  "jv": "Halo/Hey/Eee",
+  "id": "L01-v001",
+  "lesson": 1
+ },
+ {
+  "en": "Hi",
+  "jv": "Hey/Eee",
+  "id": "L01-v002",
+  "lesson": 1,
+  "audio": "a01-01-02"
+ },
+ {
+  "en": "Good morning.",
+  "jv": "Sugeng enjing.",
+  "id": "L01-v003",
+  "lesson": 1
+ },
+ {
+  "en": "Good afternoon.",
+  "jv": "Sugeng siang.",
+  "id": "L01-v004",
+  "lesson": 1,
+  "audio": "a01-01-04"
+ },
+ {
+  "en": "Good evening.",
+  "jv": "Sugeng sonten.",
+  "id": "L01-v005",
+  "lesson": 1,
+  "audio": "a01-01-05"
+ },
+ {
+  "en": "Good night.",
+  "jv": "Sugeng ndalu.",
+  "id": "L01-v006",
+  "lesson": 1,
+  "audio": "a01-01-06"
+ },
+ {
+  "en": "Good-bye.",
+  "jv": "Nyuwun pamit.",
+  "id": "L01-v007",
+  "lesson": 1
+ },
+ {
+  "en": "How are you?",
+  "jv": "Kados pundi kabaripun?",
+  "id": "L01-v008",
+  "lesson": 1,
+  "audio": "a01-01-07"
+ },
+ {
+  "en": "Fine/ very well.",
+  "jv": "Sae kemawon.",
+  "id": "L01-v009",
+  "lesson": 1
+ },
+ {
+  "en": "Thank you.",
+  "jv": "Matur nuwun.",
+  "id": "L01-v010",
+  "lesson": 1,
+  "audio": "a07-08-03"
+ },
+ {
+  "en": "You are welcome.",
+  "jv": "Sami-sami.",
+  "id": "L01-v011",
+  "lesson": 1,
+  "audio": "a07-08-04"
+ },
+ {
+  "en": "My name is …",
+  "jv": "Nami kulo …",
+  "id": "L01-v012",
+  "lesson": 1
+ },
+ {
+  "en": "I",
+  "jv": "Kulo",
+  "id": "L01-v013",
+  "lesson": 1
+ },
+ {
+  "en": "He",
+  "jv": "Piyambakipun",
+  "id": "L01-v014",
+  "lesson": 1,
+  "audio": "a01-03-03"
+ },
+ {
+  "en": "She",
+  "jv": "Piyambakipun",
+  "id": "L01-v015",
+  "lesson": 1,
+  "audio": "a01-03-03"
+ },
+ {
+  "en": "You",
+  "jv": "Panjenengan",
+  "id": "L01-v016",
+  "lesson": 1,
+  "audio": "a01-03-02"
+ },
+ {
+  "en": "We",
+  "jv": "Kita",
+  "id": "L01-v017",
+  "lesson": 1,
+  "audio": "a01-03-05"
+ },
+ {
+  "en": "You (plural)",
+  "jv": "Panjenengan sedaya",
+  "id": "L01-v018",
+  "lesson": 1,
+  "audio": "a01-03-06"
+ },
+ {
+  "en": "They",
+  "jv": "Tiang-tiang (the people)",
+  "id": "L01-v019",
+  "lesson": 1
+ },
+ {
+  "en": "To live in",
+  "jv": "Manggen wonten",
+  "id": "L01-v020",
+  "lesson": 1
+ },
+ {
+  "en": "No",
+  "jv": "Mboten",
+  "id": "L01-v021",
+  "lesson": 1,
+  "audio": "a20-10-16"
+ },
+ {
+  "en": "Yes",
+  "jv": "Inggih; injih",
+  "id": "L01-v022",
+  "lesson": 1
+ },
+ {
+  "en": "To be",
+  "jv": "No equaivalent",
+  "id": "L01-v023",
+  "lesson": 1
+ },
+ {
+  "en": "To be from",
+  "jv": "Asli; asli saking",
+  "id": "L01-v024",
+  "lesson": 1
+ },
+ {
+  "en": "Where are you from?",
+  "jv": "Panjenengan asli saking pundi?",
+  "id": "L01-v025",
+  "lesson": 1,
+  "audio": "a-01-sf-fam-jv-8-1-2"
+ },
+ {
+  "en": "What is your name?",
+  "jv": "Sinten nami panjenengan?",
+  "id": "L01-v026",
+  "lesson": 1,
+  "audio": "a01-11-05"
+ },
+ {
+  "en": "Where do you live?",
+  "jv": "Panjenengan manggen wonten pundi?",
+  "id": "L01-v027",
+  "lesson": 1
+ },
+ {
+  "en": "Mine",
+  "jv": "Gadahan kula",
+  "id": "L01-v028",
+  "lesson": 1
+ },
+ {
+  "en": "Yours",
+  "jv": "Gadahan panjenengan",
+  "id": "L01-v029",
+  "lesson": 1
+ },
+ {
+  "en": "His",
+  "jv": "Gadahanipun piyambakipun",
+  "id": "L01-v030",
+  "lesson": 1
+ },
+ {
+  "en": "Hers",
+  "jv": "Gadahanipun piyambakipun",
+  "id": "L01-v031",
+  "lesson": 1
+ },
+ {
+  "en": "Ours",
+  "jv": "Gadahan kita sedaya",
+  "id": "L01-v032",
+  "lesson": 1
+ },
+ {
+  "en": "Yours",
+  "jv": "Gadahan panjenengan",
+  "id": "L01-v033",
+  "lesson": 1
+ },
+ {
+  "en": "Theirs",
+  "jv": "Gadahan tiang-tiang puniko (the property of those people)",
+  "id": "L01-v034",
+  "lesson": 1
+ },
+ {
+  "en": "Apartment",
+  "jv": "Apartemen",
+  "id": "L02-v001",
+  "lesson": 2,
+  "audio": "a02-01-01"
+ },
+ {
+  "en": "Apartment building",
+  "jv": "Gedong apartemen",
+  "id": "L02-v002",
+  "lesson": 2,
+  "audio": "a02-01-02"
+ },
+ {
+  "en": "Barracks",
+  "jv": "Asrama militer",
+  "id": "L02-v003",
+  "lesson": 2,
+  "audio": "a02-01-07"
+ },
+ {
+  "en": "Military camp",
+  "jv": "Kam militer",
+  "id": "L02-v004",
+  "lesson": 2,
+  "audio": "a02-01-05"
+ },
+ {
+  "en": "House",
+  "jv": "Griya",
+  "id": "L02-v005",
+  "lesson": 2,
+  "audio": "a02-01-04"
+ },
+ {
+  "en": "Tent",
+  "jv": "Kemah",
+  "id": "L02-v006",
+  "lesson": 2,
+  "audio": "a02-01-06"
+ },
+ {
+  "en": "Room",
+  "jv": "Kamar",
+  "id": "L02-v007",
+  "lesson": 2,
+  "audio": "a02-01-03"
+ },
+ {
+  "en": "Big",
+  "jv": "Ageng",
+  "id": "L02-v008",
+  "lesson": 2
+ },
+ {
+  "en": "Small",
+  "jv": "Alit",
+  "id": "L02-v009",
+  "lesson": 2
+ },
+ {
+  "en": "Profession",
+  "jv": "Jabatan",
+  "id": "L02-v010",
+  "lesson": 2,
+  "audio": "a02-10-01"
+ },
+ {
+  "en": "Farmer",
+  "jv": "Tiang tani",
+  "id": "L02-v011",
+  "lesson": 2,
+  "audio": "a02-10-09"
+ },
+ {
+  "en": "Doctor",
+  "jv": "Dokter",
+  "id": "L02-v012",
+  "lesson": 2,
+  "audio": "a02-10-02"
+ },
+ {
+  "en": "Nurse",
+  "jv": "Juru rawat",
+  "id": "L02-v013",
+  "lesson": 2,
+  "audio": "a02-10-03"
+ },
+ {
+  "en": "Laborer",
+  "jv": "Buruh",
+  "id": "L02-v014",
+  "lesson": 2,
+  "audio": "a02-10-04"
+ },
+ {
+  "en": "Teacher",
+  "jv": "Guru",
+  "id": "L02-v015",
+  "lesson": 2,
+  "audio": "a02-10-05"
+ },
+ {
+  "en": "Student",
+  "jv": "Murid",
+  "id": "L02-v016",
+  "lesson": 2,
+  "audio": "a02-10-06"
+ },
+ {
+  "en": "Soldier",
+  "jv": "Tentara, prajurit",
+  "id": "L02-v017",
+  "lesson": 2,
+  "audio": "a02-10-07"
+ },
+ {
+  "en": "Mechanic",
+  "jv": "Montir",
+  "id": "L02-v018",
+  "lesson": 2,
+  "audio": "a02-10-08"
+ },
+ {
+  "en": "Waitress",
+  "jv": "Pelayan",
+  "id": "L02-v019",
+  "lesson": 2,
+  "audio": "a02-10-11"
+ },
+ {
+  "en": "Interpreter",
+  "jv": "Juru basa",
+  "id": "L02-v020",
+  "lesson": 2,
+  "audio": "a02-10-12"
+ },
+ {
+  "en": "Police officer",
+  "jv": "Pulisi",
+  "id": "L02-v021",
+  "lesson": 2,
+  "audio": "a02-10-10"
+ },
+ {
+  "en": "To have",
+  "jv": "Gadah",
+  "id": "L02-v022",
+  "lesson": 2
+ },
+ {
+  "en": "Day",
+  "jv": "dinten",
+  "id": "L03-v001",
+  "lesson": 3
+ },
+ {
+  "en": "Today",
+  "jv": "dinten menika",
+  "id": "L03-v002",
+  "lesson": 3
+ },
+ {
+  "en": "Year",
+  "jv": "tahun",
+  "id": "L03-v003",
+  "lesson": 3
+ },
+ {
+  "en": "Monday",
+  "jv": "Senen",
+  "id": "L03-v004",
+  "lesson": 3,
+  "audio": "a03-01-01"
+ },
+ {
+  "en": "Tuesday",
+  "jv": "Selasa",
+  "id": "L03-v005",
+  "lesson": 3,
+  "audio": "a03-01-02"
+ },
+ {
+  "en": "Wednesday",
+  "jv": "Rebo",
+  "id": "L03-v006",
+  "lesson": 3,
+  "audio": "a03-01-03"
+ },
+ {
+  "en": "Thursday",
+  "jv": "Kemis",
+  "id": "L03-v007",
+  "lesson": 3,
+  "audio": "a03-01-04"
+ },
+ {
+  "en": "Friday",
+  "jv": "Jemuah",
+  "id": "L03-v008",
+  "lesson": 3,
+  "audio": "a03-01-05"
+ },
+ {
+  "en": "Saturday",
+  "jv": "Setu",
+  "id": "L03-v009",
+  "lesson": 3,
+  "audio": "a03-01-06"
+ },
+ {
+  "en": "Sunday",
+  "jv": "Ngaat = minggu",
+  "id": "L03-v010",
+  "lesson": 3,
+  "audio": "a03-01-07"
+ },
+ {
+  "en": "Telephone",
+  "jv": "telpon",
+  "id": "L03-v011",
+  "lesson": 3
+ },
+ {
+  "en": "Number",
+  "jv": "nomer",
+  "id": "L03-v012",
+  "lesson": 3
+ },
+ {
+  "en": "Age",
+  "jv": "umur",
+  "id": "L03-v013",
+  "lesson": 3
+ },
+ {
+  "en": "Old",
+  "jv": "Sepuh",
+  "id": "L03-v014",
+  "lesson": 3,
+  "audio": "a12-01-06"
+ },
+ {
+  "en": "How old are you?",
+  "jv": "Umur panjenengan pinten?",
+  "id": "L03-v015",
+  "lesson": 3,
+  "audio": "a03-14-01"
+ },
+ {
+  "en": "What day is it today?",
+  "jv": "Sakmenika dinten menapa?",
+  "id": "L03-v016",
+  "lesson": 3,
+  "audio": "a03-02-01"
+ },
+ {
+  "en": "Today is Monday.",
+  "jv": "Sakmeniko dinten Senen.",
+  "id": "L03-v017",
+  "lesson": 3
+ },
+ {
+  "en": "I am 25 years old.",
+  "jv": "Umur kula selangkung tahun.",
+  "id": "L03-v018",
+  "lesson": 3
+ },
+ {
+  "en": "0 zero",
+  "jv": "enol",
+  "id": "L03-v019",
+  "lesson": 3,
+  "audio": "a03-03-00"
+ },
+ {
+  "en": "1 one",
+  "jv": "setunggal",
+  "id": "L03-v020",
+  "lesson": 3,
+  "audio": "a03-03-01"
+ },
+ {
+  "en": "2 two",
+  "jv": "kalih",
+  "id": "L03-v021",
+  "lesson": 3,
+  "audio": "a03-03-02"
+ },
+ {
+  "en": "3 three",
+  "jv": "tiga",
+  "id": "L03-v022",
+  "lesson": 3,
+  "audio": "a03-03-03"
+ },
+ {
+  "en": "4 four",
+  "jv": "sekawan",
+  "id": "L03-v023",
+  "lesson": 3,
+  "audio": "a03-03-04"
+ },
+ {
+  "en": "5 five",
+  "jv": "gangsal",
+  "id": "L03-v024",
+  "lesson": 3,
+  "audio": "a03-03-05"
+ },
+ {
+  "en": "6 six",
+  "jv": "enem",
+  "id": "L03-v025",
+  "lesson": 3,
+  "audio": "a03-03-06"
+ },
+ {
+  "en": "7 seven",
+  "jv": "pitu",
+  "id": "L03-v026",
+  "lesson": 3,
+  "audio": "a03-03-07"
+ },
+ {
+  "en": "8 eight",
+  "jv": "wolu",
+  "id": "L03-v027",
+  "lesson": 3,
+  "audio": "a03-03-08"
+ },
+ {
+  "en": "9 nine",
+  "jv": "sanga",
+  "id": "L03-v028",
+  "lesson": 3,
+  "audio": "a03-03-09"
+ },
+ {
+  "en": "10 ten",
+  "jv": "sedasa",
+  "id": "L03-v029",
+  "lesson": 3,
+  "audio": "a03-03-10"
+ },
+ {
+  "en": "11 eleven",
+  "jv": "sewelas",
+  "id": "L03-v030",
+  "lesson": 3,
+  "audio": "a03-08-01"
+ },
+ {
+  "en": "12 twelve",
+  "jv": "kalih welas",
+  "id": "L03-v031",
+  "lesson": 3,
+  "audio": "a03-08-02"
+ },
+ {
+  "en": "13 thirteen",
+  "jv": "tiga welas",
+  "id": "L03-v032",
+  "lesson": 3,
+  "audio": "a03-08-03"
+ },
+ {
+  "en": "14 fourteen",
+  "jv": "kawan welas",
+  "id": "L03-v033",
+  "lesson": 3,
+  "audio": "a03-08-04"
+ },
+ {
+  "en": "15 fifteen",
+  "jv": "gangsal welas",
+  "id": "L03-v034",
+  "lesson": 3,
+  "audio": "a09-03-05"
+ },
+ {
+  "en": "16 sixteen",
+  "jv": "enembelas",
+  "id": "L03-v035",
+  "lesson": 3
+ },
+ {
+  "en": "17 seventeen",
+  "jv": "pitulas",
+  "id": "L03-v036",
+  "lesson": 3,
+  "audio": "a03-08-07"
+ },
+ {
+  "en": "18 eighteen",
+  "jv": "wolulas",
+  "id": "L03-v037",
+  "lesson": 3,
+  "audio": "a03-08-08"
+ },
+ {
+  "en": "19 nineteen",
+  "jv": "sangalas",
+  "id": "L03-v038",
+  "lesson": 3,
+  "audio": "a03-08-09"
+ },
+ {
+  "en": "20 twenty",
+  "jv": "kalih dasa",
+  "id": "L03-v039",
+  "lesson": 3,
+  "audio": "a09-05-00"
+ },
+ {
+  "en": "21 twenty-one",
+  "jv": "selikur",
+  "id": "L03-v040",
+  "lesson": 3,
+  "audio": "a09-05-01"
+ },
+ {
+  "en": "22 twenty-two",
+  "jv": "kalih likur",
+  "id": "L03-v041",
+  "lesson": 3,
+  "audio": "a09-05-02"
+ },
+ {
+  "en": "23 twenty-three",
+  "jv": "tiga likur",
+  "id": "L03-v042",
+  "lesson": 3,
+  "audio": "a09-05-03"
+ },
+ {
+  "en": "24 twenty-four",
+  "jv": "kawan likur",
+  "id": "L03-v043",
+  "lesson": 3,
+  "audio": "a09-05-04"
+ },
+ {
+  "en": "25 twenty-five",
+  "jv": "selangkung",
+  "id": "L03-v044",
+  "lesson": 3,
+  "audio": "a09-05-05"
+ },
+ {
+  "en": "26 twenty-six",
+  "jv": "enem likur",
+  "id": "L03-v045",
+  "lesson": 3,
+  "audio": "a09-05-06"
+ },
+ {
+  "en": "27 twenty-seven",
+  "jv": "pitu likur",
+  "id": "L03-v046",
+  "lesson": 3,
+  "audio": "a09-05-07"
+ },
+ {
+  "en": "28 twenty-eight",
+  "jv": "wolu likur",
+  "id": "L03-v047",
+  "lesson": 3,
+  "audio": "a09-05-08"
+ },
+ {
+  "en": "29 twenty-nine",
+  "jv": "sanga likur",
+  "id": "L03-v048",
+  "lesson": 3,
+  "audio": "a09-05-09"
+ },
+ {
+  "en": "30 thirty",
+  "jv": "tigang dasa",
+  "id": "L03-v049",
+  "lesson": 3,
+  "audio": "a03-12-01"
+ },
+ {
+  "en": "40 forty",
+  "jv": "kawan dasa",
+  "id": "L03-v050",
+  "lesson": 3,
+  "audio": "a03-12-02"
+ },
+ {
+  "en": "50 fifty",
+  "jv": "seket",
+  "id": "L03-v051",
+  "lesson": 3,
+  "audio": "a03-12-03"
+ },
+ {
+  "en": "60 sixty",
+  "jv": "sewidak",
+  "id": "L03-v052",
+  "lesson": 3,
+  "audio": "a03-12-04"
+ },
+ {
+  "en": "70 seventy",
+  "jv": "pitung dasa",
+  "id": "L03-v053",
+  "lesson": 3,
+  "audio": "a03-12-05"
+ },
+ {
+  "en": "80 eighty",
+  "jv": "wolung dasa",
+  "id": "L03-v054",
+  "lesson": 3
+ },
+ {
+  "en": "90 ninety",
+  "jv": "sangang dasa",
+  "id": "L03-v055",
+  "lesson": 3,
+  "audio": "a03-12-07"
+ },
+ {
+  "en": "100 one hundred",
+  "jv": "satus",
+  "id": "L03-v056",
+  "lesson": 3,
+  "audio": "a03-12-08"
+ },
+ {
+  "en": "After",
+  "jv": "saksampunipun",
+  "id": "L04-v001",
+  "lesson": 4
+ },
+ {
+  "en": "In the morning",
+  "jv": "injing",
+  "id": "L04-v002",
+  "lesson": 4
+ },
+ {
+  "en": "In the afternoon",
+  "jv": "sonten",
+  "id": "L04-v003",
+  "lesson": 4
+ },
+ {
+  "en": "In the evening",
+  "jv": "sore",
+  "id": "L04-v004",
+  "lesson": 4
+ },
+ {
+  "en": "Everyday",
+  "jv": "saben dinten",
+  "id": "L04-v005",
+  "lesson": 4
+ },
+ {
+  "en": "Last week",
+  "jv": "minggu kepengker",
+  "id": "L04-v006",
+  "lesson": 4
+ },
+ {
+  "en": "A year ago",
+  "jv": "setahun kepengker",
+  "id": "L04-v007",
+  "lesson": 4
+ },
+ {
+  "en": "Last Sunday (Monday, Tuesday, etc.)",
+  "jv": "Minggu kepengker (Senen, Selasa, lan sanesipun)",
+  "id": "L04-v008",
+  "lesson": 4
+ },
+ {
+  "en": "At school",
+  "jv": "wonten sekolah",
+  "id": "L04-v009",
+  "lesson": 4
+ },
+ {
+  "en": "Math",
+  "jv": "matematika",
+  "id": "L04-v010",
+  "lesson": 4,
+  "audio": "a15-05-05"
+ },
+ {
+  "en": "Music",
+  "jv": "musik",
+  "id": "L04-v011",
+  "lesson": 4,
+  "audio": "a15-05-07"
+ },
+ {
+  "en": "Book",
+  "jv": "buku",
+  "id": "L04-v012",
+  "lesson": 4
+ },
+ {
+  "en": "Breakfast",
+  "jv": "sarapan",
+  "id": "L04-v013",
+  "lesson": 4
+ },
+ {
+  "en": "Lunch",
+  "jv": "neda siang",
+  "id": "L04-v014",
+  "lesson": 4
+ },
+ {
+  "en": "Dinner",
+  "jv": "neda ndalu",
+  "id": "L04-v015",
+  "lesson": 4
+ },
+ {
+  "en": "Home",
+  "jv": "wonten gria",
+  "id": "L04-v016",
+  "lesson": 4
+ },
+ {
+  "en": "At home",
+  "jv": "wonten gria",
+  "id": "L04-v017",
+  "lesson": 4
+ },
+ {
+  "en": "Market",
+  "jv": "pasar/peken",
+  "id": "L04-v018",
+  "lesson": 4
+ },
+ {
+  "en": "On Sunday (Monday, Tuesday…)",
+  "jv": "dinten Minggu (Senin, Selasa, …)",
+  "id": "L04-v019",
+  "lesson": 4
+ },
+ {
+  "en": "To go (to)",
+  "jv": "kesah dateng",
+  "id": "L04-v020",
+  "lesson": 4
+ },
+ {
+  "en": "To go shopping",
+  "jv": "kesah belanja",
+  "id": "L04-v021",
+  "lesson": 4
+ },
+ {
+  "en": "To play soccer/basketball",
+  "jv": "main sepak bola/bola keranjang",
+  "id": "L04-v022",
+  "lesson": 4
+ },
+ {
+  "en": "To watch television",
+  "jv": "nonton/ningali televisi",
+  "id": "L04-v023",
+  "lesson": 4
+ },
+ {
+  "en": "To eat breakfast (lunch, dinner)",
+  "jv": "neda sarapan (neda siang, neda ndalu)",
+  "id": "L04-v024",
+  "lesson": 4
+ },
+ {
+  "en": "To get up/wake up",
+  "jv": "tangi (informal)/ wungu (formal)",
+  "id": "L04-v025",
+  "lesson": 4
+ },
+ {
+  "en": "To read",
+  "jv": "maos",
+  "id": "L04-v026",
+  "lesson": 4
+ },
+ {
+  "en": "To study",
+  "jv": "sinau",
+  "id": "L04-v027",
+  "lesson": 4
+ },
+ {
+  "en": "To",
+  "jv": "nyambutdamel",
+  "id": "L04-v028",
+  "lesson": 4
+ },
+ {
+  "en": "What time is it?",
+  "jv": "Jam pinten?/ Pukul pinten?",
+  "id": "L04-v029",
+  "lesson": 4
+ },
+ {
+  "en": "It is three o’clock.",
+  "jv": "Jam tiga/ Pukul tiga",
+  "id": "L04-v030",
+  "lesson": 4
+ },
+ {
+  "en": "When",
+  "jv": "kapan",
+  "id": "L04-v031",
+  "lesson": 4
+ },
+ {
+  "en": "Man",
+  "jv": "tiang jaler",
+  "id": "L04-v032",
+  "lesson": 4
+ },
+ {
+  "en": "Woman",
+  "jv": "tiang estri",
+  "id": "L04-v033",
+  "lesson": 4
+ },
+ {
+  "en": "Boy",
+  "jv": "lare jaler",
+  "id": "L04-v034",
+  "lesson": 4
+ },
+ {
+  "en": "Girl",
+  "jv": "lare estri",
+  "id": "L04-v035",
+  "lesson": 4
+ },
+ {
+  "en": "Tiang sepuh",
+  "jv": "Parents",
+  "id": "L05-v001",
+  "lesson": 5
+ },
+ {
+  "en": "Father",
+  "jv": "Bapak",
+  "id": "L05-v002",
+  "lesson": 5,
+  "audio": "a05-01-04"
+ },
+ {
+  "en": "Mother",
+  "jv": "Ibu",
+  "id": "L05-v003",
+  "lesson": 5,
+  "audio": "a05-01-03"
+ },
+ {
+  "en": "Children",
+  "jv": "Anak-anak",
+  "id": "L05-v004",
+  "lesson": 5
+ },
+ {
+  "en": "Son",
+  "jv": "Anak jaler; (formal: putra)",
+  "id": "L05-v005",
+  "lesson": 5
+ },
+ {
+  "en": "Daughter",
+  "jv": "Anak estri; (formal: putri)",
+  "id": "L05-v006",
+  "lesson": 5
+ },
+ {
+  "en": "Brother",
+  "jv": "Kangmas; mas (older brother) Sederek jaler (male sibling)",
+  "id": "L05-v007",
+  "lesson": 5
+ },
+ {
+  "en": "Sister",
+  "jv": "Mbakyu (older sister) Sederek estri (female sibling)",
+  "id": "L05-v008",
+  "lesson": 5
+ },
+ {
+  "en": "Eyang kakung lan eyang putri",
+  "jv": "Grandparents",
+  "id": "L05-v009",
+  "lesson": 5
+ },
+ {
+  "en": "Grandmother",
+  "jv": "Eyang putri",
+  "id": "L05-v010",
+  "lesson": 5
+ },
+ {
+  "en": "Grandfather",
+  "jv": "Eyang kakung",
+  "id": "L05-v011",
+  "lesson": 5
+ },
+ {
+  "en": "Husband",
+  "jv": "Bojo",
+  "id": "L05-v012",
+  "lesson": 5,
+  "audio": "a05-07-01"
+ },
+ {
+  "en": "Wife",
+  "jv": "Semah",
+  "id": "L05-v013",
+  "lesson": 5
+ },
+ {
+  "en": "Married",
+  "jv": "Sampun kawin",
+  "id": "L05-v014",
+  "lesson": 5,
+  "audio": "a05-07-03"
+ },
+ {
+  "en": "Unmarried/single",
+  "jv": "Dereng kawin (not yet married) Tasih joko (still bachelor)",
+  "id": "L05-v015",
+  "lesson": 5
+ },
+ {
+  "en": "Who is this/that?",
+  "jv": "Sinten niki?",
+  "id": "L05-v016",
+  "lesson": 5
+ },
+ {
+  "en": "Who are these/those?",
+  "jv": "Sinten niki?",
+  "id": "L05-v017",
+  "lesson": 5
+ },
+ {
+  "en": "This/that is…",
+  "jv": "Niki/Menika …",
+  "id": "L05-v018",
+  "lesson": 5
+ },
+ {
+  "en": "These/those are…",
+  "jv": "Niki/Menika …",
+  "id": "L05-v019",
+  "lesson": 5
+ },
+ {
+  "en": "Across from",
+  "jv": "Wonten seberang",
+  "id": "L06-v001",
+  "lesson": 6,
+  "audio": "a06-09-05"
+ },
+ {
+  "en": "Airport",
+  "jv": "Bandara",
+  "id": "L06-v002",
+  "lesson": 6,
+  "audio": "a06-04-01"
+ },
+ {
+  "en": "Around the corner from",
+  "jv": "Celak; mboten tebih",
+  "id": "L06-v003",
+  "lesson": 6
+ },
+ {
+  "en": "Bank",
+  "jv": "Bank",
+  "id": "L06-v004",
+  "lesson": 6,
+  "audio": "a06-04-02"
+ },
+ {
+  "en": "Between",
+  "jv": "Antawis",
+  "id": "L06-v005",
+  "lesson": 6
+ },
+ {
+  "en": "Bridge",
+  "jv": "Kreteg",
+  "id": "L06-v006",
+  "lesson": 6,
+  "audio": "a06-04-19"
+ },
+ {
+  "en": "Bus station",
+  "jv": "Setasiun bis",
+  "id": "L06-v007",
+  "lesson": 6,
+  "audio": "a06-04-05"
+ },
+ {
+  "en": "Café",
+  "jv": "Kafe",
+  "id": "L06-v008",
+  "lesson": 6,
+  "audio": "a06-04-08"
+ },
+ {
+  "en": "Church/mosque/temple",
+  "jv": "Gereja/mesjid/candi",
+  "id": "L06-v009",
+  "lesson": 6,
+  "audio": "a06-04-10"
+ },
+ {
+  "en": "East",
+  "jv": "Wetan",
+  "id": "L06-v010",
+  "lesson": 6,
+  "audio": "a06-01-03"
+ },
+ {
+  "en": "Factory",
+  "jv": "Pabrik",
+  "id": "L06-v011",
+  "lesson": 6,
+  "audio": "a06-04-18"
+ },
+ {
+  "en": "Farm",
+  "jv": "Tanah pertanian",
+  "id": "L06-v012",
+  "lesson": 6,
+  "audio": "a06-04-20"
+ },
+ {
+  "en": "Field",
+  "jv": "Sawah",
+  "id": "L06-v013",
+  "lesson": 6,
+  "audio": "a06-04-21"
+ },
+ {
+  "en": "Forest",
+  "jv": "Alas",
+  "id": "L06-v014",
+  "lesson": 6
+ },
+ {
+  "en": "Hospital",
+  "jv": "Griya sakit",
+  "id": "L06-v015",
+  "lesson": 6,
+  "audio": "a06-04-12"
+ },
+ {
+  "en": "In front of",
+  "jv": "Wonten ngajeng",
+  "id": "L06-v016",
+  "lesson": 6,
+  "audio": "a06-09-01"
+ },
+ {
+  "en": "Lake",
+  "jv": "Telaga",
+  "id": "L06-v017",
+  "lesson": 6,
+  "audio": "a06-04-23"
+ },
+ {
+  "en": "Market",
+  "jv": "Pasar",
+  "id": "L06-v018",
+  "lesson": 6,
+  "audio": "a06-04-13"
+ },
+ {
+  "en": "Mountain",
+  "jv": "Gunung",
+  "id": "L06-v019",
+  "lesson": 6,
+  "audio": "a06-04-24"
+ },
+ {
+  "en": "Movie Theater",
+  "jv": "Gedong bioskop",
+  "id": "L06-v020",
+  "lesson": 6,
+  "audio": "a06-04-11"
+ },
+ {
+  "en": "Next to",
+  "jv": "Wonten sebelah",
+  "id": "L06-v021",
+  "lesson": 6,
+  "audio": "a06-09-02"
+ },
+ {
+  "en": "North",
+  "jv": "Ler",
+  "id": "L06-v022",
+  "lesson": 6,
+  "audio": "a06-01-01"
+ },
+ {
+  "en": "Park",
+  "jv": "Taman",
+  "id": "L06-v023",
+  "lesson": 6,
+  "audio": "a06-04-17"
+ },
+ {
+  "en": "Pharmacy",
+  "jv": "Apotek, toko obat",
+  "id": "L06-v024",
+  "lesson": 6
+ },
+ {
+  "en": "Police station",
+  "jv": "Kantor polisi",
+  "id": "L06-v025",
+  "lesson": 6
+ },
+ {
+  "en": "Post office",
+  "jv": "Kantor pos",
+  "id": "L06-v026",
+  "lesson": 6,
+  "audio": "a06-04-15"
+ },
+ {
+  "en": "Restaurant",
+  "jv": "Restoran; lestoran; rumah makan",
+  "id": "L06-v027",
+  "lesson": 6,
+  "audio": "a06-04-09"
+ },
+ {
+  "en": "River",
+  "jv": "Kali",
+  "id": "L06-v028",
+  "lesson": 6,
+  "audio": "a06-04-25"
+ },
+ {
+  "en": "South",
+  "jv": "Kidul",
+  "id": "L06-v029",
+  "lesson": 6,
+  "audio": "a06-01-05"
+ },
+ {
+  "en": "Store",
+  "jv": "Toko",
+  "id": "L06-v030",
+  "lesson": 6,
+  "audio": "a06-04-16"
+ },
+ {
+  "en": "Train station",
+  "jv": "Setasiun sepur",
+  "id": "L06-v031",
+  "lesson": 6,
+  "audio": "a06-04-06"
+ },
+ {
+  "en": "West",
+  "jv": "Kilen",
+  "id": "L06-v032",
+  "lesson": 6,
+  "audio": "a06-01-07"
+ },
+ {
+  "en": "Where",
+  "jv": "Wonten pundi",
+  "id": "L06-v033",
+  "lesson": 6
+ },
+ {
+  "en": "How much …?",
+  "jv": "Pinten reginipun …?; pinten?",
+  "id": "L07-v001",
+  "lesson": 7
+ },
+ {
+  "en": "It is …",
+  "jv": "Reginipun …",
+  "id": "L07-v002",
+  "lesson": 7
+ },
+ {
+  "en": "I want to buy…",
+  "jv": "Kula kepengin tumbas …",
+  "id": "L07-v003",
+  "lesson": 7
+ },
+ {
+  "en": "I am going to buy …",
+  "jv": "Kula bade tumbas …",
+  "id": "L07-v004",
+  "lesson": 7
+ },
+ {
+  "en": "As well",
+  "jv": "Lan",
+  "id": "L07-v005",
+  "lesson": 7
+ },
+ {
+  "en": "Banana",
+  "jv": "Pisang",
+  "id": "L07-v006",
+  "lesson": 7,
+  "audio": "a07-01-01"
+ },
+ {
+  "en": "Butter",
+  "jv": "Mertega",
+  "id": "L07-v007",
+  "lesson": 7,
+  "audio": "a07-01-06"
+ },
+ {
+  "en": "Chicken",
+  "jv": "Ayam",
+  "id": "L07-v008",
+  "lesson": 7,
+  "audio": "a07-01-15"
+ },
+ {
+  "en": "Fish",
+  "jv": "Ulam",
+  "id": "L07-v009",
+  "lesson": 7,
+  "audio": "a07-01-14"
+ },
+ {
+  "en": "Ice cream",
+  "jv": "Es krim",
+  "id": "L07-v010",
+  "lesson": 7,
+  "audio": "a07-01-12"
+ },
+ {
+  "en": "Milk",
+  "jv": "Susu",
+  "id": "L07-v011",
+  "lesson": 7,
+  "audio": "a07-01-05"
+ },
+ {
+  "en": "Tomato",
+  "jv": "Tomat",
+  "id": "L07-v012",
+  "lesson": 7,
+  "audio": "a07-01-03"
+ },
+ {
+  "en": "Pear",
+  "jv": "Buah per",
+  "id": "L07-v013",
+  "lesson": 7,
+  "audio": "a07-01-02"
+ },
+ {
+  "en": "Potato",
+  "jv": "Kenthang",
+  "id": "L07-v014",
+  "lesson": 7,
+  "audio": "a07-01-04"
+ },
+ {
+  "en": "Sugar",
+  "jv": "Gendis",
+  "id": "L07-v015",
+  "lesson": 7,
+  "audio": "a07-01-11"
+ },
+ {
+  "en": "Cereal",
+  "jv": "Sirial",
+  "id": "L07-v016",
+  "lesson": 7,
+  "audio": "a07-01-09"
+ },
+ {
+  "en": "Cheese",
+  "jv": "Keju",
+  "id": "L07-v017",
+  "lesson": 7,
+  "audio": "a07-01-08"
+ },
+ {
+  "en": "Eggs",
+  "jv": "tigan",
+  "id": "L07-v018",
+  "lesson": 7,
+  "audio": "a07-01-07"
+ },
+ {
+  "en": "A pound/kilo of cheese",
+  "jv": "Sepon keju/Sekilo keju",
+  "id": "L07-v019",
+  "lesson": 7
+ },
+ {
+  "en": "A bag of potatoes",
+  "jv": "Sekanthong kenthang",
+  "id": "L07-v020",
+  "lesson": 7
+ },
+ {
+  "en": "A loaf of bread",
+  "jv": "Sebatang roti",
+  "id": "L07-v021",
+  "lesson": 7
+ },
+ {
+  "en": "A bottle of water",
+  "jv": "Sebotol toya",
+  "id": "L07-v022",
+  "lesson": 7
+ },
+ {
+  "en": "A dozen eggs",
+  "jv": "Selosin tigan",
+  "id": "L07-v023",
+  "lesson": 7
+ },
+ {
+  "en": "A box of cereal",
+  "jv": "Sekothak sirial",
+  "id": "L07-v024",
+  "lesson": 7
+ },
+ {
+  "en": "A carton of milk",
+  "jv": "Sekothak susu",
+  "id": "L07-v025",
+  "lesson": 7
+ },
+ {
+  "en": "Department Store",
+  "jv": "Toko serba ada",
+  "id": "L07-v026",
+  "lesson": 7
+ },
+ {
+  "en": "Clothing Store",
+  "jv": "Tokong sandang",
+  "id": "L07-v027",
+  "lesson": 7
+ },
+ {
+  "en": "Grocery Store",
+  "jv": "Toko pangan",
+  "id": "L07-v028",
+  "lesson": 7
+ },
+ {
+  "en": "Bookstore",
+  "jv": "Toko buku",
+  "id": "L07-v029",
+  "lesson": 7
+ },
+ {
+  "en": "Bread",
+  "jv": "Roti",
+  "id": "L07-v030",
+  "lesson": 7,
+  "audio": "a07-01-10"
+ },
+ {
+  "en": "Credit card",
+  "jv": "Kartu kredit",
+  "id": "L07-v031",
+  "lesson": 7
+ },
+ {
+  "en": "Cash",
+  "jv": "Mawi arta",
+  "id": "L07-v032",
+  "lesson": 7
+ },
+ {
+  "en": "Cashier",
+  "jv": "Kasir",
+  "id": "L07-v033",
+  "lesson": 7
+ },
+ {
+  "en": "Salesperson",
+  "jv": "Pelayan",
+  "id": "L07-v034",
+  "lesson": 7,
+  "audio": "a02-10-11"
+ },
+ {
+  "en": "To buy",
+  "jv": "Tumbas",
+  "id": "L07-v035",
+  "lesson": 7
+ },
+ {
+  "en": "To take",
+  "jv": "Tampi",
+  "id": "L07-v036",
+  "lesson": 7
+ },
+ {
+  "en": "To pay for",
+  "jv": "Mbayar",
+  "id": "L07-v037",
+  "lesson": 7
+ },
+ {
+  "en": "Apple juice",
+  "jv": "Jus apel",
+  "id": "L08-v001",
+  "lesson": 8,
+  "audio": "a08-01-12"
+ },
+ {
+  "en": "Bowl",
+  "jv": "Mangkok",
+  "id": "L08-v002",
+  "lesson": 8,
+  "audio": "a08-07-02"
+ },
+ {
+  "en": "Cheesecake",
+  "jv": "Kue keju",
+  "id": "L08-v003",
+  "lesson": 8
+ },
+ {
+  "en": "Coffee",
+  "jv": "Kopi",
+  "id": "L08-v004",
+  "lesson": 8,
+  "audio": "a08-01-13"
+ },
+ {
+  "en": "Cup",
+  "jv": "Cangkir",
+  "id": "L08-v005",
+  "lesson": 8,
+  "audio": "a08-07-03"
+ },
+ {
+  "en": "Fork",
+  "jv": "Garpu",
+  "id": "L08-v006",
+  "lesson": 8,
+  "audio": "a08-07-06"
+ },
+ {
+  "en": "Fried",
+  "jv": "Goreng",
+  "id": "L08-v007",
+  "lesson": 8
+ },
+ {
+  "en": "Glass",
+  "jv": "Gelas",
+  "id": "L08-v008",
+  "lesson": 8,
+  "audio": "a08-07-04"
+ },
+ {
+  "en": "Knife",
+  "jv": "Peso",
+  "id": "L08-v009",
+  "lesson": 8,
+  "audio": "a08-07-05"
+ },
+ {
+  "en": "Napkin",
+  "jv": "Serbet",
+  "id": "L08-v010",
+  "lesson": 8,
+  "audio": "a08-07-08"
+ },
+ {
+  "en": "Orange juice",
+  "jv": "Jus jeruk",
+  "id": "L08-v011",
+  "lesson": 8,
+  "audio": "a08-01-11"
+ },
+ {
+  "en": "Piece",
+  "jv": "Potong",
+  "id": "L08-v012",
+  "lesson": 8
+ },
+ {
+  "en": "Plate",
+  "jv": "Piring",
+  "id": "L08-v013",
+  "lesson": 8,
+  "audio": "a08-07-01"
+ },
+ {
+  "en": "Please",
+  "jv": "Mangga",
+  "id": "L08-v014",
+  "lesson": 8
+ },
+ {
+  "en": "Salad",
+  "jv": "Selada",
+  "id": "L08-v015",
+  "lesson": 8,
+  "audio": "a08-01-02"
+ },
+ {
+  "en": "Soup",
+  "jv": "Sop",
+  "id": "L08-v016",
+  "lesson": 8
+ },
+ {
+  "en": "Spoon",
+  "jv": "Sendhok",
+  "id": "L08-v017",
+  "lesson": 8,
+  "audio": "a08-07-07"
+ },
+ {
+  "en": "Tea",
+  "jv": "Teh",
+  "id": "L08-v018",
+  "lesson": 8,
+  "audio": "a08-01-15"
+ },
+ {
+  "en": "Beef",
+  "jv": "Daging sapi",
+  "id": "L08-v019",
+  "lesson": 8
+ },
+ {
+  "en": "Hamburger",
+  "jv": "Hamburger",
+  "id": "L08-v020",
+  "lesson": 8,
+  "audio": "a08-01-03"
+ },
+ {
+  "en": "Here you are",
+  "jv": "Punika",
+  "id": "L08-v021",
+  "lesson": 8
+ },
+ {
+  "en": "To Drink / drank",
+  "jv": "Ngombe (informal); ngunjuk (formal)",
+  "id": "L08-v022",
+  "lesson": 8
+ },
+ {
+  "en": "To eat /ate",
+  "jv": "Neda (for “I” & “We”); dahar (formal)",
+  "id": "L08-v023",
+  "lesson": 8
+ },
+ {
+  "en": "Recommend",
+  "jv": "Ngusulaken",
+  "id": "L08-v024",
+  "lesson": 8
+ },
+ {
+  "en": "Wonderful",
+  "jv": "ngremenaken",
+  "id": "L08-v025",
+  "lesson": 8
+ },
+ {
+  "en": "Delicious",
+  "jv": "Eca",
+  "id": "L08-v026",
+  "lesson": 8
+ },
+ {
+  "en": "To recommend",
+  "jv": "Ngusulaken",
+  "id": "L08-v027",
+  "lesson": 8
+ },
+ {
+  "en": "Lemon",
+  "jv": "Jeruk",
+  "id": "L08-v028",
+  "lesson": 8
+ },
+ {
+  "en": "Dessert",
+  "jv": "Pemungkas dahar; who-wohan",
+  "id": "L08-v029",
+  "lesson": 8
+ },
+ {
+  "en": "Bill",
+  "jv": "Bon",
+  "id": "L08-v030",
+  "lesson": 8
+ },
+ {
+  "en": "Wine",
+  "jv": "Anggur",
+  "id": "L08-v031",
+  "lesson": 8,
+  "audio": "a08-01-19"
+ },
+ {
+  "en": "Beer",
+  "jv": "Bir",
+  "id": "L08-v032",
+  "lesson": 8,
+  "audio": "a08-01-17"
+ },
+ {
+  "en": "first",
+  "jv": "Nomer setunggal",
+  "id": "L09-v001",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-01-1-1"
+ },
+ {
+  "en": "second",
+  "jv": "Nomer kalih",
+  "id": "L09-v002",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-01-2-1"
+ },
+ {
+  "en": "third",
+  "jv": "Nomer tiga",
+  "id": "L09-v003",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-01-3-1"
+ },
+ {
+  "en": "fourth",
+  "jv": "Nomer sekawan",
+  "id": "L09-v004",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-01-4-1"
+ },
+ {
+  "en": "fifth",
+  "jv": "Nomer gangsal",
+  "id": "L09-v005",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-01-5-1"
+ },
+ {
+  "en": "sixth",
+  "jv": "Nomer enem",
+  "id": "L09-v006",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-01-6-1"
+ },
+ {
+  "en": "seventh",
+  "jv": "Nomer pitu",
+  "id": "L09-v007",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-01-7-1"
+ },
+ {
+  "en": "eighth",
+  "jv": "Nomer wolu",
+  "id": "L09-v008",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-01-8-1"
+ },
+ {
+  "en": "ninth",
+  "jv": "Nomer sanga",
+  "id": "L09-v009",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-01-9-1"
+ },
+ {
+  "en": "tenth",
+  "jv": "Nomer sedasa",
+  "id": "L09-v010",
+  "lesson": 9
+ },
+ {
+  "en": "eleventh",
+  "jv": "Nomer sewelas",
+  "id": "L09-v011",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-03-1-1"
+ },
+ {
+  "en": "twelfth",
+  "jv": "Nomer kalih welas",
+  "id": "L09-v012",
+  "lesson": 9
+ },
+ {
+  "en": "thirteenth",
+  "jv": "Nomer tiga welas",
+  "id": "L09-v013",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-03-3-1"
+ },
+ {
+  "en": "fourteenth",
+  "jv": "Nomer kawan welas",
+  "id": "L09-v014",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-03-4-1"
+ },
+ {
+  "en": "fifteenth",
+  "jv": "Nomer gangsal welas",
+  "id": "L09-v015",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-03-5-1"
+ },
+ {
+  "en": "sixteenth",
+  "jv": "Nomer nembelas",
+  "id": "L09-v016",
+  "lesson": 9
+ },
+ {
+  "en": "seventeenth",
+  "jv": "Nomer pitulas",
+  "id": "L09-v017",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-03-7-1"
+ },
+ {
+  "en": "eighteenth",
+  "jv": "Nomer wolulas",
+  "id": "L09-v018",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-03-8-1"
+ },
+ {
+  "en": "nineteenth",
+  "jv": "Nomer sangalas",
+  "id": "L09-v019",
+  "lesson": 9
+ },
+ {
+  "en": "twentieth",
+  "jv": "Nomer kalih dasa",
+  "id": "L09-v020",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-05-0-1"
+ },
+ {
+  "en": "twenty-first",
+  "jv": "Nomer selikur",
+  "id": "L09-v021",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-05-1-1"
+ },
+ {
+  "en": "twenty-second",
+  "jv": "Nomer kalih likur",
+  "id": "L09-v022",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-05-2-1"
+ },
+ {
+  "en": "twenty-third",
+  "jv": "Nomer tiga likur",
+  "id": "L09-v023",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-05-3-1"
+ },
+ {
+  "en": "twenty-fourth",
+  "jv": "Nomer kawan likur",
+  "id": "L09-v024",
+  "lesson": 9,
+  "audio": "a-09-sf-fam-jv-05-4-1"
+ },
+ {
+  "en": "twenty-fifth",
+  "jv": "Nomor selangkung",
+  "id": "L09-v025",
+  "lesson": 9
+ },
+ {
+  "en": "twenty-sixth",
+  "jv": "Nomer nemlikur",
+  "id": "L09-v026",
+  "lesson": 9
+ },
+ {
+  "en": "twenty-seventh",
+  "jv": "Nomer pitulikur",
+  "id": "L09-v027",
+  "lesson": 9
+ },
+ {
+  "en": "twenty-eighth",
+  "jv": "Nomer wolulikur",
+  "id": "L09-v028",
+  "lesson": 9
+ },
+ {
+  "en": "twenty-ninth",
+  "jv": "Nomer sangalikur",
+  "id": "L09-v029",
+  "lesson": 9
+ },
+ {
+  "en": "January",
+  "jv": "Yanuari",
+  "id": "L09-v030",
+  "lesson": 9,
+  "audio": "a09-06-01"
+ },
+ {
+  "en": "February",
+  "jv": "Pebruari",
+  "id": "L09-v031",
+  "lesson": 9,
+  "audio": "a09-06-02"
+ },
+ {
+  "en": "March",
+  "jv": "Maret",
+  "id": "L09-v032",
+  "lesson": 9,
+  "audio": "a09-06-03"
+ },
+ {
+  "en": "April",
+  "jv": "April",
+  "id": "L09-v033",
+  "lesson": 9,
+  "audio": "a09-06-04"
+ },
+ {
+  "en": "May",
+  "jv": "Mei",
+  "id": "L09-v034",
+  "lesson": 9,
+  "audio": "a09-06-05"
+ },
+ {
+  "en": "June",
+  "jv": "Yuni",
+  "id": "L09-v035",
+  "lesson": 9,
+  "audio": "a09-06-06"
+ },
+ {
+  "en": "July",
+  "jv": "Yuli",
+  "id": "L09-v036",
+  "lesson": 9,
+  "audio": "a09-06-07"
+ },
+ {
+  "en": "August",
+  "jv": "Agustus",
+  "id": "L09-v037",
+  "lesson": 9,
+  "audio": "a09-06-08"
+ },
+ {
+  "en": "September",
+  "jv": "September",
+  "id": "L09-v038",
+  "lesson": 9,
+  "audio": "a09-06-09"
+ },
+ {
+  "en": "October",
+  "jv": "Oktober",
+  "id": "L09-v039",
+  "lesson": 9,
+  "audio": "a09-06-10"
+ },
+ {
+  "en": "November",
+  "jv": "Nopember",
+  "id": "L09-v040",
+  "lesson": 9,
+  "audio": "a09-06-11"
+ },
+ {
+  "en": "December",
+  "jv": "Desember",
+  "id": "L09-v041",
+  "lesson": 9,
+  "audio": "a09-06-12"
+ },
+ {
+  "en": "Was born",
+  "jv": "Lahir",
+  "id": "L09-v042",
+  "lesson": 9
+ },
+ {
+  "en": "To invite",
+  "jv": "Ngundhang",
+  "id": "L09-v043",
+  "lesson": 9
+ },
+ {
+  "en": "Invitation",
+  "jv": "Undangan",
+  "id": "L09-v044",
+  "lesson": 9
+ },
+ {
+  "en": "Address",
+  "jv": "Alamat",
+  "id": "L09-v045",
+  "lesson": 9
+ },
+ {
+  "en": "Drive",
+  "jv": "Nitih montor",
+  "id": "L09-v046",
+  "lesson": 9
+ },
+ {
+  "en": "Along",
+  "jv": "Langkung",
+  "id": "L09-v047",
+  "lesson": 9
+ },
+ {
+  "en": "Two blocks",
+  "jv": "Kalih blok",
+  "id": "L09-v048",
+  "lesson": 9
+ },
+ {
+  "en": "Turn right",
+  "jv": "Menggok tengen",
+  "id": "L09-v049",
+  "lesson": 9
+ },
+ {
+  "en": "Turn left",
+  "jv": "Menggok kiwa",
+  "id": "L09-v050",
+  "lesson": 9
+ },
+ {
+  "en": "Come over",
+  "jv": "Datheng",
+  "id": "L09-v051",
+  "lesson": 9
+ },
+ {
+  "en": "To visit",
+  "jv": "Datheng",
+  "id": "L09-v052",
+  "lesson": 9
+ },
+ {
+  "en": "Birthday",
+  "jv": "Ulang tahun",
+  "id": "L09-v053",
+  "lesson": 9
+ },
+ {
+  "en": "Birthday party",
+  "jv": "Pista ulang tahun",
+  "id": "L09-v054",
+  "lesson": 9
+ },
+ {
+  "en": "Wedding",
+  "jv": "Kawin",
+  "id": "L09-v055",
+  "lesson": 9
+ },
+ {
+  "en": "Funeral",
+  "jv": "Kematian",
+  "id": "L09-v056",
+  "lesson": 9
+ },
+ {
+  "en": "To bring",
+  "jv": "Bbeta",
+  "id": "L09-v057",
+  "lesson": 9
+ },
+ {
+  "en": "I want to invite you …",
+  "jv": "Kula kepengin ngundhang panjenengan",
+  "id": "L09-v058",
+  "lesson": 9
+ },
+ {
+  "en": "Bathroom",
+  "jv": "Kamar mandi",
+  "id": "L10-v001",
+  "lesson": 10,
+  "audio": "a10-01-01"
+ },
+ {
+  "en": "Bathtub",
+  "jv": "Bak mandi",
+  "id": "L10-v002",
+  "lesson": 10,
+  "audio": "a10-07-01"
+ },
+ {
+  "en": "Bed",
+  "jv": "Tempat tidur",
+  "id": "L10-v003",
+  "lesson": 10,
+  "audio": "a10-07-02"
+ },
+ {
+  "en": "Bedroom",
+  "jv": "Kamar tidur",
+  "id": "L10-v004",
+  "lesson": 10,
+  "audio": "a10-01-02"
+ },
+ {
+  "en": "Bookcase",
+  "jv": "Rak buku",
+  "id": "L10-v005",
+  "lesson": 10,
+  "audio": "a10-07-03"
+ },
+ {
+  "en": "Chair",
+  "jv": "Kursi",
+  "id": "L10-v006",
+  "lesson": 10,
+  "audio": "a10-07-04"
+ },
+ {
+  "en": "Closet",
+  "jv": "Lemari",
+  "id": "L10-v007",
+  "lesson": 10,
+  "audio": "a10-07-05"
+ },
+ {
+  "en": "Table",
+  "jv": "Meja",
+  "id": "L10-v008",
+  "lesson": 10,
+  "audio": "a10-07-06"
+ },
+ {
+  "en": "Dining room",
+  "jv": "Kamar dahar",
+  "id": "L10-v009",
+  "lesson": 10,
+  "audio": "a10-01-03"
+ },
+ {
+  "en": "Door",
+  "jv": "Lawang",
+  "id": "L10-v010",
+  "lesson": 10,
+  "audio": "a10-01-04"
+ },
+ {
+  "en": "Dresser",
+  "jv": "Laci-Laci",
+  "id": "L10-v011",
+  "lesson": 10,
+  "audio": "a10-07-08"
+ },
+ {
+  "en": "First floor",
+  "jv": "Lantai ngandap",
+  "id": "L10-v012",
+  "lesson": 10,
+  "audio": "a10-01-16"
+ },
+ {
+  "en": "Floor",
+  "jv": "Jobin",
+  "id": "L10-v013",
+  "lesson": 10,
+  "audio": "a10-01-05"
+ },
+ {
+  "en": "Garage",
+  "jv": "Garasi",
+  "id": "L10-v014",
+  "lesson": 10
+ },
+ {
+  "en": "Kitchen",
+  "jv": "Pawon",
+  "id": "L10-v015",
+  "lesson": 10,
+  "audio": "a10-01-12"
+ },
+ {
+  "en": "Lamp",
+  "jv": "Lampu",
+  "id": "L10-v016",
+  "lesson": 10,
+  "audio": "a10-07-09"
+ },
+ {
+  "en": "Living room",
+  "jv": "Kamar tamu",
+  "id": "L10-v017",
+  "lesson": 10,
+  "audio": "a10-01-13"
+ },
+ {
+  "en": "Microwave oven",
+  "jv": "Mikrowef",
+  "id": "L10-v018",
+  "lesson": 10,
+  "audio": "a10-07-10"
+ },
+ {
+  "en": "One-story",
+  "jv": "Setunggal tingkat",
+  "id": "L10-v019",
+  "lesson": 10,
+  "audio": "a10-01-14"
+ },
+ {
+  "en": "Oven",
+  "jv": "Kompor",
+  "id": "L10-v020",
+  "lesson": 10,
+  "audio": "a10-07-15"
+ },
+ {
+  "en": "Radio",
+  "jv": "Radio",
+  "id": "L10-v021",
+  "lesson": 10,
+  "audio": "a10-07-11"
+ },
+ {
+  "en": "Roof",
+  "jv": "Payon",
+  "id": "L10-v022",
+  "lesson": 10,
+  "audio": "a10-01-08"
+ },
+ {
+  "en": "Carpet",
+  "jv": "Karpet",
+  "id": "L10-v023",
+  "lesson": 10,
+  "audio": "a10-07-12"
+ },
+ {
+  "en": "Second floor",
+  "jv": "Tingkat kalih",
+  "id": "L10-v024",
+  "lesson": 10
+ },
+ {
+  "en": "Sink",
+  "jv": "Bak cuci tangan",
+  "id": "L10-v025",
+  "lesson": 10,
+  "audio": "a10-07-13"
+ },
+ {
+  "en": "Sofa",
+  "jv": "Dipan",
+  "id": "L10-v026",
+  "lesson": 10,
+  "audio": "a10-07-14"
+ },
+ {
+  "en": "Stove",
+  "jv": "Kompor",
+  "id": "L10-v027",
+  "lesson": 10,
+  "audio": "a10-07-15"
+ },
+ {
+  "en": "Television",
+  "jv": "Televisi",
+  "id": "L10-v028",
+  "lesson": 10,
+  "audio": "a10-07-17"
+ },
+ {
+  "en": "Toaster",
+  "jv": "Pembakar roti",
+  "id": "L10-v029",
+  "lesson": 10
+ },
+ {
+  "en": "Toilet",
+  "jv": "Kakus; kloset",
+  "id": "L10-v030",
+  "lesson": 10
+ },
+ {
+  "en": "Two-story",
+  "jv": "Kalih tingkat",
+  "id": "L10-v031",
+  "lesson": 10,
+  "audio": "a10-01-15"
+ },
+ {
+  "en": "Window",
+  "jv": "Jendela",
+  "id": "L10-v032",
+  "lesson": 10,
+  "audio": "a10-01-06"
+ },
+ {
+  "en": "Weather",
+  "jv": "hawa",
+  "id": "L11-v001",
+  "lesson": 11,
+  "audio": "a11-04-04"
+ },
+ {
+  "en": "Weather forecast",
+  "jv": "ramalan hawa",
+  "id": "L11-v002",
+  "lesson": 11,
+  "audio": "a11-04-05"
+ },
+ {
+  "en": "Weather report",
+  "jv": "lapuran hawa",
+  "id": "L11-v003",
+  "lesson": 11,
+  "audio": "a11-04-06"
+ },
+ {
+  "en": "Rain",
+  "jv": "jawah",
+  "id": "L11-v004",
+  "lesson": 11,
+  "audio": "a11-01-01"
+ },
+ {
+  "en": "Sun",
+  "jv": "sengrenge",
+  "id": "L11-v005",
+  "lesson": 11
+ },
+ {
+  "en": "Wind",
+  "jv": "angin",
+  "id": "L11-v006",
+  "lesson": 11,
+  "audio": "a11-01-03"
+ },
+ {
+  "en": "Snow",
+  "jv": "salju",
+  "id": "L11-v007",
+  "lesson": 11,
+  "audio": "a11-01-04"
+ },
+ {
+  "en": "Fog",
+  "jv": "pedhut",
+  "id": "L11-v008",
+  "lesson": 11,
+  "audio": "a11-01-05"
+ },
+ {
+  "en": "Lightning",
+  "jv": "kilat",
+  "id": "L11-v009",
+  "lesson": 11,
+  "audio": "a11-10-01"
+ },
+ {
+  "en": "Thunderstorm",
+  "jv": "gledheg, bledhek",
+  "id": "L11-v010",
+  "lesson": 11,
+  "audio": "a11-10-02"
+ },
+ {
+  "en": "Tornado",
+  "jv": "angin topan",
+  "id": "L11-v011",
+  "lesson": 11,
+  "audio": "a11-10-04"
+ },
+ {
+  "en": "Hurricane clouds",
+  "jv": "mego angin lesus",
+  "id": "L11-v012",
+  "lesson": 11
+ },
+ {
+  "en": "Rainy",
+  "jv": "jawah",
+  "id": "L11-v013",
+  "lesson": 11,
+  "audio": "a11-01-01"
+ },
+ {
+  "en": "Sunny",
+  "jv": "panas",
+  "id": "L11-v014",
+  "lesson": 11,
+  "audio": "a11-04-23"
+ },
+ {
+  "en": "Cloudy",
+  "jv": "mendung",
+  "id": "L11-v015",
+  "lesson": 11,
+  "audio": "a11-04-12"
+ },
+ {
+  "en": "Freezing",
+  "jv": "beku",
+  "id": "L11-v016",
+  "lesson": 11,
+  "audio": "a11-04-17"
+ },
+ {
+  "en": "Clear",
+  "jv": "terang",
+  "id": "L11-v017",
+  "lesson": 11,
+  "audio": "a11-04-11"
+ },
+ {
+  "en": "Temperature",
+  "jv": "suhu",
+  "id": "L11-v018",
+  "lesson": 11,
+  "audio": "a11-04-01"
+ },
+ {
+  "en": "Fahrenheit",
+  "jv": "parenhet",
+  "id": "L11-v019",
+  "lesson": 11,
+  "audio": "a11-04-02"
+ },
+ {
+  "en": "Celsius",
+  "jv": "selsius",
+  "id": "L11-v020",
+  "lesson": 11,
+  "audio": "a11-04-03"
+ },
+ {
+  "en": "Hot",
+  "jv": "benter, panas",
+  "id": "L11-v021",
+  "lesson": 11
+ },
+ {
+  "en": "Cold",
+  "jv": "asrep",
+  "id": "L11-v022",
+  "lesson": 11,
+  "audio": "a11-04-15"
+ },
+ {
+  "en": "Warm",
+  "jv": "anget",
+  "id": "L11-v023",
+  "lesson": 11,
+  "audio": "a11-04-19"
+ },
+ {
+  "en": "Dry",
+  "jv": "ketiga",
+  "id": "L11-v024",
+  "lesson": 11,
+  "audio": "a11-04-22"
+ },
+ {
+  "en": "Overcast",
+  "jv": "mendung",
+  "id": "L11-v025",
+  "lesson": 11,
+  "audio": "a11-04-12"
+ },
+ {
+  "en": "Windy",
+  "jv": "kathah angin",
+  "id": "L11-v026",
+  "lesson": 11,
+  "audio": "a11-04-14"
+ },
+ {
+  "en": "Winter",
+  "jv": "mangsa salju",
+  "id": "L11-v027",
+  "lesson": 11,
+  "audio": "a11-04-07"
+ },
+ {
+  "en": "Spring",
+  "jv": "mangsa semi",
+  "id": "L11-v028",
+  "lesson": 11,
+  "audio": "a11-04-08"
+ },
+ {
+  "en": "Summer",
+  "jv": "mangsa benter",
+  "id": "L11-v029",
+  "lesson": 11
+ },
+ {
+  "en": "Fall",
+  "jv": "mangsa gugur",
+  "id": "L11-v030",
+  "lesson": 11,
+  "audio": "a11-04-10"
+ },
+ {
+  "en": "High",
+  "jv": "inggil",
+  "id": "L11-v031",
+  "lesson": 11,
+  "audio": "a12-01-01"
+ },
+ {
+  "en": "Low",
+  "jv": "andap",
+  "id": "L11-v032",
+  "lesson": 11,
+  "audio": "a12-01-02"
+ },
+ {
+  "en": "Maybe, perhaps",
+  "jv": "mbok bilih, blok menawi",
+  "id": "L11-v033",
+  "lesson": 11
+ },
+ {
+  "en": "Average",
+  "jv": "sedengan",
+  "id": "L12-v001",
+  "lesson": 12
+ },
+ {
+  "en": "Beard",
+  "jv": "brewok, jenggot",
+  "id": "L12-v002",
+  "lesson": 12
+ },
+ {
+  "en": "Black",
+  "jv": "cemeng",
+  "id": "L12-v003",
+  "lesson": 12,
+  "audio": "a12-09-01"
+ },
+ {
+  "en": "Blond",
+  "jv": "semu abrit",
+  "id": "L12-v004",
+  "lesson": 12,
+  "audio": "a12-01-09"
+ },
+ {
+  "en": "Blue",
+  "jv": "biru",
+  "id": "L12-v005",
+  "lesson": 12,
+  "audio": "a12-09-05"
+ },
+ {
+  "en": "Blue jeans",
+  "jv": "jeans biru",
+  "id": "L12-v006",
+  "lesson": 12
+ },
+ {
+  "en": "Boots",
+  "jv": "sepatu boot",
+  "id": "L12-v007",
+  "lesson": 12,
+  "audio": "a19-02-03"
+ },
+ {
+  "en": "Brown",
+  "jv": "soklat",
+  "id": "L12-v008",
+  "lesson": 12,
+  "audio": "a12-03-02"
+ },
+ {
+  "en": "Color",
+  "jv": "werni",
+  "id": "L12-v009",
+  "lesson": 12
+ },
+ {
+  "en": "Curly",
+  "jv": "brintik",
+  "id": "L12-v010",
+  "lesson": 12
+ },
+ {
+  "en": "Dark",
+  "jv": "cemeng",
+  "id": "L12-v011",
+  "lesson": 12,
+  "audio": "a12-09-01"
+ },
+ {
+  "en": "Dress",
+  "jv": "ageman",
+  "id": "L12-v012",
+  "lesson": 12
+ },
+ {
+  "en": "Ears",
+  "jv": "kuping",
+  "id": "L12-v013",
+  "lesson": 12,
+  "audio": "a12-05-01"
+ },
+ {
+  "en": "Eyes",
+  "jv": "mripat",
+  "id": "L12-v014",
+  "lesson": 12,
+  "audio": "a12-05-03"
+ },
+ {
+  "en": "Face",
+  "jv": "rai",
+  "id": "L12-v015",
+  "lesson": 12,
+  "audio": "a17-01-09"
+ },
+ {
+  "en": "Frame",
+  "jv": "dedeg",
+  "id": "L12-v016",
+  "lesson": 12
+ },
+ {
+  "en": "Glasses",
+  "jv": "kacatingal",
+  "id": "L12-v017",
+  "lesson": 12,
+  "audio": "a12-05-05"
+ },
+ {
+  "en": "Gray",
+  "jv": "klawu, abu-abu",
+  "id": "L12-v018",
+  "lesson": 12,
+  "audio": "a12-01-11"
+ },
+ {
+  "en": "Green",
+  "jv": "ijem",
+  "id": "L12-v019",
+  "lesson": 12,
+  "audio": "a12-09-03"
+ },
+ {
+  "en": "Hair",
+  "jv": "rambut, rikma",
+  "id": "L12-v020",
+  "lesson": 12,
+  "audio": "a17-01-14"
+ },
+ {
+  "en": "Hat",
+  "jv": "topi",
+  "id": "L12-v021",
+  "lesson": 12
+ },
+ {
+  "en": "Jacket",
+  "jv": "jaket",
+  "id": "L12-v022",
+  "lesson": 12
+ },
+ {
+  "en": "Large",
+  "jv": "ageng, jembar",
+  "id": "L12-v023",
+  "lesson": 12
+ },
+ {
+  "en": "Light",
+  "jv": "padhang",
+  "id": "L12-v024",
+  "lesson": 12
+ },
+ {
+  "en": "Long",
+  "jv": "dawa, panjang",
+  "id": "L12-v025",
+  "lesson": 12
+ },
+ {
+  "en": "Man",
+  "jv": "priya",
+  "id": "L12-v026",
+  "lesson": 12
+ },
+ {
+  "en": "Medium",
+  "jv": "sedengan",
+  "id": "L12-v027",
+  "lesson": 12
+ },
+ {
+  "en": "Mouth",
+  "jv": "cangkem, tutuk",
+  "id": "L12-v028",
+  "lesson": 12
+ },
+ {
+  "en": "Nose",
+  "jv": "irung",
+  "id": "L12-v029",
+  "lesson": 12,
+  "audio": "a12-05-02"
+ },
+ {
+  "en": "Old",
+  "jv": "sepuh",
+  "id": "L12-v030",
+  "lesson": 12,
+  "audio": "a12-01-06"
+ },
+ {
+  "en": "Pants",
+  "jv": "celana",
+  "id": "L12-v031",
+  "lesson": 12
+ },
+ {
+  "en": "Red",
+  "jv": "abrit, abang",
+  "id": "L12-v032",
+  "lesson": 12,
+  "audio": "a12-03-03"
+ },
+ {
+  "en": "Shirt",
+  "jv": "ageman",
+  "id": "L12-v033",
+  "lesson": 12
+ },
+ {
+  "en": "Shoes",
+  "jv": "sepatu",
+  "id": "L12-v034",
+  "lesson": 12
+ },
+ {
+  "en": "Short",
+  "jv": "cendhak, cendhek, pendek",
+  "id": "L12-v035",
+  "lesson": 12
+ },
+ {
+  "en": "Skin",
+  "jv": "kulit",
+  "id": "L12-v036",
+  "lesson": 12
+ },
+ {
+  "en": "Skirt",
+  "jv": "ageman",
+  "id": "L12-v037",
+  "lesson": 12
+ },
+ {
+  "en": "Small",
+  "jv": "alit",
+  "id": "L12-v038",
+  "lesson": 12
+ },
+ {
+  "en": "Straight",
+  "jv": "lempeng",
+  "id": "L12-v039",
+  "lesson": 12,
+  "audio": "a12-03-06"
+ },
+ {
+  "en": "Suit",
+  "jv": "setelan jas",
+  "id": "L12-v040",
+  "lesson": 12
+ },
+ {
+  "en": "Sweater",
+  "jv": "sweter",
+  "id": "L12-v041",
+  "lesson": 12
+ },
+ {
+  "en": "Sweats",
+  "jv": "kringet",
+  "id": "L12-v042",
+  "lesson": 12
+ },
+ {
+  "en": "Tall",
+  "jv": "inggil",
+  "id": "L12-v043",
+  "lesson": 12,
+  "audio": "a12-01-01"
+ },
+ {
+  "en": "Thin",
+  "jv": "kera",
+  "id": "L12-v044",
+  "lesson": 12,
+  "audio": "a12-01-04"
+ },
+ {
+  "en": "To wear",
+  "jv": "ngagem",
+  "id": "L12-v045",
+  "lesson": 12
+ },
+ {
+  "en": "T-shirt",
+  "jv": "kaos",
+  "id": "L12-v046",
+  "lesson": 12
+ },
+ {
+  "en": "White",
+  "jv": "pethak",
+  "id": "L12-v047",
+  "lesson": 12,
+  "audio": "a12-09-07"
+ },
+ {
+  "en": "Woman",
+  "jv": "wanita",
+  "id": "L12-v048",
+  "lesson": 12
+ },
+ {
+  "en": "Yellow",
+  "jv": "jene",
+  "id": "L12-v049",
+  "lesson": 12,
+  "audio": "a12-09-06"
+ },
+ {
+  "en": "Young",
+  "jv": "enem",
+  "id": "L12-v050",
+  "lesson": 12,
+  "audio": "a03-03-06"
+ },
+ {
+  "en": "Air",
+  "jv": "angin",
+  "id": "L13-v001",
+  "lesson": 13,
+  "audio": "a11-01-03"
+ },
+ {
+  "en": "Airplane",
+  "jv": "montor mabur",
+  "id": "L13-v002",
+  "lesson": 13,
+  "audio": "a13-01-01"
+ },
+ {
+  "en": "Bicycle",
+  "jv": "sepeda, pit",
+  "id": "L13-v003",
+  "lesson": 13,
+  "audio": "a13-01-02"
+ },
+ {
+  "en": "Boat",
+  "jv": "prahu",
+  "id": "L13-v004",
+  "lesson": 13
+ },
+ {
+  "en": "Bus",
+  "jv": "bis",
+  "id": "L13-v005",
+  "lesson": 13,
+  "audio": "a13-01-04"
+ },
+ {
+  "en": "Car",
+  "jv": "montor",
+  "id": "L13-v006",
+  "lesson": 13,
+  "audio": "a13-01-05"
+ },
+ {
+  "en": "Car wash",
+  "jv": "panggenan nyuci montor",
+  "id": "L13-v007",
+  "lesson": 13,
+  "audio": "a13-08-05"
+ },
+ {
+  "en": "Concert",
+  "jv": "konser",
+  "id": "L13-v008",
+  "lesson": 13
+ },
+ {
+  "en": "Diesel",
+  "jv": "disel",
+  "id": "L13-v009",
+  "lesson": 13,
+  "audio": "a13-08-04"
+ },
+ {
+  "en": "Ferry boat",
+  "jv": "kapal feri, perahu tambang",
+  "id": "L13-v010",
+  "lesson": 13,
+  "audio": "a13-01-06"
+ },
+ {
+  "en": "Freeway",
+  "jv": "mergi ageng (informal: dalan gedhe)",
+  "id": "L13-v011",
+  "lesson": 13,
+  "audio": "a13-10-02"
+ },
+ {
+  "en": "Gallon",
+  "jv": "galon",
+  "id": "L13-v012",
+  "lesson": 13
+ },
+ {
+  "en": "Gas",
+  "jv": "bensin",
+  "id": "L13-v013",
+  "lesson": 13
+ },
+ {
+  "en": "Helicopter",
+  "jv": "helikopter",
+  "id": "L13-v014",
+  "lesson": 13,
+  "audio": "a13-01-07"
+ },
+ {
+  "en": "Highway",
+  "jv": "mergi ageng (informal: dalan gedhe)",
+  "id": "L13-v015",
+  "lesson": 13,
+  "audio": "a13-10-02"
+ },
+ {
+  "en": "Hospital",
+  "jv": "rumah sakit, gria sakit",
+  "id": "L13-v016",
+  "lesson": 13
+ },
+ {
+  "en": "Library",
+  "jv": "perpustakaan",
+  "id": "L13-v017",
+  "lesson": 13
+ },
+ {
+  "en": "Liter",
+  "jv": "liter",
+  "id": "L13-v018",
+  "lesson": 13
+ },
+ {
+  "en": "Local road",
+  "jv": "mergi kampung (informal: dalan kampung)",
+  "id": "L13-v019",
+  "lesson": 13,
+  "audio": "a13-10-04"
+ },
+ {
+  "en": "Mosque",
+  "jv": "mesjid, mejid",
+  "id": "L13-v020",
+  "lesson": 13
+ },
+ {
+  "en": "Motorcycle",
+  "jv": "sepeda montor, motor, pit motor",
+  "id": "L13-v021",
+  "lesson": 13
+ },
+ {
+  "en": "Oil",
+  "jv": "oli",
+  "id": "L13-v022",
+  "lesson": 13,
+  "audio": "a13-08-06"
+ },
+ {
+  "en": "Railroad",
+  "jv": "rel sepur",
+  "id": "L13-v023",
+  "lesson": 13,
+  "audio": "a13-10-05"
+ },
+ {
+  "en": "Service station",
+  "jv": "pompa bensin, pom bengsin",
+  "id": "L13-v024",
+  "lesson": 13,
+  "audio": "a13-08-02"
+ },
+ {
+  "en": "School",
+  "jv": "sekolah",
+  "id": "L13-v025",
+  "lesson": 13
+ },
+ {
+  "en": "Ship",
+  "jv": "kapal",
+  "id": "L13-v026",
+  "lesson": 13,
+  "audio": "a13-01-03"
+ },
+ {
+  "en": "Taxi",
+  "jv": "taksi",
+  "id": "L13-v027",
+  "lesson": 13,
+  "audio": "a13-01-09"
+ },
+ {
+  "en": "ban, ban-ban",
+  "jv": "Tire/tires",
+  "id": "L13-v028",
+  "lesson": 13
+ },
+ {
+  "en": "Train",
+  "jv": "sepur",
+  "id": "L13-v029",
+  "lesson": 13,
+  "audio": "a13-01-10"
+ },
+ {
+  "en": "Truck",
+  "jv": "trek, prahoto",
+  "id": "L13-v030",
+  "lesson": 13,
+  "audio": "a13-01-11"
+ },
+ {
+  "en": "Water",
+  "jv": "toya (informal: banyu)",
+  "id": "L13-v031",
+  "lesson": 13
+ },
+ {
+  "en": "Work",
+  "jv": "Damelan (job); penggawean, kantor (lit. office)",
+  "id": "L13-v032",
+  "lesson": 13
+ },
+ {
+  "en": "Arriving/Arrivals",
+  "jv": "dateng",
+  "id": "L14-v001",
+  "lesson": 14
+ },
+ {
+  "en": "Attention",
+  "jv": "perhatian",
+  "id": "L14-v002",
+  "lesson": 14
+ },
+ {
+  "en": "Baggage",
+  "jv": "tas, koper",
+  "id": "L14-v003",
+  "lesson": 14
+ },
+ {
+  "en": "Border",
+  "jv": "perbatasan",
+  "id": "L14-v004",
+  "lesson": 14,
+  "audio": "a14-11-01"
+ },
+ {
+  "en": "Bus station",
+  "jv": "setasiun bis",
+  "id": "L14-v005",
+  "lesson": 14,
+  "audio": "a06-04-05"
+ },
+ {
+  "en": "Checked",
+  "jv": "diperiksa",
+  "id": "L14-v006",
+  "lesson": 14
+ },
+ {
+  "en": "Checkpoint",
+  "jv": "panggenan periksa",
+  "id": "L14-v007",
+  "lesson": 14,
+  "audio": "a14-11-03"
+ },
+ {
+  "en": "Citizen",
+  "jv": "warga negeri",
+  "id": "L14-v008",
+  "lesson": 14,
+  "audio": "a14-11-18"
+ },
+ {
+  "en": "Customs",
+  "jv": "pabean",
+  "id": "L14-v009",
+  "lesson": 14,
+  "audio": "a14-11-02"
+ },
+ {
+  "en": "Delay/ed",
+  "jv": "dipuntanda",
+  "id": "L14-v010",
+  "lesson": 14
+ },
+ {
+  "en": "Departing/Departures",
+  "jv": "bidal",
+  "id": "L14-v011",
+  "lesson": 14
+ },
+ {
+  "en": "Documents",
+  "jv": "dokumen",
+  "id": "L14-v012",
+  "lesson": 14,
+  "audio": "a14-11-07"
+ },
+ {
+  "en": "Driver’s license",
+  "jv": "SIM. rebuwes",
+  "id": "L14-v013",
+  "lesson": 14,
+  "audio": "a14-11-06"
+ },
+ {
+  "en": "Express",
+  "jv": "ekspres",
+  "id": "L14-v014",
+  "lesson": 14
+ },
+ {
+  "en": "First class",
+  "jv": "kelas setunggal",
+  "id": "L14-v015",
+  "lesson": 14
+ },
+ {
+  "en": "Flight",
+  "jv": "pesawat",
+  "id": "L14-v016",
+  "lesson": 14
+ },
+ {
+  "en": "Fly",
+  "jv": "mabur",
+  "id": "L14-v017",
+  "lesson": 14
+ },
+ {
+  "en": "Give me …",
+  "jv": "kula nyuwun …",
+  "id": "L14-v018",
+  "lesson": 14,
+  "audio": "a14-11-11"
+ },
+ {
+  "en": "ID card",
+  "jv": "KTP",
+  "id": "L14-v019",
+  "lesson": 14,
+  "audio": "a14-11-09"
+ },
+ {
+  "en": "Inspect",
+  "jv": "periksa",
+  "id": "L14-v020",
+  "lesson": 14,
+  "audio": "a14-11-13"
+ },
+ {
+  "en": "Inspection",
+  "jv": "inspeksi",
+  "id": "L14-v021",
+  "lesson": 14,
+  "audio": "a14-11-14"
+ },
+ {
+  "en": "Inspector",
+  "jv": "inspektur",
+  "id": "L14-v022",
+  "lesson": 14
+ },
+ {
+  "en": "Late",
+  "jv": "telat",
+  "id": "L14-v023",
+  "lesson": 14
+ },
+ {
+  "en": "One-way",
+  "jv": "setunggal mergi",
+  "id": "L14-v024",
+  "lesson": 14
+ },
+ {
+  "en": "On-time",
+  "jv": "tepat wekdal",
+  "id": "L14-v025",
+  "lesson": 14
+ },
+ {
+  "en": "surat-surat, serat-serat",
+  "jv": "Papers",
+  "id": "L14-v026",
+  "lesson": 14
+ },
+ {
+  "en": "Passenger",
+  "jv": "para penumpang",
+  "id": "L14-v027",
+  "lesson": 14
+ },
+ {
+  "en": "Passport",
+  "jv": "paspor",
+  "id": "L14-v028",
+  "lesson": 14,
+  "audio": "a14-11-05"
+ },
+ {
+  "en": "Platform",
+  "jv": "peron",
+  "id": "L14-v029",
+  "lesson": 14
+ },
+ {
+  "en": "Proceed",
+  "jv": "terus, teras",
+  "id": "L14-v030",
+  "lesson": 14,
+  "audio": "a14-11-16"
+ },
+ {
+  "en": "Rental car",
+  "jv": "montor sewan",
+  "id": "L14-v031",
+  "lesson": 14,
+  "audio": "a14-11-17"
+ },
+ {
+  "en": "Roadblock",
+  "jv": "verboden",
+  "id": "L14-v032",
+  "lesson": 14,
+  "audio": "a14-11-04"
+ },
+ {
+  "en": "Roundtrip",
+  "jv": "mlampah-mantuk, bidal-wangsul",
+  "id": "L14-v033",
+  "lesson": 14
+ },
+ {
+  "en": "Schedule",
+  "jv": "jadwal",
+  "id": "L14-v034",
+  "lesson": 14
+ },
+ {
+  "en": "Second class",
+  "jv": "kelas kalih",
+  "id": "L14-v035",
+  "lesson": 14,
+  "audio": "a14-01-09"
+ },
+ {
+  "en": "Show me ….",
+  "jv": "kula nyuwun periksa",
+  "id": "L14-v036",
+  "lesson": 14,
+  "audio": "a14-11-10"
+ },
+ {
+  "en": "Terminal",
+  "jv": "terminal",
+  "id": "L14-v037",
+  "lesson": 14
+ },
+ {
+  "en": "Ticket",
+  "jv": "karcis",
+  "id": "L14-v038",
+  "lesson": 14
+ },
+ {
+  "en": "Ticket window",
+  "jv": "tukang karcis",
+  "id": "L14-v039",
+  "lesson": 14
+ },
+ {
+  "en": "To board",
+  "jv": "minggah",
+  "id": "L14-v040",
+  "lesson": 14
+ },
+ {
+  "en": "To leave",
+  "jv": "bidal",
+  "id": "L14-v041",
+  "lesson": 14
+ },
+ {
+  "en": "To return/come back",
+  "jv": "wangsul, balik",
+  "id": "L14-v042",
+  "lesson": 14
+ },
+ {
+  "en": "To go",
+  "jv": "kesah",
+  "id": "L14-v043",
+  "lesson": 14
+ },
+ {
+  "en": "Train station",
+  "jv": "setasiun sepur",
+  "id": "L14-v044",
+  "lesson": 14,
+  "audio": "a06-04-06"
+ },
+ {
+  "en": "Trunk (of a car)",
+  "jv": "bagasi montor",
+  "id": "L14-v045",
+  "lesson": 14,
+  "audio": "a14-11-15"
+ },
+ {
+  "en": "Update",
+  "jv": "ingkal enggal",
+  "id": "L14-v046",
+  "lesson": 14
+ },
+ {
+  "en": "Waiting area",
+  "jv": "ruang tunggu",
+  "id": "L14-v047",
+  "lesson": 14
+ },
+ {
+  "en": "Window seat",
+  "jv": "kursi celak jendela",
+  "id": "L14-v048",
+  "lesson": 14
+ },
+ {
+  "en": "Art",
+  "jv": "seni",
+  "id": "L15-v001",
+  "lesson": 15
+ },
+ {
+  "en": "Basketball",
+  "jv": "bal keranjang; bola keranjang",
+  "id": "L15-v002",
+  "lesson": 15
+ },
+ {
+  "en": "Biology",
+  "jv": "biologi",
+  "id": "L15-v003",
+  "lesson": 15,
+  "audio": "a15-05-06"
+ },
+ {
+  "en": "Blackboard",
+  "jv": "papan-tulis",
+  "id": "L15-v004",
+  "lesson": 15
+ },
+ {
+  "en": "Busy",
+  "jv": "padet, sibuk",
+  "id": "L15-v005",
+  "lesson": 15
+ },
+ {
+  "en": "Chair",
+  "jv": "kursi",
+  "id": "L15-v006",
+  "lesson": 15,
+  "audio": "a10-07-04"
+ },
+ {
+  "en": "Chalk",
+  "jv": "kapur tulis",
+  "id": "L15-v007",
+  "lesson": 15
+ },
+ {
+  "en": "Chemistry",
+  "jv": "kimia",
+  "id": "L15-v008",
+  "lesson": 15
+ },
+ {
+  "en": "Class",
+  "jv": "kelas",
+  "id": "L15-v009",
+  "lesson": 15,
+  "audio": "a15-05-01"
+ },
+ {
+  "en": "College/University",
+  "jv": "universitas",
+  "id": "L15-v010",
+  "lesson": 15,
+  "audio": "a15-05-10"
+ },
+ {
+  "en": "Computer",
+  "jv": "komputer",
+  "id": "L15-v011",
+  "lesson": 15
+ },
+ {
+  "en": "Desk",
+  "jv": "meja",
+  "id": "L15-v012",
+  "lesson": 15,
+  "audio": "a10-07-06"
+ },
+ {
+  "en": "Elementary School",
+  "jv": "sekolah dasar",
+  "id": "L15-v013",
+  "lesson": 15
+ },
+ {
+  "en": "English",
+  "jv": "basa Inggeris",
+  "id": "L15-v014",
+  "lesson": 15
+ },
+ {
+  "en": "Grade",
+  "jv": "kelas",
+  "id": "L15-v015",
+  "lesson": 15,
+  "audio": "a15-05-01"
+ },
+ {
+  "en": "Good",
+  "jv": "sae",
+  "id": "L15-v016",
+  "lesson": 15
+ },
+ {
+  "en": "Smart",
+  "jv": "pinter",
+  "id": "L15-v017",
+  "lesson": 15
+ },
+ {
+  "en": "High School",
+  "jv": "sekolah inggil; sekolah menengah",
+  "id": "L15-v018",
+  "lesson": 15
+ },
+ {
+  "en": "History",
+  "jv": "sejarah",
+  "id": "L15-v019",
+  "lesson": 15,
+  "audio": "a15-05-09"
+ },
+ {
+  "en": "Homework",
+  "jv": "penggawean gria, garapan penggawean omah",
+  "id": "L15-v020",
+  "lesson": 15
+ },
+ {
+  "en": "Literature",
+  "jv": "sastra",
+  "id": "L15-v021",
+  "lesson": 15,
+  "audio": "a15-05-08"
+ },
+ {
+  "en": "Math",
+  "jv": "matematika",
+  "id": "L15-v022",
+  "lesson": 15,
+  "audio": "a15-05-05"
+ },
+ {
+  "en": "Middle School",
+  "jv": "sekolah menengah",
+  "id": "L15-v023",
+  "lesson": 15
+ },
+ {
+  "en": "Music",
+  "jv": "musik",
+  "id": "L15-v024",
+  "lesson": 15,
+  "audio": "a15-05-07"
+ },
+ {
+  "en": "Notebook",
+  "jv": "buku catetan",
+  "id": "L15-v025",
+  "lesson": 15
+ },
+ {
+  "en": "Pen",
+  "jv": "balpen, balpoin",
+  "id": "L15-v026",
+  "lesson": 15
+ },
+ {
+  "en": "Pencil",
+  "jv": "pensil",
+  "id": "L15-v027",
+  "lesson": 15
+ },
+ {
+  "en": "Photography",
+  "jv": "motret, potret",
+  "id": "L15-v028",
+  "lesson": 15
+ },
+ {
+  "en": "Reading",
+  "jv": "wacan, waosan",
+  "id": "L15-v029",
+  "lesson": 15
+ },
+ {
+  "en": "Student",
+  "jv": "murid, siswa (up to high school), mahasiswa (college level)",
+  "id": "L15-v030",
+  "lesson": 15
+ },
+ {
+  "en": "Subject(s)",
+  "jv": "wucalan",
+  "id": "L15-v031",
+  "lesson": 15,
+  "audio": "a15-05-02"
+ },
+ {
+  "en": "Tape recorder",
+  "jv": "mesin rekaman",
+  "id": "L15-v032",
+  "lesson": 15
+ },
+ {
+  "en": "Teacher",
+  "jv": "guru",
+  "id": "L15-v033",
+  "lesson": 15,
+  "audio": "a02-10-05"
+ },
+ {
+  "en": "Textbook",
+  "jv": "buku teks (buku wucalan)",
+  "id": "L15-v034",
+  "lesson": 15
+ },
+ {
+  "en": "To like",
+  "jv": "remen",
+  "id": "L15-v035",
+  "lesson": 15,
+  "audio": "a15-05-11"
+ },
+ {
+  "en": "To read",
+  "jv": "maca, maos",
+  "id": "L15-v036",
+  "lesson": 15
+ },
+ {
+  "en": "To study",
+  "jv": "sinau",
+  "id": "L15-v037",
+  "lesson": 15
+ },
+ {
+  "en": "To write",
+  "jv": "nulis, tulis",
+  "id": "L15-v038",
+  "lesson": 15
+ },
+ {
+  "en": "Listen to the recording and take notes.",
+  "jv": "ngrungokaken rekaman lan cateten (tulisen). (= lan ndamel cathetan)",
+  "id": "L15-v039",
+  "lesson": 15
+ },
+ {
+  "en": "Put your pencils down.",
+  "jv": "Delehen pensil-pensilmu. (=Delehna pensil-pensilmu.)",
+  "id": "L15-v040",
+  "lesson": 15,
+  "audio": "a15-07-02"
+ },
+ {
+  "en": "Write your answer on the blackboard.",
+  "jv": "Tulisen jawabanmu ning (=neng) papan-tulis.",
+  "id": "L15-v041",
+  "lesson": 15,
+  "audio": "a15-07-03"
+ },
+ {
+  "en": "Open your textbooks.",
+  "jv": "Bukaken buku teksmu.(= buku wulanganmu)",
+  "id": "L15-v042",
+  "lesson": 15
+ },
+ {
+  "en": "Raise your hand!",
+  "jv": "Angkaten tanganmu (= Ngachunga!)",
+  "id": "L15-v043",
+  "lesson": 15
+ },
+ {
+  "en": "Write down your homework, please",
+  "jv": "Tulisen penggawean omahmu. (= Tulisen garapanmu.)",
+  "id": "L15-v044",
+  "lesson": 15,
+  "audio": "a15-07-06"
+ },
+ {
+  "en": "Bowling alley",
+  "jv": "Panggenan boling",
+  "id": "L16-v001",
+  "lesson": 16,
+  "audio": "a16-10-04"
+ },
+ {
+  "en": "Bowling",
+  "jv": "Boling",
+  "id": "L16-v002",
+  "lesson": 16,
+  "audio": "a16-02-20"
+ },
+ {
+  "en": "Cards",
+  "jv": "Kartu-kartu",
+  "id": "L16-v003",
+  "lesson": 16,
+  "audio": "a16-02-02"
+ },
+ {
+  "en": "Chess",
+  "jv": "Catur",
+  "id": "L16-v004",
+  "lesson": 16,
+  "audio": "a16-02-15"
+ },
+ {
+  "en": "Computer science",
+  "jv": "Ilmu komputer",
+  "id": "L16-v005",
+  "lesson": 16
+ },
+ {
+  "en": "Gymnasium",
+  "jv": "Gedong olahraga",
+  "id": "L16-v006",
+  "lesson": 16,
+  "audio": "a16-10-05"
+ },
+ {
+  "en": "Hobby",
+  "jv": "Karemenan",
+  "id": "L16-v007",
+  "lesson": 16,
+  "audio": "a16-02-04"
+ },
+ {
+  "en": "Paint pictures",
+  "jv": "Nglukis",
+  "id": "L16-v008",
+  "lesson": 16
+ },
+ {
+  "en": "Playing field",
+  "jv": "Lapangan main",
+  "id": "L16-v009",
+  "lesson": 16
+ },
+ {
+  "en": "To bowl",
+  "jv": "Boling",
+  "id": "L16-v010",
+  "lesson": 16,
+  "audio": "a16-02-20"
+ },
+ {
+  "en": "To dance",
+  "jv": "Nari",
+  "id": "L16-v011",
+  "lesson": 16,
+  "audio": "a16-02-05"
+ },
+ {
+  "en": "To play chess",
+  "jv": "Main catur",
+  "id": "L16-v012",
+  "lesson": 16
+ },
+ {
+  "en": "Cards",
+  "jv": "Kartu",
+  "id": "L16-v013",
+  "lesson": 16
+ },
+ {
+  "en": "Soccer",
+  "jv": "Sepakbola",
+  "id": "L16-v014",
+  "lesson": 16
+ },
+ {
+  "en": "Volleyball",
+  "jv": "Bola boli",
+  "id": "L16-v015",
+  "lesson": 16
+ },
+ {
+  "en": "To play piano",
+  "jv": "Main piano",
+  "id": "L16-v016",
+  "lesson": 16,
+  "audio": "a16-02-08"
+ },
+ {
+  "en": "Guitar",
+  "jv": "Gitar",
+  "id": "L16-v017",
+  "lesson": 16
+ },
+ {
+  "en": "To run",
+  "jv": "Mlajeng, mlayu",
+  "id": "L16-v018",
+  "lesson": 16
+ },
+ {
+  "en": "To sing",
+  "jv": "Nyanyi",
+  "id": "L16-v019",
+  "lesson": 16,
+  "audio": "a16-02-13"
+ },
+ {
+  "en": "To ski",
+  "jv": "Main ski",
+  "id": "L16-v020",
+  "lesson": 16,
+  "audio": "a16-02-03"
+ },
+ {
+  "en": "To swim",
+  "jv": "Renang",
+  "id": "L16-v021",
+  "lesson": 16,
+  "audio": "a16-02-17"
+ },
+ {
+  "en": "To take pictures",
+  "jv": "Motret",
+  "id": "L16-v022",
+  "lesson": 16,
+  "audio": "a16-02-10"
+ },
+ {
+  "en": "Soccer field",
+  "jv": "Lapangan sepakbola",
+  "id": "L16-v023",
+  "lesson": 16
+ },
+ {
+  "en": "Songs",
+  "jv": "Lagu-lagu, nyanyian-nyanyian",
+  "id": "L16-v024",
+  "lesson": 16
+ },
+ {
+  "en": "Stadium",
+  "jv": "Stadion",
+  "id": "L16-v025",
+  "lesson": 16,
+  "audio": "a16-10-06"
+ },
+ {
+  "en": "Swimming pool",
+  "jv": "Kolam renang",
+  "id": "L16-v026",
+  "lesson": 16,
+  "audio": "a16-02-18"
+ },
+ {
+  "en": "Tennis",
+  "jv": "Tenis",
+  "id": "L16-v027",
+  "lesson": 16,
+  "audio": "a16-02-06"
+ },
+ {
+  "en": "Tennis court",
+  "jv": "Lapangan tenis",
+  "id": "L16-v028",
+  "lesson": 16,
+  "audio": "a16-02-07"
+ },
+ {
+  "en": "Abnormal",
+  "jv": "Mboten normal",
+  "id": "L17-v001",
+  "lesson": 17
+ },
+ {
+  "en": "Allergies",
+  "jv": "Alergi",
+  "id": "L17-v002",
+  "lesson": 17
+ },
+ {
+  "en": "Ambulance",
+  "jv": "Montor ambulan",
+  "id": "L17-v003",
+  "lesson": 17
+ },
+ {
+  "en": "Arm",
+  "jv": "Lengen",
+  "id": "L17-v004",
+  "lesson": 17,
+  "audio": "a17-01-02"
+ },
+ {
+  "en": "Body",
+  "jv": "Badan, awak",
+  "id": "L17-v005",
+  "lesson": 17
+ },
+ {
+  "en": "Chest",
+  "jv": "Dada",
+  "id": "L17-v006",
+  "lesson": 17,
+  "audio": "a17-01-04"
+ },
+ {
+  "en": "Chin",
+  "jv": "Janggut",
+  "id": "L17-v007",
+  "lesson": 17,
+  "audio": "a17-01-05"
+ },
+ {
+  "en": "Are you in pain?",
+  "jv": "Punopo panjenengan sakit?",
+  "id": "L17-v008",
+  "lesson": 17,
+  "audio": "a17-04-04"
+ },
+ {
+  "en": "Are you taking any medication?",
+  "jv": "Punopo panjenengan ngunjuk obat?",
+  "id": "L17-v009",
+  "lesson": 17
+ },
+ {
+  "en": "Body aches",
+  "jv": "Awak sakit, badan sakit",
+  "id": "L17-v010",
+  "lesson": 17
+ },
+ {
+  "en": "Broken bone",
+  "jv": "Balung ceklek, balung coklek, balung patah",
+  "id": "L17-v011",
+  "lesson": 17
+ },
+ {
+  "en": "Bruise",
+  "jv": "Memar",
+  "id": "L17-v012",
+  "lesson": 17,
+  "audio": "a17-08-12"
+ },
+ {
+  "en": "Call an ambulance!",
+  "jv": "Culukno montor ambulan! (= Celukke montor ambulan!)",
+  "id": "L17-v013",
+  "lesson": 17
+ },
+ {
+  "en": "Congestion",
+  "jv": "Pilek",
+  "id": "L17-v014",
+  "lesson": 17,
+  "audio": "a17-08-03"
+ },
+ {
+  "en": "Coughing",
+  "jv": "Watuk",
+  "id": "L17-v015",
+  "lesson": 17,
+  "audio": "a17-08-07"
+ },
+ {
+  "en": "Ear",
+  "jv": "Kuping",
+  "id": "L17-v016",
+  "lesson": 17,
+  "audio": "a12-05-01"
+ },
+ {
+  "en": "Elbow",
+  "jv": "Sikut",
+  "id": "L17-v017",
+  "lesson": 17,
+  "audio": "a17-01-07"
+ },
+ {
+  "en": "Eye",
+  "jv": "Mripat, mata",
+  "id": "L17-v018",
+  "lesson": 17
+ },
+ {
+  "en": "Fingers",
+  "jv": "Driji",
+  "id": "L17-v019",
+  "lesson": 17,
+  "audio": "a17-01-10"
+ },
+ {
+  "en": "Foot",
+  "jv": "Telapakan sikil, suku, samparan",
+  "id": "L17-v020",
+  "lesson": 17
+ },
+ {
+  "en": "Feel",
+  "jv": "Kraos; kroso, raosipun",
+  "id": "L17-v021",
+  "lesson": 17
+ },
+ {
+  "en": "Fever",
+  "jv": "Benter-asrep, demam",
+  "id": "L17-v022",
+  "lesson": 17
+ },
+ {
+  "en": "Flu/Influenza",
+  "jv": "Masuk angin",
+  "id": "L17-v023",
+  "lesson": 17
+ },
+ {
+  "en": "Hand",
+  "jv": "Tangan",
+  "id": "L17-v024",
+  "lesson": 17,
+  "audio": "a17-01-15"
+ },
+ {
+  "en": "Head",
+  "jv": "Sirah",
+  "id": "L17-v025",
+  "lesson": 17,
+  "audio": "a17-01-16"
+ },
+ {
+  "en": "Hip",
+  "jv": "Pinggul",
+  "id": "L17-v026",
+  "lesson": 17,
+  "audio": "a17-01-18"
+ },
+ {
+  "en": "Knee",
+  "jv": "Lutut",
+  "id": "L17-v027",
+  "lesson": 17,
+  "audio": "a17-01-19"
+ },
+ {
+  "en": "Help!",
+  "jv": "Tulung!",
+  "id": "L17-v028",
+  "lesson": 17
+ },
+ {
+  "en": "How do you feel?",
+  "jv": "Kados pundi raosipun?",
+  "id": "L17-v029",
+  "lesson": 17,
+  "audio": "a17-04-01"
+ },
+ {
+  "en": "Hurt",
+  "jv": "Sakit",
+  "id": "L17-v030",
+  "lesson": 17,
+  "audio": "a17-08-16"
+ },
+ {
+  "en": "Leg",
+  "jv": "Suku, sikil",
+  "id": "L17-v031",
+  "lesson": 17,
+  "audio": "a17-01-20"
+ },
+ {
+  "en": "Mouth",
+  "jv": "Cangkem",
+  "id": "L17-v032",
+  "lesson": 17,
+  "audio": "a12-05-04"
+ },
+ {
+  "en": "Nose",
+  "jv": "Irung",
+  "id": "L17-v033",
+  "lesson": 17,
+  "audio": "a12-05-02"
+ },
+ {
+  "en": "Neck",
+  "jv": "Gulu",
+  "id": "L17-v034",
+  "lesson": 17,
+  "audio": "a17-01-22"
+ },
+ {
+  "en": "Medicine",
+  "jv": "Obat",
+  "id": "L17-v035",
+  "lesson": 17
+ },
+ {
+  "en": "Nausea",
+  "jv": "Muneg-muneg",
+  "id": "L17-v036",
+  "lesson": 17
+ },
+ {
+  "en": "Pain",
+  "jv": "Sakit",
+  "id": "L17-v037",
+  "lesson": 17,
+  "audio": "a17-08-16"
+ },
+ {
+  "en": "Pregnant",
+  "jv": "Ngandut; ngandung",
+  "id": "L17-v038",
+  "lesson": 17
+ },
+ {
+  "en": "Shoulder",
+  "jv": "Pundak",
+  "id": "L17-v039",
+  "lesson": 17,
+  "audio": "a17-01-25"
+ },
+ {
+  "en": "Toes",
+  "jv": "Driji sikil",
+  "id": "L17-v040",
+  "lesson": 17,
+  "audio": "a17-01-27"
+ },
+ {
+  "en": "Waist",
+  "jv": "Pinggang",
+  "id": "L17-v041",
+  "lesson": 17,
+  "audio": "a17-01-29"
+ },
+ {
+  "en": "Sick",
+  "jv": "Sakit",
+  "id": "L17-v042",
+  "lesson": 17,
+  "audio": "a17-08-16"
+ },
+ {
+  "en": "Sneezing",
+  "jv": "Wahing-wahing",
+  "id": "L17-v043",
+  "lesson": 17,
+  "audio": "a17-08-06"
+ },
+ {
+  "en": "Sore throat",
+  "jv": "Tenggorakan sakit",
+  "id": "L17-v044",
+  "lesson": 17
+ },
+ {
+  "en": "Stomach",
+  "jv": "Weteng (informal), padaran (formal)",
+  "id": "L17-v045",
+  "lesson": 17,
+  "audio": "a17-01-26"
+ },
+ {
+  "en": "Stomach cramps",
+  "jv": "Kram",
+  "id": "L17-v046",
+  "lesson": 17
+ },
+ {
+  "en": "Strain",
+  "jv": "Stres",
+  "id": "L17-v047",
+  "lesson": 17
+ },
+ {
+  "en": "Swelling",
+  "jv": "Bengkak",
+  "id": "L17-v048",
+  "lesson": 17
+ },
+ {
+  "en": "Symptoms",
+  "jv": "Gejala-gejala",
+  "id": "L17-v049",
+  "lesson": 17
+ },
+ {
+  "en": "What is the matter?",
+  "jv": "Wonten punopo?",
+  "id": "L17-v050",
+  "lesson": 17
+ },
+ {
+  "en": "Where does it hurt?",
+  "jv": "Wonten pundi ingkang sakit?",
+  "id": "L17-v051",
+  "lesson": 17,
+  "audio": "a17-04-05"
+ },
+ {
+  "en": "Conflict",
+  "jv": "Konflik",
+  "id": "L18-v001",
+  "lesson": 18
+ },
+ {
+  "en": "Democracy",
+  "jv": "Demokrasi",
+  "id": "L18-v002",
+  "lesson": 18,
+  "audio": "a18-01-14"
+ },
+ {
+  "en": "Dictator",
+  "jv": "Diktator",
+  "id": "L18-v003",
+  "lesson": 18,
+  "audio": "a18-01-05"
+ },
+ {
+  "en": "Dispute",
+  "jv": "Sengketa",
+  "id": "L18-v004",
+  "lesson": 18
+ },
+ {
+  "en": "Election",
+  "jv": "Pemilihan Umum, Pemilu",
+  "id": "L18-v005",
+  "lesson": 18
+ },
+ {
+  "en": "Government",
+  "jv": "Pemerintah",
+  "id": "L18-v006",
+  "lesson": 18,
+  "audio": "a18-01-01"
+ },
+ {
+  "en": "Human Rights",
+  "jv": "Hak Asasi Manungsa (Menungsa)",
+  "id": "L18-v007",
+  "lesson": 18,
+  "audio": "a18-01-18"
+ },
+ {
+  "en": "Invade/invasion",
+  "jv": "Njajah",
+  "id": "L18-v008",
+  "lesson": 18,
+  "audio": "a18-01-25"
+ },
+ {
+  "en": "Leader",
+  "jv": "Pempimpin, Ketua",
+  "id": "L18-v009",
+  "lesson": 18
+ },
+ {
+  "en": "Ministry",
+  "jv": "Mentri",
+  "id": "L18-v010",
+  "lesson": 18
+ },
+ {
+  "en": "Nuclear weapons",
+  "jv": "Senjata Nuklir",
+  "id": "L18-v011",
+  "lesson": 18,
+  "audio": "a18-01-26"
+ },
+ {
+  "en": "Official",
+  "jv": "Pejabat, Penggedhe",
+  "id": "L18-v012",
+  "lesson": 18
+ },
+ {
+  "en": "Parliament",
+  "jv": "Parlemen",
+  "id": "L18-v013",
+  "lesson": 18,
+  "audio": "a18-01-06"
+ },
+ {
+  "en": "Policy",
+  "jv": "Kabijakan",
+  "id": "L18-v014",
+  "lesson": 18,
+  "audio": "a18-01-17"
+ },
+ {
+  "en": "Political Party",
+  "jv": "Partai Politik",
+  "id": "L18-v015",
+  "lesson": 18,
+  "audio": "a18-01-10"
+ },
+ {
+  "en": "President",
+  "jv": "Presiden",
+  "id": "L18-v016",
+  "lesson": 18,
+  "audio": "a18-01-03"
+ },
+ {
+  "en": "Prime minister",
+  "jv": "Perdana Mentri",
+  "id": "L18-v017",
+  "lesson": 18,
+  "audio": "a18-01-02"
+ },
+ {
+  "en": "Racial",
+  "jv": "Rasial, kesukuan",
+  "id": "L18-v018",
+  "lesson": 18
+ },
+ {
+  "en": "Radical",
+  "jv": "Radikal",
+  "id": "L18-v019",
+  "lesson": 18,
+  "audio": "a18-01-21"
+ },
+ {
+  "en": "Religious",
+  "jv": "Agama, Agami",
+  "id": "L18-v020",
+  "lesson": 18
+ },
+ {
+  "en": "Republic",
+  "jv": "Republik",
+  "id": "L18-v021",
+  "lesson": 18,
+  "audio": "a18-01-12"
+ },
+ {
+  "en": "State",
+  "jv": "Negeri, Negara",
+  "id": "L18-v022",
+  "lesson": 18
+ },
+ {
+  "en": "Term of office",
+  "jv": "Mangsa Jabatan",
+  "id": "L18-v023",
+  "lesson": 18,
+  "audio": "a18-01-16"
+ },
+ {
+  "en": "To kill",
+  "jv": "Mejahi, Mateni",
+  "id": "L18-v024",
+  "lesson": 18
+ },
+ {
+  "en": "To vote",
+  "jv": "Nyoblos",
+  "id": "L18-v025",
+  "lesson": 18
+ },
+ {
+  "en": "To invade",
+  "jv": "Njajah",
+  "id": "L18-v026",
+  "lesson": 18,
+  "audio": "a18-01-25"
+ },
+ {
+  "en": "War",
+  "jv": "Perang",
+  "id": "L18-v027",
+  "lesson": 18,
+  "audio": "a18-01-24"
+ },
+ {
+  "en": "World",
+  "jv": "Donya",
+  "id": "L18-v028",
+  "lesson": 18,
+  "audio": "a18-01-22"
+ },
+ {
+  "en": "Ammunition",
+  "jv": "Amunisi",
+  "id": "L19-v001",
+  "lesson": 19,
+  "audio": "a19-02-07"
+ },
+ {
+  "en": "Army base",
+  "jv": "Pangkalan angkatan darat",
+  "id": "L19-v002",
+  "lesson": 19,
+  "audio": "a19-11-01"
+ },
+ {
+  "en": "Artillery",
+  "jv": "Artileri",
+  "id": "L19-v003",
+  "lesson": 19,
+  "audio": "a19-02-06"
+ },
+ {
+  "en": "Barracks",
+  "jv": "Barak",
+  "id": "L19-v004",
+  "lesson": 19,
+  "audio": "a19-11-11"
+ },
+ {
+  "en": "Base",
+  "jv": "Pangkalan",
+  "id": "L19-v005",
+  "lesson": 19,
+  "audio": "a19-11-10"
+ },
+ {
+  "en": "Be careful!",
+  "jv": "Ngatos-atos!",
+  "id": "L19-v006",
+  "lesson": 19
+ },
+ {
+  "en": "Boots",
+  "jv": "Sepatu boots",
+  "id": "L19-v007",
+  "lesson": 19
+ },
+ {
+  "en": "Pos jagi, pos jaga",
+  "jv": "Checkpoint",
+  "id": "L19-v008",
+  "lesson": 19
+ },
+ {
+  "en": "Civilian",
+  "jv": "Warga sipil",
+  "id": "L19-v009",
+  "lesson": 19
+ },
+ {
+  "en": "Commander",
+  "jv": "Komandan",
+  "id": "L19-v010",
+  "lesson": 19,
+  "audio": "a19-02-11"
+ },
+ {
+  "en": "Curfew",
+  "jv": "Jam malem",
+  "id": "L19-v011",
+  "lesson": 19
+ },
+ {
+  "en": "Enemy",
+  "jv": "Musuh",
+  "id": "L19-v012",
+  "lesson": 19
+ },
+ {
+  "en": "Explosive",
+  "jv": "Peledak",
+  "id": "L19-v013",
+  "lesson": 19
+ },
+ {
+  "en": "Grenade",
+  "jv": "Granat",
+  "id": "L19-v014",
+  "lesson": 19,
+  "audio": "a19-06-04"
+ },
+ {
+  "en": "Gun",
+  "jv": "Bedil",
+  "id": "L19-v015",
+  "lesson": 19,
+  "audio": "a19-02-13"
+ },
+ {
+  "en": "Helmet",
+  "jv": "Helem",
+  "id": "L19-v016",
+  "lesson": 19,
+  "audio": "a19-02-04"
+ },
+ {
+  "en": "In charge (of a patrol, base)",
+  "jv": "Tanggel-jawab",
+  "id": "L19-v017",
+  "lesson": 19,
+  "audio": "a19-11-04"
+ },
+ {
+  "en": "Machine gun",
+  "jv": "Bedil otomatis; bedil mesin",
+  "id": "L19-v018",
+  "lesson": 19,
+  "audio": "a19-06-03"
+ },
+ {
+  "en": "Map",
+  "jv": "Peta",
+  "id": "L19-v019",
+  "lesson": 19
+ },
+ {
+  "en": "Military",
+  "jv": "Militer",
+  "id": "L19-v020",
+  "lesson": 19
+ },
+ {
+  "en": "Mine",
+  "jv": "Ranjau",
+  "id": "L19-v021",
+  "lesson": 19,
+  "audio": "a19-06-05"
+ },
+ {
+  "en": "Minefield",
+  "jv": "Lapangan ranjau",
+  "id": "L19-v022",
+  "lesson": 19,
+  "audio": "a19-11-05"
+ },
+ {
+  "en": "Missile",
+  "jv": "Rudal",
+  "id": "L19-v023",
+  "lesson": 19,
+  "audio": "a19-06-07"
+ },
+ {
+  "en": "Mortar",
+  "jv": "Mortir",
+  "id": "L19-v024",
+  "lesson": 19,
+  "audio": "a19-06-01"
+ },
+ {
+  "en": "Officer",
+  "jv": "Opsir, perwira, pejabat",
+  "id": "L19-v025",
+  "lesson": 19
+ },
+ {
+  "en": "Protection",
+  "jv": "Perlindungan, pengayoman",
+  "id": "L19-v026",
+  "lesson": 19
+ },
+ {
+  "en": "Radio",
+  "jv": "Radio",
+  "id": "L19-v027",
+  "lesson": 19,
+  "audio": "a10-07-11"
+ },
+ {
+  "en": "Rank",
+  "jv": "Pangkat",
+  "id": "L19-v028",
+  "lesson": 19
+ },
+ {
+  "en": "Rifle",
+  "jv": "Bedil, senapan",
+  "id": "L19-v029",
+  "lesson": 19
+ },
+ {
+  "en": "Roadblock",
+  "jv": "Verboden; rintangan dhalan",
+  "id": "L19-v030",
+  "lesson": 19
+ },
+ {
+  "en": "Rocket",
+  "jv": "Roket",
+  "id": "L19-v031",
+  "lesson": 19
+ },
+ {
+  "en": "Rocket launcher",
+  "jv": "Peluncur roket",
+  "id": "L19-v032",
+  "lesson": 19,
+  "audio": "a19-02-14"
+ },
+ {
+  "en": "Search",
+  "jv": "Nggeledah, nggeledahi",
+  "id": "L19-v033",
+  "lesson": 19
+ },
+ {
+  "en": "Soldier",
+  "jv": "Tentara, prajurit",
+  "id": "L19-v034",
+  "lesson": 19,
+  "audio": "a02-10-07"
+ },
+ {
+  "en": "Tank",
+  "jv": "Tank",
+  "id": "L19-v035",
+  "lesson": 19,
+  "audio": "a19-04-03"
+ },
+ {
+  "en": "Uniform",
+  "jv": "Seragam",
+  "id": "L19-v036",
+  "lesson": 19,
+  "audio": "a19-02-02"
+ },
+ {
+  "en": "Weapons",
+  "jv": "Senjata",
+  "id": "L19-v037",
+  "lesson": 19,
+  "audio": "a19-02-09"
+ },
+ {
+  "en": "Weapons cache",
+  "jv": "Gudang senjata",
+  "id": "L19-v038",
+  "lesson": 19,
+  "audio": "a19-06-08"
+ },
+ {
+  "en": "Enlisted",
+  "jv": "Dipunrekrut, dipundaftar",
+  "id": "L19-v039",
+  "lesson": 19
+ },
+ {
+  "en": "Private",
+  "jv": "Prajurit",
+  "id": "L19-v040",
+  "lesson": 19
+ },
+ {
+  "en": "Corporal",
+  "jv": "Kopral",
+  "id": "L19-v041",
+  "lesson": 19
+ },
+ {
+  "en": "Sergeant",
+  "jv": "Sersan",
+  "id": "L19-v042",
+  "lesson": 19
+ },
+ {
+  "en": "Sergeant Major",
+  "jv": "Sersan Mayor",
+  "id": "L19-v043",
+  "lesson": 19
+ },
+ {
+  "en": "Officer",
+  "jv": "Opsir, pejabat, perwira",
+  "id": "L19-v044",
+  "lesson": 19
+ },
+ {
+  "en": "Lieutenant",
+  "jv": "Letnan",
+  "id": "L19-v045",
+  "lesson": 19
+ },
+ {
+  "en": "Captain",
+  "jv": "Kapten",
+  "id": "L19-v046",
+  "lesson": 19
+ },
+ {
+  "en": "Major",
+  "jv": "Mayor",
+  "id": "L19-v047",
+  "lesson": 19
+ },
+ {
+  "en": "Lt. Colonel",
+  "jv": "Letnan Kolonel",
+  "id": "L19-v048",
+  "lesson": 19
+ },
+ {
+  "en": "Colonel",
+  "jv": "Kolonel",
+  "id": "L19-v049",
+  "lesson": 19
+ },
+ {
+  "en": "General",
+  "jv": "Jendral",
+  "id": "L19-v050",
+  "lesson": 19
+ },
+ {
+  "en": "Abnormal",
+  "jv": "Mboten normal",
+  "id": "L20-v001",
+  "lesson": 20
+ },
+ {
+  "en": "Aspirin",
+  "jv": "Aspirin",
+  "id": "L20-v002",
+  "lesson": 20
+ },
+ {
+  "en": "Bandage",
+  "jv": "Perban",
+  "id": "L20-v003",
+  "lesson": 20
+ },
+ {
+  "en": "Band-aid",
+  "jv": "Tensoplas",
+  "id": "L20-v004",
+  "lesson": 20
+ },
+ {
+  "en": "Bleeding",
+  "jv": "Pendarahan",
+  "id": "L20-v005",
+  "lesson": 20,
+  "audio": "a17-08-13"
+ },
+ {
+  "en": "Brain",
+  "jv": "Otak",
+  "id": "L20-v006",
+  "lesson": 20,
+  "audio": "a20-08-02"
+ },
+ {
+  "en": "Breathing",
+  "jv": "Ambekan",
+  "id": "L20-v007",
+  "lesson": 20
+ },
+ {
+  "en": "Cancer",
+  "jv": "Kanker",
+  "id": "L20-v008",
+  "lesson": 20
+ },
+ {
+  "en": "CPR",
+  "jv": "Pernapasan Buatan",
+  "id": "L20-v009",
+  "lesson": 20
+ },
+ {
+  "en": "Cut",
+  "jv": "Kegores, kepotong",
+  "id": "L20-v010",
+  "lesson": 20
+ },
+ {
+  "en": "Diabetes",
+  "jv": "Penyakit gendis",
+  "id": "L20-v011",
+  "lesson": 20
+ },
+ {
+  "en": "Dressing",
+  "jv": "Perban, kain perban",
+  "id": "L20-v012",
+  "lesson": 20
+ },
+ {
+  "en": "ER",
+  "jv": "Unit gawat darurat",
+  "id": "L20-v013",
+  "lesson": 20
+ },
+ {
+  "en": "Gunshot wound",
+  "jv": "Luka-luka ketembak",
+  "id": "L20-v014",
+  "lesson": 20
+ },
+ {
+  "en": "Head injury",
+  "jv": "Luka-luka sirah",
+  "id": "L20-v015",
+  "lesson": 20
+ },
+ {
+  "en": "Heart",
+  "jv": "Jantung",
+  "id": "L20-v016",
+  "lesson": 20,
+  "audio": "a17-01-17"
+ },
+ {
+  "en": "Heart attack",
+  "jv": "Serangan jantung",
+  "id": "L20-v017",
+  "lesson": 20
+ },
+ {
+  "en": "Heart disease",
+  "jv": "Penyakit jantung",
+  "id": "L20-v018",
+  "lesson": 20
+ },
+ {
+  "en": "Heat stroke",
+  "jv": "Semaput sebab kebenteren",
+  "id": "L20-v019",
+  "lesson": 20
+ },
+ {
+  "en": "High blood pressure",
+  "jv": "Tekanan darah inggil",
+  "id": "L20-v020",
+  "lesson": 20
+ },
+ {
+  "en": "I am allergic to…/ Are you allergic to…?",
+  "jv": "Kula alergi …/ Punapa panjenengan alergi …?",
+  "id": "L20-v021",
+  "lesson": 20
+ },
+ {
+  "en": "Injured",
+  "jv": "Terluka",
+  "id": "L20-v022",
+  "lesson": 20
+ },
+ {
+  "en": "Injury",
+  "jv": "Luka-luka",
+  "id": "L20-v023",
+  "lesson": 20
+ },
+ {
+  "en": "Kidney",
+  "jv": "Ginjel",
+  "id": "L20-v024",
+  "lesson": 20,
+  "audio": "a20-08-04"
+ },
+ {
+  "en": "Liver",
+  "jv": "Ati",
+  "id": "L20-v025",
+  "lesson": 20,
+  "audio": "a20-08-05"
+ },
+ {
+  "en": "Lungs",
+  "jv": "Paru-paru",
+  "id": "L20-v026",
+  "lesson": 20,
+  "audio": "a20-08-03"
+ },
+ {
+  "en": "Bagian lebet badan, jeroan",
+  "jv": "Organs",
+  "id": "L20-v027",
+  "lesson": 20
+ },
+ {
+  "en": "Painkillers",
+  "jv": "obat kangge ngilangaken sakit",
+  "id": "L20-v028",
+  "lesson": 20
+ },
+ {
+  "en": "Penicillin",
+  "jv": "Pinisilin",
+  "id": "L20-v029",
+  "lesson": 20
+ },
+ {
+  "en": "Pulse",
+  "jv": "Detak jantung",
+  "id": "L20-v030",
+  "lesson": 20
+ },
+ {
+  "en": "Sterile",
+  "jv": "Steril",
+  "id": "L20-v031",
+  "lesson": 20
+ },
+ {
+  "en": "To die",
+  "jv": "Seda, mati, sampun tilar",
+  "id": "L20-v032",
+  "lesson": 20
+ },
+ {
+  "en": "To stay",
+  "jv": "Mondok (in a hospital)",
+  "id": "L20-v033",
+  "lesson": 20
+ },
+ {
+  "en": "To feel",
+  "jv": "Kraos, raosipun",
+  "id": "L20-v034",
+  "lesson": 20
+ },
+ {
+  "en": "Wound/ Wounded",
+  "jv": "Luka-luka, terluka",
+  "id": "L20-v035",
+  "lesson": 20
+ }
+]

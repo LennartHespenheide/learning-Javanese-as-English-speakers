@@ -1,0 +1,69 @@
+{
+ "_about": "Round 4: Seket only. Target IPA /sɛ.kət/; native: 'must sound more like second'. Round 3 best: 'Sèket.' (3); 'Sèkêt.' scored 1.",
+ "variants": [
+  {
+   "id": "L03-p06-i012",
+   "voice": "ujang",
+   "v": "a",
+   "text": "Sèk-et.",
+   "speed": 1.0,
+   "why": "hyphen, like the Setu/tigan fix"
+  },
+  {
+   "id": "L03-p06-i012",
+   "voice": "ujang",
+   "v": "b",
+   "text": "Sèkət.",
+   "speed": 1.0,
+   "why": "IPA schwa letter for the 2nd vowel"
+  },
+  {
+   "id": "L03-p06-i012",
+   "voice": "ujang",
+   "v": "c",
+   "text": "Sek-kut.",
+   "speed": 1.0,
+   "why": "English-like spelling of /sɛ.kət/"
+  },
+  {
+   "id": "L03-p06-i012",
+   "voice": "ujang",
+   "v": "d",
+   "text": "Seck-et.",
+   "speed": 1.0,
+   "why": "English 'second'-like first syllable"
+  },
+  {
+   "id": "L03-p06-i012",
+   "voice": "putri",
+   "v": "a",
+   "text": "Sèk-et.",
+   "speed": 1.0,
+   "why": "hyphen, like the Setu/tigan fix"
+  },
+  {
+   "id": "L03-p06-i012",
+   "voice": "putri",
+   "v": "b",
+   "text": "Sèkət.",
+   "speed": 1.0,
+   "why": "IPA schwa letter for the 2nd vowel"
+  },
+  {
+   "id": "L03-p06-i012",
+   "voice": "putri",
+   "v": "c",
+   "text": "Sek-kut.",
+   "speed": 1.0,
+   "why": "English-like spelling of /sɛ.kət/"
+  },
+  {
+   "id": "L03-p06-i012",
+   "voice": "putri",
+   "v": "d",
+   "text": "Seck-et.",
+   "speed": 1.0,
+   "why": "English 'second'-like first syllable"
+  }
+ ]
+}

@@ -1,0 +1,1667 @@
+[
+ {
+  "scene": "L01-p08-a15",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "RD5O6ozl53ps49RLNqAM",
+  "inputs": [
+   {
+    "text": "Sugeng siyang.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Sugeng siyang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Nami kulo Nani. Sinten nami panjenengan?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Nami kulo Jono.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Kulo manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo manggen wonten Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p08-a15",
+  "variant": "scene_directed",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "cdF677xmJeTp1smiq2vH",
+  "inputs": [
+   {
+    "text": "[politely, a little nervous] Sugeng siyang.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Sugeng siyang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Nami kulo Nani. Sinten nami panjenengan?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Nami kulo Jono.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "[friendly] Kulo manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo manggen wonten Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p08-a15",
+  "line": 0,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng siyang."
+ },
+ {
+  "scene": "L01-p08-a15",
+  "line": 1,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng siyang."
+ },
+ {
+  "scene": "L01-p08-a15",
+  "line": 2,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Nami kulo Nani. Sinten nami panjenengan?"
+ },
+ {
+  "scene": "L01-p08-a15",
+  "line": 3,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Nami kulo Jono."
+ },
+ {
+  "scene": "L01-p08-a15",
+  "line": 4,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kulo manggen wonten Jakarta. Panjenengan manggen wonten pundi?"
+ },
+ {
+  "scene": "L01-p08-a15",
+  "line": 5,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kulo manggen wonten Jakarta."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "lRwOVdEpTvpY2LBsdPTJ",
+  "inputs": [
+   {
+    "text": "Sugeng enjing!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng enjing.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sugeng siyang!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng siyang.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kados pundi kabaripun?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon. Kados pundi panjenengan?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu, Pak Susilo.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu, Pak Harto.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kados pundi kabaripun, Pak Susilo?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Panjenengan kados pundi?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sae-sae kemawon. Sugeng ndalu.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Hé, Pak Susilo!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Hé, Pak Harto!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kepriye kabare?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Apik wae. Kowe kepriye?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Apik!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Wis ya!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 0,
+  "request_id": null,
+  "inputs": [
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Panjenengan asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sri asli Solo.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Jono asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Piyambakipun asli Semarang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Kulo asli Jogjo.",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Panjenengan kalian Siti asli saking pundi?",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Kito asli Suroboyo.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ],
+  "error": "curl: (16) Error in the HTTP2 framing layer\n"
+ },
+ {
+  "scene": "L01-p06-a11",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 0,
+  "request_id": null,
+  "inputs": [
+   {
+    "text": "Sugeng enjing!",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sugeng enjing!",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   },
+   {
+    "text": "Nami kulo Ponco.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sinten nami panjenengan?",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Nami kulo Alatas.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ],
+  "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to api.elevenlabs.io:443 \n"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "variant": "scene_directed",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "FGs50Zt462LcNfqRmBLb",
+  "inputs": [
+   {
+    "text": "[cheerfully] Sugeng enjing!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng enjing.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sugeng siyang!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng siyang.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[warmly] Kados pundi kabaripun?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon. Kados pundi panjenengan?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu, Pak Susilo.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu, Pak Harto.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kados pundi kabaripun, Pak Susilo?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Panjenengan kados pundi?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[tired but friendly] Sae-sae kemawon. Sugeng ndalu.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[relaxed, casual] Hé, Pak Susilo!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Hé, Pak Harto!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[casually] Kepriye kabare?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Apik wae. Kowe kepriye?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Apik!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "[laughing] Wis ya!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08",
+  "variant": "scene_directed",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "S485evsZEFsmuLD1yDzy",
+  "inputs": [
+   {
+    "text": "[chatty] Kulo asli Jakarta.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "[curious] Panjenengan asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sri asli Solo.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Jono asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Piyambakipun asli Semarang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "[friendly] Kulo asli Jogjo.",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Panjenengan kalian Siti asli saking pundi?",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Kito asli Suroboyo.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p06-a11",
+  "variant": "scene_directed",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "5gYbUzsOK1yyzXBqfXXP",
+  "inputs": [
+   {
+    "text": "[politely] Sugeng enjing!",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sugeng enjing!",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   },
+   {
+    "text": "[a bit shy] Nami kulo Ponco.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sinten nami panjenengan?",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Nami kulo Alatas.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 0,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng enjing!"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 1,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng enjing."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 2,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng siyang!"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 3,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng siyang."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 4,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kados pundi kabaripun?"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 5,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sae-sae kemawon. Kados pundi panjenengan?"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 6,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sae-sae kemawon."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 7,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng ndalu, Pak Susilo."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 8,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng ndalu, Pak Harto."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 9,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kados pundi kabaripun, Pak Susilo?"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 10,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sae-sae kemawon."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 11,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Panjenengan kados pundi?"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 12,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sae-sae kemawon. Sugeng ndalu."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 13,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 0,
+  "context": true,
+  "text": "Sugeng ndalu.",
+  "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to api.elevenlabs.io:443 \n"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 14,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 0,
+  "context": true,
+  "text": "Hé, Pak Susilo!",
+  "error": "curl: (35) LibreSSL SSL_connect: SSL_ERROR_SYSCALL in connection to api.elevenlabs.io:443 \n"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 15,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Hé, Pak Harto!"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 16,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kepriye kabare?"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 17,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Apik wae. Kowe kepriye?"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 18,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Apik!"
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 19,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Wis ya!"
+ },
+ {
+  "scene": "L01-p05-a08",
+  "line": 0,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kulo asli Jakarta."
+ },
+ {
+  "scene": "L01-p05-a08",
+  "line": 1,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Panjenengan asli saking pundi?"
+ },
+ {
+  "scene": "L01-p05-a08",
+  "line": 2,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kulo asli Jakarta."
+ },
+ {
+  "scene": "L01-p05-a08",
+  "line": 3,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sri asli Solo."
+ },
+ {
+  "scene": "L01-p05-a08",
+  "line": 4,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Jono asli saking pundi?"
+ },
+ {
+  "scene": "L01-p05-a08",
+  "line": 5,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Piyambakipun asli Semarang."
+ },
+ {
+  "scene": "L01-p05-a08",
+  "line": 6,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kulo asli Jogjo."
+ },
+ {
+  "scene": "L01-p05-a08",
+  "line": 7,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Panjenengan kalian Siti asli saking pundi?"
+ },
+ {
+  "scene": "L01-p05-a08",
+  "line": 8,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kito asli Suroboyo."
+ },
+ {
+  "scene": "L01-p06-a11",
+  "line": 0,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng enjing!"
+ },
+ {
+  "scene": "L01-p06-a11",
+  "line": 1,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng enjing!"
+ },
+ {
+  "scene": "L01-p06-a11",
+  "line": 2,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Nami kulo Ponco."
+ },
+ {
+  "scene": "L01-p06-a11",
+  "line": 3,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sinten nami panjenengan?"
+ },
+ {
+  "scene": "L01-p06-a11",
+  "line": 4,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Nami kulo Alatas."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "variant": "scene_directed",
+  "model": "eleven_v4",
+  "status": 200,
+  "request_id": "UOfAJhRHwJghOm24UC6n",
+  "inputs": [
+   {
+    "text": "[cheerfully] Sugeng enjing!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng enjing.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sugeng siyang!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng siyang.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[warmly] Kados pundi kabaripun?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon. Kados pundi panjenengan?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu, Pak Susilo.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu, Pak Harto.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kados pundi kabaripun, Pak Susilo?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Panjenengan kados pundi?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[tired but friendly] Sae-sae kemawon. Sugeng ndalu.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[relaxed, casual] Hé, Pak Susilo!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Hé, Pak Harto!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[casually] Kepriye kabare?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Apik wae. Kowe kepriye?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Apik!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "[laughing] Wis ya!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08",
+  "variant": "scene_directed",
+  "model": "eleven_v4",
+  "status": 200,
+  "request_id": "V3oQ4UGtLY6sdmOg5znA",
+  "inputs": [
+   {
+    "text": "[chatty] Kulo asli Jakarta.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "[curious] Panjenengan asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sri asli Solo.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Jono asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Piyambakipun asli Semarang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "[friendly] Kulo asli Jogjo.",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Panjenengan kalian Siti asli saking pundi?",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Kito asli Suroboyo.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p06-a11",
+  "variant": "scene_directed",
+  "model": "eleven_v4",
+  "status": 200,
+  "request_id": "iApTYnz3rGOnfWGy9TZo",
+  "inputs": [
+   {
+    "text": "[politely] Sugeng enjing!",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sugeng enjing!",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   },
+   {
+    "text": "[a bit shy] Nami kulo Ponco.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sinten nami panjenengan?",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Nami kulo Alatas.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p08-a15",
+  "variant": "scene_directed",
+  "model": "eleven_v4",
+  "status": 200,
+  "request_id": "6GU7B8jkzoiiewbMUIiW",
+  "inputs": [
+   {
+    "text": "[politely, a little nervous] Sugeng siyang.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Sugeng siyang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Nami kulo Nani. Sinten nami panjenengan?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Nami kulo Jono.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "[friendly] Kulo manggen wonten Jakarta. Panjenengan manggen wonten pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo manggen wonten Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "uOx1i5L9SkG0ieuxd25q",
+  "inputs": [
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Panjenengan asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sri asli Solo.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Jono asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Piyambakipun asli Semarang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Kulo asli Jogjo.",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Panjenengan kalian Siti asli saking pundi?",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Kito asli Suroboyo.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p06-a11",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "cwLZ5Zjh67p0lmVbe1x6",
+  "inputs": [
+   {
+    "text": "Sugeng enjing!",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sugeng enjing!",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   },
+   {
+    "text": "Nami kulo Ponco.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sinten nami panjenengan?",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Nami kulo Alatas.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 13,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng ndalu."
+ },
+ {
+  "scene": "L01-p03-a04",
+  "line": 14,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Hé, Pak Susilo!"
+ },
+ {
+  "scene": "L01-p03-a04-1",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "hvEMcmukc7kHrOKoJi8F",
+  "inputs": [
+   {
+    "text": "Sugeng enjing!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng enjing.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kados pundi kabaripun?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon. Kados pundi panjenengan?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "9SGj8PkhEwbMcwUw5m2A",
+  "inputs": [
+   {
+    "text": "Sugeng ndalu, Pak Susilo.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu, Pak Harto.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kados pundi kabaripun, Pak Susilo?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Panjenengan kados pundi?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sae-sae kemawon. Sugeng ndalu.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04-3",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "2xBb4pVRK9YHqYG5p7Xk",
+  "inputs": [
+   {
+    "text": "Hé, Pak Susilo!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Hé, Pak Harto!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kepriye kabare?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Apik wae. Kowe kepriye?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Apik!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Wis ya!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04-1",
+  "variant": "scene_directed",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "zdu6wSC5cdoUYI8W2HOR",
+  "inputs": [
+   {
+    "text": "[cheerfully] Sugeng enjing!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng enjing.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[warmly] Kados pundi kabaripun?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon. Kados pundi panjenengan?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "variant": "scene_directed",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "693PGXdmbOyWwrBsthK4",
+  "inputs": [
+   {
+    "text": "Sugeng ndalu, Pak Susilo.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu, Pak Harto.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kados pundi kabaripun, Pak Susilo?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Panjenengan kados pundi?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[tired but friendly] Sae-sae kemawon. Sugeng ndalu.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04-3",
+  "variant": "scene_directed",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "MArDp4Ci53hwe3vhXs5A",
+  "inputs": [
+   {
+    "text": "[relaxed, casual] Hé, Pak Susilo!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Hé, Pak Harto!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[casually] Kepriye kabare?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Apik wae. Kowe kepriye?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Apik!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "[laughing] Wis ya!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04-1",
+  "line": 0,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng enjing!"
+ },
+ {
+  "scene": "L01-p03-a04-1",
+  "line": 1,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng enjing."
+ },
+ {
+  "scene": "L01-p03-a04-1",
+  "line": 2,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kados pundi kabaripun?"
+ },
+ {
+  "scene": "L01-p03-a04-1",
+  "line": 3,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sae-sae kemawon. Kados pundi panjenengan?"
+ },
+ {
+  "scene": "L01-p03-a04-1",
+  "line": 4,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sae-sae kemawon."
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "line": 0,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng ndalu, Pak Susilo."
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "line": 1,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng ndalu, Pak Harto."
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "line": 2,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kados pundi kabaripun, Pak Susilo?"
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "line": 3,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sae-sae kemawon."
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "line": 4,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Panjenengan kados pundi?"
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "line": 5,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sae-sae kemawon. Sugeng ndalu."
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "line": 6,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Sugeng ndalu."
+ },
+ {
+  "scene": "L01-p03-a04-3",
+  "line": 0,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Hé, Pak Susilo!"
+ },
+ {
+  "scene": "L01-p03-a04-3",
+  "line": 1,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Hé, Pak Harto!"
+ },
+ {
+  "scene": "L01-p03-a04-3",
+  "line": 2,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Kepriye kabare?"
+ },
+ {
+  "scene": "L01-p03-a04-3",
+  "line": 3,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Apik wae. Kowe kepriye?"
+ },
+ {
+  "scene": "L01-p03-a04-3",
+  "line": 4,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Apik!"
+ },
+ {
+  "scene": "L01-p03-a04-3",
+  "line": 5,
+  "variant": "lines",
+  "model": "eleven_v3",
+  "status": 200,
+  "context": false,
+  "text": "Wis ya!"
+ },
+ {
+  "scene": "L01-p03-a04-1",
+  "variant": "scene_directed",
+  "model": "eleven_v4",
+  "status": 200,
+  "request_id": "qRwY9csPG1KlwruIJuJz",
+  "inputs": [
+   {
+    "text": "[cheerfully] Sugeng enjing!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng enjing.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[warmly] Kados pundi kabaripun?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon. Kados pundi panjenengan?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04-2",
+  "variant": "scene_directed",
+  "model": "eleven_v4",
+  "status": 200,
+  "request_id": "SqoqGzVeK3ZkRAxJ8mE8",
+  "inputs": [
+   {
+    "text": "Sugeng ndalu, Pak Susilo.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu, Pak Harto.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Kados pundi kabaripun, Pak Susilo?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sae-sae kemawon.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Panjenengan kados pundi?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[tired but friendly] Sae-sae kemawon. Sugeng ndalu.",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Sugeng ndalu.",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p03-a04-3",
+  "variant": "scene_directed",
+  "model": "eleven_v4",
+  "status": 200,
+  "request_id": "SP69mhZcXK4I39COaPRs",
+  "inputs": [
+   {
+    "text": "[relaxed, casual] Hé, Pak Susilo!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Hé, Pak Harto!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "[casually] Kepriye kabare?",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "Apik wae. Kowe kepriye?",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   },
+   {
+    "text": "Apik!",
+    "voice_id": "kYZ0IefFr4yPpf7CGkHt"
+   },
+   {
+    "text": "[laughing] Wis ya!",
+    "voice_id": "tqu2FgJzLu4PdJziSqSq"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08-1",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "cjCYIgQjTXR5kU0MnjZZ",
+  "inputs": [
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Panjenengan asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sri asli Solo.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Jono asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Piyambaipun asli Semarang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08-2",
+  "variant": "scene",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "vP6bYgj4I2vN4NiA4hMB",
+  "inputs": [
+   {
+    "text": "Kulo asli Jogja.",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Panjenengan kalian Siti asli saking pundi?",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Kito asli Suroboyo.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08-1",
+  "variant": "scene_directed",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "05RbkjbMzA7Nnr4LE4dG",
+  "inputs": [
+   {
+    "text": "[chatty] Kulo asli Jakarta.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "[curious] Panjenengan asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sri asli Solo.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Jono asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Piyambaipun asli Semarang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08-2",
+  "variant": "scene_directed",
+  "model": "eleven_v3",
+  "status": 200,
+  "request_id": "l39PXIYHS6wH8dEF4imm",
+  "inputs": [
+   {
+    "text": "[friendly] Kulo asli Jogja.",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Panjenengan kalian Siti asli saking pundi?",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Kito asli Suroboyo.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08-1",
+  "variant": "scene_directed",
+  "model": "eleven_v4",
+  "status": 200,
+  "request_id": "JMzoc7YwJtlWtSBSONTT",
+  "inputs": [
+   {
+    "text": "[chatty] Kulo asli Jakarta.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "[curious] Panjenengan asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Kulo asli Jakarta.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   },
+   {
+    "text": "Sri asli Solo.",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Jono asli saking pundi?",
+    "voice_id": "I7sakys8pBZ1Z5f0UhT9"
+   },
+   {
+    "text": "Piyambaipun asli Semarang.",
+    "voice_id": "KCiLcCPs7bkrLUKGPXsU"
+   }
+  ]
+ },
+ {
+  "scene": "L01-p05-a08-2",
+  "variant": "scene_directed",
+  "model": "eleven_v4",
+  "status": 200,
+  "request_id": "l9nuIxvnkro7kAu157ck",
+  "inputs": [
+   {
+    "text": "[friendly] Kulo asli Jogja.",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Panjenengan kalian Siti asli saking pundi?",
+    "voice_id": "P4vDdU2QH4BSVqmloa3S"
+   },
+   {
+    "text": "Kito asli Suroboyo.",
+    "voice_id": "CyYm0pDg8bfmn6QckQk4"
+   }
+  ]
+ }
+]

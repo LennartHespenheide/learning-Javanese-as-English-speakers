@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+/* Design tokens: white background, orange interface. Light only for now (dark mode may return with the design revisions). */
+/* keminter design tokens: deep ocean blue ground, orange only for actions and links.
+   Javanese text has one look everywhere: the display face (.jv), never italic, never orange. */
+:root {
+  --bg: #0a1d3c;            /* deep ocean blue */
+  --surface: #0f2750;       /* raised areas (menus, popovers), used sparingly */
+  --surface-2: #14305e;     /* hover / pressed */
+  --fg: #f2f5fa;
+  --muted: #a3b2cb;
+  --line: rgba(196, 214, 240, 0.16);
+  --accent: #ff8a3d;        /* fills: buttons, progress, the playing syllable */
+  --accent-strong: #ffa366; /* orange text and links on blue */
+  --accent-soft: rgba(255, 138, 61, 0.14);
+  --accent-fg: #0a1d3c;
+  --indigo: #9db4ff;
+  --good: #7ed6a0;
+  --bad: #ff8f8f;
+  --focus: #ffa366;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-fg: var(--accent-fg);
+  --color-indigo: var(--indigo);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-display-face);
+}
+
+html {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Words in reading texts that can be added to review */
+.lemma {
+  cursor: pointer;
+  border-bottom: 1px dotted transparent;
+  transition: border-color 0.15s, background-color 0.15s;
+  border-radius: 3px;
+}
+.lemma:hover,
+.lemma:focus-visible {
+  border-bottom-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.lemma[data-added="true"] {
+  border-bottom: 1px solid var(--good);
+}
+
+/* Javanese text: one treatment across the app (in a layer, so utility classes like font-extrabold still win). */
+@layer components {
+  .jv {
+    font-family: var(--font-display-face), system-ui, sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    letter-spacing: -0.005em;
+  }
+}
+
+/* Dialogue subtitles: syllables light up in sync with the audio. */
+.syl {
+  transition: color 0.12s, opacity 0.12s, transform 0.18s;
+  display: inline-block;
+  white-space: pre;
+}
+.line[data-state="idle"] .syl { opacity: 1; }
+.line[data-state="playing"] .syl { opacity: 0.38; }
+.line[data-state="playing"] .syl[data-on="past"] { opacity: 1; }
+.line[data-state="playing"] .syl[data-on="now"] { opacity: 1; color: var(--accent); transform: translateY(-0.06em); }
+@media (prefers-reduced-motion: reduce) {
+  .syl { transition: none; }
+  .line[data-state="playing"] .syl[data-on="now"] { transform: none; }
+}

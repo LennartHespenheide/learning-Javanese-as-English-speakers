@@ -1,0 +1,236 @@
+{
+ "_about": "Province labels from en.wikipedia Template:Indonesia_provinces_labelled_map (x/y in % of the map; y converted from the template's width-based units).",
+ "labels": [
+  {
+   "text": "Aceh",
+   "x": 4.5,
+   "y": 18.54,
+   "java": false
+  },
+  {
+   "text": "North Sumatra",
+   "x": 7.7,
+   "y": 28.35,
+   "java": false
+  },
+  {
+   "text": "West Sumatra",
+   "x": 9.5,
+   "y": 41.44,
+   "java": false
+  },
+  {
+   "text": "Riau",
+   "x": 15.0,
+   "y": 39.25,
+   "java": false
+  },
+  {
+   "text": "Riau Islands",
+   "x": 24.0,
+   "y": 28.35,
+   "java": false
+  },
+  {
+   "text": "Bangka Belitung",
+   "x": 25.0,
+   "y": 46.89,
+   "java": false
+  },
+  {
+   "text": "Jambi",
+   "x": 16.4,
+   "y": 46.67,
+   "java": false
+  },
+  {
+   "text": "South Sumatra",
+   "x": 19.3,
+   "y": 51.9,
+   "java": false
+  },
+  {
+   "text": "Bengkulu",
+   "x": 12.1,
+   "y": 60.41,
+   "java": false
+  },
+  {
+   "text": "Lampung",
+   "x": 19.33,
+   "y": 63.9,
+   "java": false
+  },
+  {
+   "text": "Banten",
+   "x": 20.5,
+   "y": 72.69,
+   "java": true
+  },
+  {
+   "text": "Jakarta",
+   "x": 26.8,
+   "y": 62.81,
+   "java": true,
+   "arrow": "down"
+  },
+  {
+   "text": "West Java",
+   "x": 26.9,
+   "y": 70.44,
+   "java": true
+  },
+  {
+   "text": "Central Java",
+   "x": 31.83,
+   "y": 69.79,
+   "java": true
+  },
+  {
+   "text": "Yogyakarta",
+   "x": 31.5,
+   "y": 77.42,
+   "java": true,
+   "arrow": "up"
+  },
+  {
+   "text": "East Java",
+   "x": 37.2,
+   "y": 74.15,
+   "java": true
+  },
+  {
+   "text": "Bali",
+   "x": 43.5,
+   "y": 78.86,
+   "java": false
+  },
+  {
+   "text": "West Nusa Tenggara",
+   "x": 45.3,
+   "y": 78.51,
+   "java": false
+  },
+  {
+   "text": "East Nusa Tenggara",
+   "x": 54.67,
+   "y": 79.96,
+   "java": false
+  },
+  {
+   "text": "West Kalimantan",
+   "x": 32.2,
+   "y": 37.07,
+   "java": false
+  },
+  {
+   "text": "Central Kalimantan",
+   "x": 37.17,
+   "y": 44.27,
+   "java": false
+  },
+  {
+   "text": "North Kalimantan",
+   "x": 45.53,
+   "y": 21.81,
+   "java": false
+  },
+  {
+   "text": "East Kalimantan",
+   "x": 44.0,
+   "y": 37.07,
+   "java": false
+  },
+  {
+   "text": "South Kalimantan",
+   "x": 41.0,
+   "y": 55.61,
+   "java": false
+  },
+  {
+   "text": "North Sulawesi",
+   "x": 61.67,
+   "y": 30.89,
+   "java": false
+  },
+  {
+   "text": "North Maluku",
+   "x": 66.0,
+   "y": 39.98,
+   "java": false
+  },
+  {
+   "text": "Central Sulawesi",
+   "x": 55.0,
+   "y": 42.53,
+   "java": false
+  },
+  {
+   "text": "Gorontalo",
+   "x": 54.8,
+   "y": 30.31,
+   "java": false,
+   "arrow": "down"
+  },
+  {
+   "text": "West Sulawesi",
+   "x": 47.67,
+   "y": 49.79,
+   "java": false
+  },
+  {
+   "text": "South Sulawesi",
+   "x": 49.0,
+   "y": 58.88,
+   "java": false
+  },
+  {
+   "text": "Southeast Sulawesi",
+   "x": 57.5,
+   "y": 56.26,
+   "java": false
+  },
+  {
+   "text": "Maluku",
+   "x": 73.0,
+   "y": 64.33,
+   "java": false
+  },
+  {
+   "text": "Southwest Papua",
+   "x": 76.0,
+   "y": 42.53,
+   "java": false
+  },
+  {
+   "text": "West Papua",
+   "x": 81.5,
+   "y": 51.25,
+   "java": false
+  },
+  {
+   "text": "Central Papua",
+   "x": 87.5,
+   "y": 56.7,
+   "java": false
+  },
+  {
+   "text": "Papua",
+   "x": 92.0,
+   "y": 50.16,
+   "java": false
+  },
+  {
+   "text": "Highland Papua",
+   "x": 93.5,
+   "y": 56.7,
+   "java": false
+  },
+  {
+   "text": "South Papua",
+   "x": 94.0,
+   "y": 68.26,
+   "java": false
+  }
+ ]
+}

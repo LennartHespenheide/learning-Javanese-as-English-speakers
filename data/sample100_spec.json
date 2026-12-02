@@ -1,0 +1,1605 @@
+{
+ "_about": "Generation spec for the 100-item sample (both voices).",
+ "variants": [
+  {
+   "id": "L01-p02-i012",
+   "voice": "ujang",
+   "v": "s",
+   "text": "kito",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L01-p02-i013",
+   "voice": "ujang",
+   "v": "s",
+   "text": "panjenengan sedoyo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L01-p04-i007",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kito tiang Indonesia.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L01-p02-i002",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Hey, Eee",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L01-p02-i005",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Sugeng sonten",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p02-i004",
+   "voice": "ujang",
+   "v": "s",
+   "text": "griyo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p06-i012",
+   "voice": "ujang",
+   "v": "s",
+   "text": "juru boso",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p05-i002",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kito gadah kamar wonten ing gedong apartemen.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p02-i006",
+   "voice": "ujang",
+   "v": "s",
+   "text": "kemah",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p02-i005",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kam militer",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p02-i002",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Seloso",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p06-i014",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Pitung doso",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p02-i016",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Sakmeniko dinten Senen?",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p02-i003",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Rebo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p02-i007",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Ngaat",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p03-i007",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Tiyang jaler meniko maos buku.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p04-i004",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Lare estri meniko sinau wonten ing nggriyo sonten.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p02-i006",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Jam pinten sakmeniko? Jam tigo kawandoso menit.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p04-i006",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Surono bal-balan dinten Jemuah.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p03-i004",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Piyambakipun nyambutdamel wonten gria sakit.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p02-i001",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Keluorgo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p02-i007",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Putro",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p02-i014",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Niki ibu kulo.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p04-i007",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Bojo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p02-i011",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Mbakyu",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p03-i001",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Bandoro",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p03-i012",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Griyo sakit",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p03-i014",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Apotek",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p02-i010",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Djokjo wonten kilenipun Solo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p05-i009",
+   "voice": "ujang",
+   "v": "s",
+   "text": "“Where is …?”",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p02-i006",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Mertego",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p07-i009",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Nyuwun pangapunten, namung saget dipun bayar ngangge orto.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p02-i015",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Ayam",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p02-i012",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Es krim",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p05-i003",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Matur nuwun.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p02-i003",
+   "voice": "ujang",
+   "v": "s",
+   "text": "selodo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p02-i035",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Es kelopo mudo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p03-i005",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Panjenengan bade ngunjuk punopo?",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p02-i037",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Anggur",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p02-i007",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kenthang goreng",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p02-i005",
+   "voice": "ujang",
+   "v": "s",
+   "text": "tigo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p02-i030",
+   "voice": "ujang",
+   "v": "s",
+   "text": "nomer gangsal, welas",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p06-i003",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Dinten Valentino, kawan, welas Pebruari.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p02-i023",
+   "voice": "ujang",
+   "v": "s",
+   "text": "kalihwelas",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p02-i014",
+   "voice": "ujang",
+   "v": "s",
+   "text": "nomer pitu",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p05-i006",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Mejo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p05-i012",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Karpet",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p02-i013",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kamar tamu",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p05-i015",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kompor",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p02-i017",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Lantai nginggil",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p02-i005",
+   "voice": "ujang",
+   "v": "s",
+   "text": "pedhut",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p03-i008",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Mongso semi",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p03-i021",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Benter",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p03-i016",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Suhu andap",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p03-i030",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Anget lan terang.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p02-i008",
+   "voice": "ujang",
+   "v": "s",
+   "text": "dowo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p05-i033",
+   "voice": "ujang",
+   "v": "s",
+   "text": "celono cekak jene",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p02-i023",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Priyo enem niki rambutipun ugi soklat cendhak.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p02-i010",
+   "voice": "ujang",
+   "v": "s",
+   "text": "abrit",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p05-i023",
+   "voice": "ujang",
+   "v": "s",
+   "text": "setelan jas abu-abu",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p02-i008",
+   "voice": "ujang",
+   "v": "s",
+   "text": "sepedo montor",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p03-i009",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Nyuwun pirso kados pundi kulo bidal saking hotel meniko dateng bandoro?",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p02-i004",
+   "voice": "ujang",
+   "v": "s",
+   "text": "bis",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p05-i003",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Bengkel, bingkil",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p03-i010",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Nitih sepur.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p07-i013",
+   "voice": "ujang",
+   "v": "s",
+   "text": "perikso",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p07-i011",
+   "voice": "ujang",
+   "v": "s",
+   "text": "kulo nyuwun",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p02-i003",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kulo badhe tumbas karcis dateng Jakarta.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p07-i005",
+   "voice": "ujang",
+   "v": "s",
+   "text": "paspor",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p07-i006",
+   "voice": "ujang",
+   "v": "s",
+   "text": "SIM, rebuwes",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p03-i021",
+   "voice": "ujang",
+   "v": "s",
+   "text": "matematiko",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p02-i001",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Siswo nulis wonten papan-tulis ngangge kapur-tulis.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p03-i026",
+   "voice": "ujang",
+   "v": "s",
+   "text": "universitas",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p04-i002",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Delehen pensil-pensilmu.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p02-i009",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Poro siswo nulis ngangge balpoin-balpoin lan pensil-pensil.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p02-i035",
+   "voice": "ujang",
+   "v": "s",
+   "text": "bal-balan, sepak-bolo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p03-i022",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kulo remen mlapah lan main sepakbolo.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p02-i031",
+   "voice": "ujang",
+   "v": "s",
+   "text": "renang",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p02-i036",
+   "voice": "ujang",
+   "v": "s",
+   "text": "nglukis, nggambar",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p03-i016",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Mboten, kulo saget main piano.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p02-i004",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Dodo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p02-i014",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Rambut, rikmo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p03-i006",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Sirah kulo sakit.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p02-i003",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Geger",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p05-i005",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Awak sakit",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i022",
+   "voice": "ujang",
+   "v": "s",
+   "text": "donyo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i030",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Perbedaan agomo, perbedaan agami",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i038",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Hak asasi menungso bab penting sanget wonten donyo dinten puniko.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i013",
+   "voice": "ujang",
+   "v": "s",
+   "text": "negeri",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i010",
+   "voice": "ujang",
+   "v": "s",
+   "text": "partai politik",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p04-i008",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Gudang senjoto",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p03-i003",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Tank",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p02-i003",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Sepatu boot",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p03-i001",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kendaraan puniko Hammvee.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p02-i006",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Artileri",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p06-i022",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Nanging kulo kedhah wangsul dateng satuan kulo.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p05-i002",
+   "voice": "ujang",
+   "v": "s",
+   "text": "otak",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p06-i021",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kulo kinten panjenengan kedhah mondok wonten griyo sakit lan instirahat … dinten.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p03-i001",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Kados pundi raosipun Sersan Joko?",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p03-i006",
+   "voice": "ujang",
+   "v": "s",
+   "text": "Inggih, piyambakipun sakit amargi ketembak. Piyambakipun.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L01-p02-i012",
+   "voice": "putri",
+   "v": "s",
+   "text": "kito",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L01-p02-i013",
+   "voice": "putri",
+   "v": "s",
+   "text": "panjenengan sedoyo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L01-p04-i007",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kito tiang Indonesia.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L01-p02-i002",
+   "voice": "putri",
+   "v": "s",
+   "text": "Hey, Eee",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L01-p02-i005",
+   "voice": "putri",
+   "v": "s",
+   "text": "Sugeng sonten",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p02-i004",
+   "voice": "putri",
+   "v": "s",
+   "text": "griyo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p06-i012",
+   "voice": "putri",
+   "v": "s",
+   "text": "juru boso",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p05-i002",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kito gadah kamar wonten ing gedong apartemen.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p02-i006",
+   "voice": "putri",
+   "v": "s",
+   "text": "kemah",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L02-p02-i005",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kam militer",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p02-i002",
+   "voice": "putri",
+   "v": "s",
+   "text": "Seloso",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p06-i014",
+   "voice": "putri",
+   "v": "s",
+   "text": "Pitung doso",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p02-i016",
+   "voice": "putri",
+   "v": "s",
+   "text": "Sakmeniko dinten Senen?",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p02-i003",
+   "voice": "putri",
+   "v": "s",
+   "text": "Rebo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L03-p02-i007",
+   "voice": "putri",
+   "v": "s",
+   "text": "Ngaat",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p03-i007",
+   "voice": "putri",
+   "v": "s",
+   "text": "Tiyang jaler meniko maos buku.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p04-i004",
+   "voice": "putri",
+   "v": "s",
+   "text": "Lare estri meniko sinau wonten ing nggriyo sonten.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p02-i006",
+   "voice": "putri",
+   "v": "s",
+   "text": "Jam pinten sakmeniko? Jam tigo kawandoso menit.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p04-i006",
+   "voice": "putri",
+   "v": "s",
+   "text": "Surono bal-balan dinten Jemuah.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L04-p03-i004",
+   "voice": "putri",
+   "v": "s",
+   "text": "Piyambakipun nyambutdamel wonten gria sakit.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p02-i001",
+   "voice": "putri",
+   "v": "s",
+   "text": "Keluorgo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p02-i007",
+   "voice": "putri",
+   "v": "s",
+   "text": "Putro",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p02-i014",
+   "voice": "putri",
+   "v": "s",
+   "text": "Niki ibu kulo.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p04-i007",
+   "voice": "putri",
+   "v": "s",
+   "text": "Bojo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L05-p02-i011",
+   "voice": "putri",
+   "v": "s",
+   "text": "Mbakyu",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p03-i001",
+   "voice": "putri",
+   "v": "s",
+   "text": "Bandoro",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p03-i012",
+   "voice": "putri",
+   "v": "s",
+   "text": "Griyo sakit",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p03-i014",
+   "voice": "putri",
+   "v": "s",
+   "text": "Apotek",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p02-i010",
+   "voice": "putri",
+   "v": "s",
+   "text": "Djokjo wonten kilenipun Solo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L06-p05-i009",
+   "voice": "putri",
+   "v": "s",
+   "text": "“Where is …?”",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p02-i006",
+   "voice": "putri",
+   "v": "s",
+   "text": "Mertego",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p07-i009",
+   "voice": "putri",
+   "v": "s",
+   "text": "Nyuwun pangapunten, namung saget dipun bayar ngangge orto.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p02-i015",
+   "voice": "putri",
+   "v": "s",
+   "text": "Ayam",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p02-i012",
+   "voice": "putri",
+   "v": "s",
+   "text": "Es krim",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L07-p05-i003",
+   "voice": "putri",
+   "v": "s",
+   "text": "Matur nuwun.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p02-i003",
+   "voice": "putri",
+   "v": "s",
+   "text": "selodo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p02-i035",
+   "voice": "putri",
+   "v": "s",
+   "text": "Es kelopo mudo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p03-i005",
+   "voice": "putri",
+   "v": "s",
+   "text": "Panjenengan bade ngunjuk punopo?",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p02-i037",
+   "voice": "putri",
+   "v": "s",
+   "text": "Anggur",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L08-p02-i007",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kenthang goreng",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p02-i005",
+   "voice": "putri",
+   "v": "s",
+   "text": "tigo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p02-i030",
+   "voice": "putri",
+   "v": "s",
+   "text": "nomer gangsal welas",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p06-i003",
+   "voice": "putri",
+   "v": "s",
+   "text": "Dinten Valentino, kawan welas Pebruari.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p02-i023",
+   "voice": "putri",
+   "v": "s",
+   "text": "kalihwelas",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L09-p02-i014",
+   "voice": "putri",
+   "v": "s",
+   "text": "nomer pitu",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p05-i006",
+   "voice": "putri",
+   "v": "s",
+   "text": "Mejo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p05-i012",
+   "voice": "putri",
+   "v": "s",
+   "text": "Karpet",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p02-i013",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kamar tamu",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p05-i015",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kompor",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L10-p02-i017",
+   "voice": "putri",
+   "v": "s",
+   "text": "Lantai nginggil",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p02-i005",
+   "voice": "putri",
+   "v": "s",
+   "text": "pedut",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p03-i008",
+   "voice": "putri",
+   "v": "s",
+   "text": "Mongso semi",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p03-i021",
+   "voice": "putri",
+   "v": "s",
+   "text": "Benter",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p03-i016",
+   "voice": "putri",
+   "v": "s",
+   "text": "Suhu andap",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L11-p03-i030",
+   "voice": "putri",
+   "v": "s",
+   "text": "Anget lan terang.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p02-i008",
+   "voice": "putri",
+   "v": "s",
+   "text": "dowo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p05-i033",
+   "voice": "putri",
+   "v": "s",
+   "text": "celono cekak jene",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p02-i023",
+   "voice": "putri",
+   "v": "s",
+   "text": "Priyo enem niki rambutipun ugi soklat cendak.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p02-i010",
+   "voice": "putri",
+   "v": "s",
+   "text": "abrit",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L12-p05-i023",
+   "voice": "putri",
+   "v": "s",
+   "text": "setelan jas abu-abu",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p02-i008",
+   "voice": "putri",
+   "v": "s",
+   "text": "sepedo montor",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p03-i009",
+   "voice": "putri",
+   "v": "s",
+   "text": "Nyuwun pirso kados pundi kulo bidal saking hotel meniko dateng bandoro?",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p02-i004",
+   "voice": "putri",
+   "v": "s",
+   "text": "bis",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p05-i003",
+   "voice": "putri",
+   "v": "s",
+   "text": "Bengkel, bingkil",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L13-p03-i010",
+   "voice": "putri",
+   "v": "s",
+   "text": "Nitih sepur.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p07-i013",
+   "voice": "putri",
+   "v": "s",
+   "text": "perikso",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p07-i011",
+   "voice": "putri",
+   "v": "s",
+   "text": "kulo nyuwun",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p02-i003",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kulo bade tumbas karcis dateng Jakarta.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p07-i005",
+   "voice": "putri",
+   "v": "s",
+   "text": "paspor",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L14-p07-i006",
+   "voice": "putri",
+   "v": "s",
+   "text": "SIM, rebuwes",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p03-i021",
+   "voice": "putri",
+   "v": "s",
+   "text": "matematiko",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p02-i001",
+   "voice": "putri",
+   "v": "s",
+   "text": "Siswo nulis wonten papan-tulis ngangge kapur-tulis.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p03-i026",
+   "voice": "putri",
+   "v": "s",
+   "text": "universitas",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p04-i002",
+   "voice": "putri",
+   "v": "s",
+   "text": "Delehen pensil-pensilmu.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L15-p02-i009",
+   "voice": "putri",
+   "v": "s",
+   "text": "Poro siswo nulis ngangge balpoin-balpoin lan pensil-pensil.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p02-i035",
+   "voice": "putri",
+   "v": "s",
+   "text": "bal-balan, sepak-bolo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p03-i022",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kulo remen mlapah lan main sepakbolo.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p02-i031",
+   "voice": "putri",
+   "v": "s",
+   "text": "renang",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p02-i036",
+   "voice": "putri",
+   "v": "s",
+   "text": "nglukis, nggambar",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L16-p03-i016",
+   "voice": "putri",
+   "v": "s",
+   "text": "Mboten, kulo saget main piano.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p02-i004",
+   "voice": "putri",
+   "v": "s",
+   "text": "Dodo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p02-i014",
+   "voice": "putri",
+   "v": "s",
+   "text": "Rambut, rikmo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p03-i006",
+   "voice": "putri",
+   "v": "s",
+   "text": "Sirah kulo sakit.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p02-i003",
+   "voice": "putri",
+   "v": "s",
+   "text": "Geger",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L17-p05-i005",
+   "voice": "putri",
+   "v": "s",
+   "text": "Awak sakit",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i022",
+   "voice": "putri",
+   "v": "s",
+   "text": "donyo",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i030",
+   "voice": "putri",
+   "v": "s",
+   "text": "Perbedaan agomo, perbedaan agami",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i038",
+   "voice": "putri",
+   "v": "s",
+   "text": "Hak asasi menungso bab penting sanget wonten donyo dinten puniko.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i013",
+   "voice": "putri",
+   "v": "s",
+   "text": "negeri",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L18-p02-i010",
+   "voice": "putri",
+   "v": "s",
+   "text": "partai politik",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p04-i008",
+   "voice": "putri",
+   "v": "s",
+   "text": "Gudang senjoto",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p03-i003",
+   "voice": "putri",
+   "v": "s",
+   "text": "Tank",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p02-i003",
+   "voice": "putri",
+   "v": "s",
+   "text": "Sepatu boot",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p03-i001",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kendaraan puniko Hammvee.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L19-p02-i006",
+   "voice": "putri",
+   "v": "s",
+   "text": "Artileri",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p06-i022",
+   "voice": "putri",
+   "v": "s",
+   "text": "Nanging kulo kedah wangsul dateng satuan kulo.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p05-i002",
+   "voice": "putri",
+   "v": "s",
+   "text": "otak",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p06-i021",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kulo kinten panjenengan kedah mondok wonten griyo sakit lan instirahat … dinten.",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p03-i001",
+   "voice": "putri",
+   "v": "s",
+   "text": "Kados pundi raosipun Sersan Joko?",
+   "speed": 1.0,
+   "why": "sample100"
+  },
+  {
+   "id": "L20-p03-i006",
+   "voice": "putri",
+   "v": "s",
+   "text": "Inggih, piyambakipun sakit amargi ketembak. Piyambakipun.",
+   "speed": 1.0,
+   "why": "sample100"
+  }
+ ]
+}
