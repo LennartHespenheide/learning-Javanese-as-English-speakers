@@ -36,10 +36,12 @@ App (run in `web/`, Node 22.13+ for `node:sqlite`; the owner's Mac uses Node 26)
 ```bash
 npm install
 npm run dev          # http://localhost:3000 (sign-in links are printed to the server log)
-npm run lint
-npx tsc --noEmit     # type check
 npm run build        # production build, all 20 lessons prerendered
+npx tsc --noEmit     # type check
+npm run lint
 ```
+
+Build before `tsc`: `next build` generates the route types (`PageProps`, `LayoutProps`); without them `tsc` fails with TS2304.
 
 Data pipeline (run from the repo root; always with `-I`; on the owner's Mac use `/usr/local/bin/python3`):
 
@@ -57,7 +59,7 @@ which is **not in this repo**. Their output is already committed in `data/` and 
 Environment: `web/.env.local.example` lists the app's settings (`DATABASE_URL`, `DATABASE_POOL_MAX`, `APP_URL`); none are
 needed locally. Voice scripts read `ELEVENLABS_API_KEY` from a root `.env` (git-ignored).
 
-**Done means:** `npm run lint`, `npx tsc --noEmit` and `npm run build` pass in `web/`. After a pipeline change, rerun
+**Done means:** `npm run build`, then `npx tsc --noEmit` and `npm run lint` pass in `web/`. After a pipeline change, rerun
 `build_app.py` and commit its output together with the change.
 
 ## Hard rules
